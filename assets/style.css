@@ -2994,3 +2994,146 @@ small {
 .formal-scope-filter .scope-label {
   margin-left: auto;
 }
+
+/* The concept chart uses screen-space labels over a perspective torus. */
+.graph-heading { align-items: center; margin-bottom: 18px; }
+.graph-heading h1 { margin-top: 0; }
+.graph-workspace { min-width: 0; }
+.proof-camera { margin-left: auto; display: flex; gap: 3px; }
+.graph-workspace[data-mode="concept"] .proof-camera,
+.graph-workspace[data-mode="concept"] + .graph-legend { display: none; }
+.graph-workspace[data-mode="concept"] {
+  --sky-height: clamp(440px, 64vh, 790px);
+}
+.graph-workspace[data-mode="concept"] .graph-body {
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) clamp(222px, 18vw, 282px);
+}
+.graph-workspace[data-mode="concept"] #graph-canvas {
+  height: var(--sky-height);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #edf5ff;
+  background:
+    radial-gradient(ellipse at 22% 78%, #1c575537, transparent 56%),
+    radial-gradient(ellipse at 76% 25%, #423e773f, transparent 60%),
+    radial-gradient(ellipse at 48% 48%, #152b42, #0b1829 60%, #070f1c);
+}
+.graph-workspace[data-mode="concept"] .graph-detail {
+  max-height: var(--sky-height);
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: clamp(17px, 1.55vw, 28px);
+}
+.graph-detail h3 { overflow-wrap: anywhere; }
+.graph-detail .star-stats { margin: 0 0 18px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.star-volumes { border-top: 1px solid var(--line); }
+.star-volumes button {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 11px 4px; border: 0; border-bottom: 1px solid var(--softline);
+  background: transparent; text-align: left; color: var(--ink); font-size: 14px;
+}
+.star-volumes i {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--volume);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--volume) 13%, transparent);
+}
+.star-volumes small, .star-relations small { margin-left: auto; color: var(--muted); font: 12px var(--mono); }
+.star-volumes button:hover, .star-volumes button[aria-pressed="true"] { background: var(--panel2); }
+.graph-detail .star-identity { margin: 0; color: var(--accent); font-size: 12px; font-weight: 600; }
+.graph-detail .star-identity ~ .button { margin-top: 6px; }
+.star-relations { margin-top: 19px; }
+.star-relations h4 { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; font-size: 14px; }
+.star-relations h4::before { content: ""; width: 13px; height: 3px; border-radius: 4px; background: #429f8b; }
+.star-relations.next h4::before { background: #ce9247; }
+.star-relations > div { display: flex; align-items: center; border-top: 1px solid var(--softline); }
+.star-relations button {
+  flex: 1; padding: 8px 0; border: 0; text-align: left; background: transparent;
+  font-size: 13px; line-height: 1.6; color: var(--body);
+}
+.star-relations button:hover, .star-relations a:hover { color: var(--accent); text-decoration: underline; }
+.star-relations a { display: grid; place-items: center; padding: 6px; color: var(--muted); }
+.star-relations a svg { width: 15px; height: 15px; }
+.torus-scene, .torus-scene canvas, .torus-stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+.torus-scene { z-index: 0; cursor: grab; touch-action: none; user-select: none; }
+.torus-scene:focus-visible { outline: 2px solid #9ee2e4; outline-offset: -4px; }
+.torus-scene canvas, .torus-stars { pointer-events: none; }
+.torus-scene.is-dragging, .torus-scene.is-dragging .torus-star { cursor: grabbing; }
+.torus-star {
+  position: absolute; top: -16px; left: -16px; width: 32px; height: 32px;
+  margin: 0; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; pointer-events: auto; cursor: pointer; color: #fff;
+}
+.torus-star::before, .torus-star.star-beacon::after {
+  content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); pointer-events: none;
+}
+.torus-star::before {
+  width: var(--core, 6px); height: var(--core, 6px); border-radius: 50%; opacity: var(--light, 1);
+  background: radial-gradient(circle, #fff 0 22%, var(--star) 57%, var(--star) 90%);
+  box-shadow: 0 0 4px 1px var(--star), 0 0 12px 2px color-mix(in srgb, var(--star) 65%, transparent);
+}
+.torus-star.star-beacon::after {
+  width: 21px; height: 21px; opacity: var(--light, 1); background: var(--star);
+  clip-path: polygon(50% 0, 55% 43%, 100% 50%, 55% 55%, 50% 100%, 45% 55%, 0 50%, 45% 45%);
+}
+.torus-star.is-selected, .torus-star.is-hovered, .torus-star:focus-visible {
+  box-shadow: inset 0 0 0 1px var(--star), 0 0 12px color-mix(in srgb, var(--star) 27%, transparent);
+  outline: none;
+}
+.star-label {
+  position: absolute; z-index: 1; padding: 2px 6px; width: max-content;
+  font: var(--star-type, 14px)/var(--star-line, 20px) var(--sans); letter-spacing: 0; text-align: left; overflow-wrap: anywhere;
+  border: 1px solid #abc9de35; border-radius: 4px;
+  background: #091729ed; color: #e5eff8; pointer-events: auto;
+}
+.is-selected .star-label, .torus-star.is-hovered .star-label, .torus-star:focus-visible .star-label {
+  border-color: var(--star); color: white; background: #101f31;
+}
+.star-label[hidden], .torus-star[hidden] { display: none; }
+.torus-caption, .torus-gestures, .torus-dock { position: absolute; z-index: 1; }
+.torus-caption { top: 18px; left: 22px; display: flex; align-items: baseline; gap: 12px; pointer-events: none; }
+.torus-caption strong { font: 600 21px var(--serif); letter-spacing: .06em; color: #eef7ff; }
+.torus-caption span { font: italic 15px Georgia, serif; color: #abcadc; letter-spacing: .04em; }
+.torus-gestures { left: 20px; bottom: 17px; font-size: 12px; color: #b3c6d5; pointer-events: none; }
+.touch-gesture { display: none; }
+.torus-dock {
+  bottom: 12px; right: 14px; display: flex; align-items: center; gap: 1px;
+  padding: 3px; border: 1px solid #8daec14d; border-radius: 9px; color: #f2f8ff;
+  background: #0b1c2deb; box-shadow: 0 2px 15px #0003;
+}
+.torus-dock button { display: grid; place-items: center; width: 33px; height: 32px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: inherit; }
+.torus-dock button:hover, .torus-dock button:focus-visible { background: #284057; }
+.torus-dock button:focus-visible { outline: 2px solid #a4e6ee; outline-offset: -2px; }
+.torus-dock svg { width: 17px; height: 17px; }
+.torus-dock output { min-width: 4ch; text-align: center; font: 12px var(--mono); color: #d6e5f3; }
+.torus-dock .dock-separator { margin-left: 3px; border-left: 1px solid #adcce540; border-radius: 0 5px 5px 0; }
+.graph-workspace:fullscreen, .graph-workspace.is-expanded {
+  position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column;
+  width: 100%; height: 100%; background: var(--panel); overflow: auto; overscroll-behavior: contain;
+}
+.graph-workspace:is(:fullscreen,.is-expanded) .graph-body { flex: 1; min-height: 0; border-radius: 0; }
+.graph-workspace:is(:fullscreen,.is-expanded)[data-mode="concept"] #graph-canvas,
+.graph-workspace:is(:fullscreen,.is-expanded)[data-mode="concept"] .graph-detail { height: 100%; max-height: none; }
+body:has(.graph-workspace.is-expanded) { overflow: hidden; }
+@media (pointer: coarse) {
+  .touch-gesture { display: inline; }
+  .mouse-gesture { display: none; }
+  .torus-dock button { width: 40px; height: 38px; }
+}
+@media (max-width: 1050px) {
+  .graph-workspace[data-mode="concept"] .graph-body { grid-template-columns: minmax(0,1fr); }
+  .graph-workspace[data-mode="concept"] .graph-detail { max-height: none; min-height: 0; }
+  .star-volumes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: 16px; }
+  .graph-workspace:is(:fullscreen,.is-expanded) .graph-body { display: flex; flex-direction: column; overflow: auto; }
+  .graph-workspace:is(:fullscreen,.is-expanded)[data-mode="concept"] #graph-canvas { flex: 0 0 max(54vh,280px); }
+  .graph-workspace:is(:fullscreen,.is-expanded)[data-mode="concept"] .graph-detail { height: auto; overflow: visible; }
+}
+@media (max-width: 600px) {
+  .graph-workspace[data-mode="concept"] { --sky-height: clamp(330px, 52svh, 470px); }
+  .star-volumes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .torus-caption { top: 13px; left: 13px; gap: 9px; }
+  .torus-caption strong { font-size: 18px; }
+  .torus-caption span { font-size: 13px; }
+  .torus-gestures { top: 38px; bottom: auto; left: 14px; font-size: 11px; }
+  .torus-dock { bottom: 9px; right: 9px; }
+}
