@@ -1,0 +1,19 @@
+{
+  "method": "Independent Python finite incidence, exhaustive restricted-cochain enumeration, and coefficient checks",
+  "source_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+  "certificate_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+  "article_sha256": "9f939ee9718183f193290e7059d93270207fac79f26582a7904cd9012a2595f3",
+  "periodic_grid_faces_match": 18,
+  "boundary_ranks_mod_two": [
+    8,
+    17
+  ],
+  "displayed_cup_values_checked": 72,
+  "restricted_cocycles_exhausted": 1024,
+  "tree_normalization_all_edges_passed": true,
+  "dual_tree_edges": 17,
+  "dual_tree_subtree_formulas_match": true,
+  "trace_primitive_linear_coefficients_checked": 324,
+  "all_checks_passed": true,
+  "scope": "Checks the displayed nine-vertex finite model over F_2. Enumeration concerns values on the 27 actual edges, not arbitrary off-edge Lean function values. This is independent computation, not a substitute for Lean kernel verification or a geometric singular-model comparison."
+}

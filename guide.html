@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN" class="reading-document">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学生使用指南 · TopoAtlas</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="print-book guide-page">
+<header class="book-cover"><a href="index.html">TopoAtlas · 返回知识图志</a>
+<p class="eyebrow">START READING / FOLLOW A PROOF</p>
+<h1>从一篇条目，走到一条证明。</h1>
+<p>20分钟熟悉图志，90分钟沿着一个有限模型深入研读。</p>
+<div class="guide-shortcuts"><a class="button primary" href="index.html#/entry/COH-017">打开主算例</a><a class="button" href="index.html#/formal/intersection-pairing">沿证明阅读</a><a class="button" href="docs/USER-GUIDE.md" download>下载文字指南</a></div>
+</header>
+<nav class="book-contents" aria-label="指南目录"><h2>按自己的目标开始</h2><p><a href="#section-1">一、先打开，再选路线</a></p><p><a href="#section-2">二、先读条件，再读图和证明</a></p><p><a href="#section-3">三、20分钟浏览：找到能继续学习的起点</a></p><p><a href="#section-4">四、90分钟研读：从代表元走到实际杯积</a></p><p><a href="#section-7">五、两张图解决不同问题</a></p><p><a href="#section-8">六、笔记如何保留和迁移</a></p><p><a href="#section-9">七、能够检测理解的自测</a></p></nav>
+<main><article class="prose book-article"><p>TopoAtlas 把中文数学条目、图示、先修关系与实际 Lean 证明放在同一处。第一次使用的目标，是选一条主线，完成一次“读条件—做计算—核对证明”的循环。下面的20分钟与90分钟是建议安排，精读速度由自己的基础决定。</p>
+<h2 id="section-1" tabindex="-1">一、先打开，再选路线</h2>
+<p>将整个压缩包解压。推荐安装 Node.js 20.11 或更高版本后，在 Windows 双击根目录的 <strong>start.cmd</strong>；也可以在解压后的 <strong>TopoAtlas</strong> 目录打开终端，运行：</p>
+<pre><code>npm start
+</code></pre>
+<p>然后打开 <a href="http://127.0.0.1:4173/" target="_blank" rel="noopener noreferrer">http://127.0.0.1:4173/</a> 。无需先运行 <code>npm install</code>，正文、图和源码在本地阅读，外部参考文献链接需要网络。安装要求、直接 HTML 入口及其实测范围、换端口方法见 <a href="docs/README.md">README</a>。尽量固定使用同一浏览器和同一网址，便于继续读取已有记录。</p>
+<p>首页的 <strong>“浏览知识库”</strong> 进入目录，搜索框支持知识编号、中文名称和正文。输入 <strong>COH-017</strong> 可直接找到本指南的主算例。首次学习同调，可从 <strong>“研读路线”→“从边界到同调”</strong> 开始；已熟悉核、像与商，选择 <strong>“读懂上同调的乘法”</strong>。对向量丛或对偶更感兴趣，可选择 <strong>“从向量丛走向对偶”</strong> 或 <strong>“沿证明阅读 Poincaré 对偶”</strong>。</p>
+<p>遇到不认识的定义，打开条目的 <strong>“知识联系”</strong>，查看“读这篇之前”；右栏的 <strong>“前置知识”</strong> 也能直接跳转。路径中的“预计精读”按正文长度估算，做题和自己补推导需要另外留时间。</p>
+<h2 id="section-2" tabindex="-1">二、先读条件，再读图和证明</h2>
+<p>进入条目后，先确认三件事：研究的是一般空间、流形还是有限复形？系数是整数、模二还是任意交换环？结论发生在链、上循环还是商类上？把这三项写进 <strong>“我的笔记”</strong>，再读公式。</p>
+<p>图示帮助定位对象。箭头可能表示定向，也可能表示粘合，需以图题和正文约定解释。例如 COH-017 周期方格边上的重复编号代表同一个顶点，不能把图上的每次出现都算作新顶点；画面上能连线，也不等于面表中已经存在那张单纯形。</p>
+<p>页面的证明层级与 Lean 状态分别阅读：</p>
+<table>
+<thead>
+<tr>
+<th>页面标记</th>
+<th>阅读时应完成的任务</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>完整证明</td>
+<td>核对明确命题的每一步，并记住它引用的前置结果和假设</td>
+</tr>
+<tr>
+<td>证明纲要</td>
+<td>找出连接关键步骤的主线，记录仍需查阅或补全的引理</td>
+</tr>
+<tr>
+<td>完整算例</td>
+<td>亲手重算至少一个矩阵、代表元或乘积值</td>
+</tr>
+<tr>
+<td>定义与解释、理论综述</td>
+<td>整理对象及关系，再沿链接进入证明</td>
+</tr>
+</tbody></table>
+<p>“完整证明”不表示整个上游理论已从头重证；“已核验”表示对应 Lean 陈述已通过当前版本验证。尤其要读“精确对应”“已证等价模型”“特殊情形”“附加假设”“部分引理”，不能只看绿色标记。COH-008 的一般拓扑空间正文仍是证明纲要，而有序单纯模型的显式 cup₁ 与分次交换性已有实际代码。</p>
+<h2 id="section-3" tabindex="-1">三、20分钟浏览：找到能继续学习的起点</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>留下的结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–3分钟</td>
+<td>首页点击“浏览知识库”，搜索 COH-017，点“收藏条目”</td>
+<td>找到主算例，记住条目编号</td>
+</tr>
+<tr>
+<td>3–7分钟</td>
+<td>阅读图、面表和系数约定</td>
+<td>能解释9个顶点、27条边、18个面，以及重复编号</td>
+</tr>
+<tr>
+<td>7–12分钟</td>
+<td>跳到“把杯积真正算出来”，重算面(0,1,4)</td>
+<td>得到 α∪β=1、β∪α=0，知道这是逐面值</td>
+</tr>
+<tr>
+<td>12–17分钟</td>
+<td>切到“Lean 对应”，查看核心结论并打开一项“阅读代码与证据”</td>
+<td>分清中文解释、Lean 类型和真实源文件</td>
+</tr>
+<tr>
+<td>17–20分钟</td>
+<td>在“我的笔记”写一个疑问，从“我的阅读”导出记录</td>
+<td>带走笔记，确定下一次精读入口</td>
+</tr>
+</tbody></table>
+<p>第一次浏览不必读完110条关联。当前 COH-017 的 <strong>“全部关联 (110)”</strong> 包含定义和辅助引理；<strong>“核心结论 (8)”</strong> 将阅读列表收束为8项主结论，默认显示核心结论。这是110→8的阅读筛选，辅助证明仍在全部关联中。以后版本数字可能变化，以当前页面为准。</p>
+<h2 id="section-4" tabindex="-1">四、90分钟研读：从代表元走到实际杯积</h2>
+<p>这条路线适合已学过线性代数、能理解核与商的读者。若循环与边界仍不熟悉，先补 FND-009、HOM-001，再开始计时。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>阅读与操作</th>
+<th>自检目标</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–10分钟</td>
+<td>COH-001 与 COH-002：上链、上边界和评价</td>
+<td>写清 δ 的输入输出次数</td>
+</tr>
+<tr>
+<td>10–25分钟</td>
+<td>COH-004、COH-005：前后面公式与 Leibniz</td>
+<td>解释两个面为何共享一个顶点</td>
+</tr>
+<tr>
+<td>25–40分钟</td>
+<td>COH-006：两变量改变代表的原像</td>
+<td>不用“显然”二字，写出一次差为何是余边界</td>
+</tr>
+<tr>
+<td>40–60分钟</td>
+<td>COH-017第3、4节：两个周期与总和坐标</td>
+<td>区分“找到非零类”与“分类全部类”</td>
+</tr>
+<tr>
+<td>60–80分钟</td>
+<td>返回“Lean 对应”，沿下表阅读实际声明</td>
+<td>找到同一商、同一杯积及其比较映射</td>
+</tr>
+<tr>
+<td>80–90分钟</td>
+<td>完成后面的自测，记录未解决条件</td>
+<td>只有能复述理由时才点“标记读完”</td>
+</tr>
+</tbody></table>
+<h3 id="section-5" tabindex="-1">COH-017 中最值得追踪的三步</h3>
+<p>第一步是固定代表元。一次上循环 a 的水平、竖直周期为 X(a)、Y(a)。减去 X(a)α+Y(a)β 后，生成树公式给出零上链 f，使剩余值等于 δf。因此改变边上的具体赋值，不一定改变上同调类。</p>
+<p>第二步是分类商。二上链的总和 tr(b) 在加余边界时不变；还需构造 u，使 b−tr(b)ω=δu，才能证明总和完整区分二次类。只看到 tr(α∪β)=1，尚不足以推出 H² 只有两个元素。</p>
+<p>第三步是乘法。先在每个实际面计算 a(i,j)b(j,k)，再取商，最后取总和。α²可以在一些面取1而类为零；这与逐面乘积计算并不矛盾。</p>
+<h3 id="section-6" tabindex="-1">从中文结论定位真实源码</h3>
+<p>下表中的声明都可在 <strong>“Lean 定理库”</strong> 搜索完整名称。点击 <strong>“阅读代码与证据”</strong> 后，先展开 <strong>“查看 Lean 输出的类型与参数”</strong>，再进入 <strong>“完整源文件”</strong> 核对命名空间、变量和导入。</p>
+<table>
+<thead>
+<tr>
+<th>要核对的问题</th>
+<th>实际声明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>更换代表为何不改变任意次数杯积？</td>
+<td><strong>TopoAtlas.Cohomology.General.cup_respects_cohomology</strong></td>
+</tr>
+<tr>
+<td>一次剩余代表怎样变成余边界？</td>
+<td><strong>TopoAtlas.Cohomology.TorusExample.normalization_on_edges</strong></td>
+</tr>
+<tr>
+<td>总和为零的二上链怎样被消去？</td>
+<td><strong>TopoAtlas.Cohomology.TorusExample.trace_normalization_on_faces</strong></td>
+</tr>
+<tr>
+<td>两组上同调是否真有双向分类？</td>
+<td><strong>TopoAtlas.Cohomology.TorusExample.h1Equiv</strong>、<strong>h2Equiv</strong>（同一命名空间）</td>
+</tr>
+<tr>
+<td>一般构造是否得到同一有限杯积？</td>
+<td><strong>TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates</strong></td>
+</tr>
+<tr>
+<td>配对是否真给出线性对偶同构？</td>
+<td><strong>TopoAtlas.Cohomology.TorusBridge.finiteCupDuality</strong></td>
+</tr>
+</tbody></table>
+<p>相关文件集中在 <a href="index.html#/lean?module=cohomology">lean/TopoAtlas/Cohomology</a>。也可以从 <strong>“查看 Lean 定理库”</strong> 进入 <strong>“从一条完整论证读起”</strong>，选择“任意次数的真实杯积构造”，先读中文步骤，再展开代码。源码页提供 <strong>“复制源代码”</strong> 和 <strong>“下载源码”</strong>；自行修改并重新编译需要本地 Lean 环境，按 <a href="docs/LEAN-QUICKSTART.md">LEAN-QUICKSTART</a> 操作。</p>
+<p>“项目实现”指本项目写出的定义、证明或接口，不表示发现了新的数学定理；“mathlib 复用”明确记录使用上游已有结果。两者都要核对实际类型、版本和公理依赖。这里完成的是明确面表上的代数证明，几何实现与标准环面的识别、奇异上同调比较，以及一般流形对偶仍需分别处理，详见 <a href="docs/LEAN-SCOPE.md">LEAN-SCOPE</a>。</p>
+<h2 id="section-7" tabindex="-1">五、两张图解决不同问题</h2>
+<p><strong>“知识先修图”</strong> 的箭头从先修条目指向后续条目，适合回答“读不懂这里，应该先补哪篇”。从条目点 <strong>“查看局部知识图”</strong>，比一开始看全图容易定位。</p>
+<p><strong>“Lean 机器依赖”</strong> 来自真实声明引用，画布箭头为“被引用声明→引用者”。用 <strong>“定位节点”</strong> 选择声明，先看 <strong>“一层相邻”</strong>，再按需要看“两层相邻”；“引用来源”可以区分“证明项引用”和“声明类型引用”，“包含基础库”可展开上游依赖。下载的原始JSON保留相反的引用记录方向，应读取方向字段。机器图能说明代码用了什么，不能代替对假设和数学含义的阅读。</p>
+<h2 id="section-8" tabindex="-1">六、笔记如何保留和迁移</h2>
+<p>在条目 <strong>“我的笔记”</strong> 中输入推导，界面会自动保存；“收藏条目”和“标记读完”由自己控制。记录存在当前浏览器中，切换设备、浏览器或访问地址后，不会自动同步。</p>
+<p>迁移时先在 <strong>“我的阅读”</strong> 点击 <strong>“导出阅读记录”</strong>，保存 <strong>TopoAtlas-Reading-Notes.json</strong>；到另一环境打开同版本项目，再点 <strong>“导入记录”</strong> 选择该文件。条目页的“导出全部笔记”使用同一完整记录格式。导入会合并收藏与已读；同一条目的笔记使用导入文本覆盖，所以目标环境若已有推导，应先导出它的记录。导入后打开原条目确认文字与状态。</p>
+<p>需要连续阅读时，用左下角 <strong>“完整阅读版”</strong>，或卷目录的 <strong>“本卷阅读版”</strong>；需要保留单篇，使用“打印”或“原始文档”。</p>
+<h2 id="section-9" tabindex="-1">七、能够检测理解的自测</h2>
+<p><strong>1. 顶点0、1、2之间都有边，是否必须检查 α 在面(0,1,2)上的上闭条件？</strong></p>
+<p>解答：不必。该三角面不在 COH-017 的实际面表中。三个顶点和三条边的存在不能自动补出一个面；若擅自补面，研究对象已经改变。</p>
+<p><strong>2. α²在某个面取1，为什么它的上同调类仍可为零？仅有总和为零够吗？</strong></p>
+<p>解答：零类要求是余边界，不要求逐面为零。本模型中总和为零够用，是因为已有对偶树原像和 h2Equiv 证明总和映射的核为零；在没有这个证明的一般模型中，不能直接下结论。</p>
+<p><strong>3. 将一次上循环 α 改成 α+δf，保持 β 上闭。两次杯积之差的原像是什么？</strong></p>
+<p>解答：f∪β。因为 f 为零次，δ(f∪β)=δf∪β+f∪δβ=δf∪β。若 β 不上闭，第二项不能直接删去。</p>
+<p><strong>4. 线性泛函 ℓ 满足 ℓ([α])=1、ℓ([β])=0，哪一个类给出配对 B(a,−)=ℓ？</strong></p>
+<p>解答：取 a=[β]。配对矩阵为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mtable"><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.61em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0</span></span></span><span style="top:-2.41em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span><span class="arraycolsep" style="width:0.5em;"></span><span class="arraycolsep" style="width:0.5em;"></span><span class="col-align-c"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.45em;"><span style="top:-3.61em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span><span style="top:-2.41em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.95em;"><span></span></span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span></span></span></span>，所以与 [α] 配对为1，与 [β] 配对为0；双线性把检查扩展到全部类。</p>
+<p><strong>5. 看到 finiteCupDuality 已核验，能否把一般 Poincaré 对偶标记为已完成？</strong></p>
+<p>解答：不能。先核对它的对象是当前九顶点复形和模二系数，再检查尚缺的几何、奇异模型及一般流形桥梁。把这句话和所缺条件写出来，比只记住声明名称更能检验理解。</p>
+</article></main>
+<footer>TopoAtlas · 学习安排与自测材料。具体时间为建议；不作为真实参与者试用记录。<a href="index.html">返回图志</a></footer>
+</body></html>

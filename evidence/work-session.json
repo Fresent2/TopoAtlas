@@ -1,0 +1,61 @@
+{
+  "started_at_utc": "2026-12-10T11:29:30Z",
+  "minimum_end_at_utc": "2026-12-10T14:29:30Z",
+  "requested_duration_minutes": 180,
+  "status": "completed",
+  "scope": [
+    "knowledge-library",
+    "lean-code-library",
+    "local-readable-app"
+  ],
+  "excluded": [
+    "geometry-laboratory",
+    "interactive-invariant-calculator"
+  ],
+  "finished_at_utc": "2026-12-10T14:29:30.987416+00:00",
+  "elapsed_seconds": 10800.987,
+  "elapsed_minutes": 180.016,
+  "minimum_duration_satisfied": true,
+  "duration_definition": "Actual wall-clock span of this development and verification session, not CPU time, a single compiler invocation, or the sum of parallel agent durations.",
+  "milestones": [
+    {
+      "at_utc": "2026-12-10T11:29:30Z",
+      "activity": "Began independent TopoAtlas implementation, content writing, Lean development and interface construction."
+    },
+    {
+      "at_utc": "2026-12-10T13:19:12.662061+00:00",
+      "activity": "Completed the final Lean source compilation and declaration/type/dependency/axiom audit.",
+      "evidence": "lean-verification.json"
+    },
+    {
+      "at_utc": "2026-12-10T13:22:13.373162+00:00",
+      "activity": "Completed an independent project rebuild with empty project cache, reused pinned mathlib cache, and seven rejected negative cases.",
+      "evidence": "lean-independent-verification.json"
+    },
+    {
+      "at_utc": "2026-12-10T13:55:01.575028+00:00",
+      "activity": "Completed candidate ZIP extraction, website rebuild and HTTP resource verification in a directory containing Chinese characters and a space.",
+      "evidence": "package-rehearsal.json"
+    },
+    {
+      "at_utc": "2026-12-10T14:04:42.267714+00:00",
+      "activity": "Completed the full isolated Node 20.11.1 validation, 24 tests, strict build and static release gate.",
+      "evidence": "node20-full-baseline.json"
+    },
+    {
+      "at_utc": "2026-12-10T14:13:53.081065+00:00",
+      "activity": "Validated and rebuilt the corrected COH-013 content on Node 20.11.1; no additional functional-test run is claimed for this content-only supplement.",
+      "evidence": "node20-content-supplement.json"
+    },
+    {
+      "at_utc": "2026-12-10T14:25:53.285881+00:00",
+      "activity": "Completed the recorded targeted mathematical and cross-author explanation review.",
+      "evidence": "targeted-mathematical-review.json"
+    },
+    {
+      "at_utc": "2026-12-10T14:29:30.987416+00:00",
+      "activity": "Froze release records after the requested minimum work period; final strict website build and exact-archive verification follow this checkpoint."
+    }
+  ],
+  "final_archive_verification": "Recorded separately after archive creation in TopoAtlas-Iteration-01.verification.json."
+}

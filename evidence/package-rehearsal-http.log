@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "resources": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 1391,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "assets/app.js",
+      "status": 200,
+      "bytes": 82433,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/core.js",
+      "status": 200,
+      "bytes": 7055,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "vendor/katex/katex.min.css",
+      "status": 200,
+      "bytes": 24793,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "data/atlas.js",
+      "status": 200,
+      "bytes": 15552755,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "reading.html",
+      "status": 200,
+      "bytes": 7903348,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "figures/cohomology/nine-vertex-torus.svg",
+      "status": 200,
+      "bytes": 43019,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "sources/lean/TopoAtlas/Cohomology/TorusCohomology.lean",
+      "status": 200,
+      "bytes": 7549,
+      "type": "text/plain; charset=utf-8"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "diagnosticOnly": true,
+  "mainScriptChanged": false,
+  "runs": [
+    {
+      "label": "node20-stream-1",
+      "exitCode": 0,
+      "seconds": 3.189,
+      "output": "Static release gate: PASSED — 8229/8229 checks passed; 0 errors.\n9 HTML documents, 2 CSS files, 693 references, 478 native article links.\n97 Markdown sources, 48 original SVGs, 29 audited Lean downloads.\nBrowser execution: not performed (including file://). Report: reports/static-release-validation.json\n\n"
+    },
+    {
+      "label": "node20-stream-2",
+      "exitCode": 0,
+      "seconds": 2.852,
+      "output": "Static release gate: PASSED — 8229/8229 checks passed; 0 errors.\n9 HTML documents, 2 CSS files, 693 references, 478 native article links.\n97 Markdown sources, 48 original SVGs, 29 audited Lean downloads.\nBrowser execution: not performed (including file://). Report: reports/static-release-validation.json\n\n"
+    },
+    {
+      "label": "node24-stream",
+      "exitCode": 0,
+      "seconds": 2.786,
+      "output": "Static release gate: PASSED — 8229/8229 checks passed; 0 errors.\n9 HTML documents, 2 CSS files, 693 references, 478 native article links.\n97 Markdown sources, 48 original SVGs, 29 audited Lean downloads.\nBrowser execution: not performed (including file://). Report: reports/static-release-validation.json\n\n"
+    },
+    {
+      "label": "node20-original",
+      "exitCode": "timeout",
+      "seconds": 12.023,
+      "output": "\n\nTIMEOUT12s\n"
+    }
+  ],
+  "resolutionApplied": true,
+  "resolution": "htmlTokens now yields every token to the unchanged validation loop instead of retaining a complete token array. No validation is omitted.",
+  "resolutionScriptSha256": "54693c95e00a65bb5119616dbe8c19bf8d045837d85a590b42bbb3535dc200b5",
+  "diagnosis": "The observed stall is sensitive to parsing implementation and diagnostic logging. The exact internal V8 cause was not established; available heap was not exhausted in the recorded runs.",
+  "memoryObservations": {
+    "node20HeapLimitBytes": 2197815296,
+    "node24HeapLimitBytes": 2348810240,
+    "node20HeapUsedBeforeObservedStallBytes": 168465440,
+    "node20RssBeforeObservedStallBytes": 273661952,
+    "explicit2048MiBOldSpaceDidNotResolveObservedStall": true
+  }
+}

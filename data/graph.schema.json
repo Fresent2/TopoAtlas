@@ -1,0 +1,13 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://topoatlas.local/schemas/graph.schema.json",
+ "title":"TopoAtlas semantic graph",
+ "type":"object",
+ "required":["schemaVersion","provenance","nodes","edges"],
+ "properties":{
+  "schemaVersion":{"const":1},
+  "provenance":{"const":"editorial-knowledge-prerequisites"},
+  "nodes":{"type":"array","items":{"type":"object","required":["id","title","module","kind"],"properties":{"id":{"type":"string"},"title":{"type":"string"},"module":{"type":"string"},"kind":{"type":"string"}}}},
+  "edges":{"type":"array","items":{"type":"object","required":["source","target","type","evidence"],"properties":{"source":{"type":"string"},"target":{"type":"string"},"type":{"enum":["prerequisite","related"]},"evidence":{"type":"string"}}}}
+ }
+}

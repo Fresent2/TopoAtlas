@@ -1,0 +1,388 @@
+[
+  {
+    "id": "chain-homotopy",
+    "title": "从链同伦到同调映射相等",
+    "subtitle": "真正构造商空间上的诱导映射",
+    "module": "homology",
+    "knowledge_ids": [
+      "FND-001",
+      "FND-002",
+      "FND-003",
+      "HOM-001",
+      "HOM-002",
+      "HOM-003"
+    ],
+    "scope_label": "任意环上三项链复形：已验证",
+    "status": "verified",
+    "goal": "f₁−g₁=d₂h₁+h₀d₁  ⇒  H₁(f)=H₁(g)",
+    "scope": "对任意环及三项模链复形，循环、边界和中间次数的同调模均由实际的核、像和商构造；链映射诱导映射由 mapQ 构造。证明链同伦方程导致两个商映射相等。",
+    "core_declaration": "TopoAtlas.ThreeTerm.ChainMap.homotopic_induce_same_map",
+    "steps": [
+      {
+        "title": "建立链复形",
+        "explanation": "用 d₁∘d₂=0 作为链复形的定义条件，并从该条件推出每个边界都是循环。",
+        "declarations": [
+          "TopoAtlas.ThreeTerm",
+          "TopoAtlas.ThreeTerm.boundaries_le_cycles"
+        ]
+      },
+      {
+        "title": "构造同调商模",
+        "explanation": "先把边界限制为循环模的子模，再取商；证明两个循环同类恰好等价于它们之差是边界。",
+        "declarations": [
+          "TopoAtlas.ThreeTerm.boundaryInCycles",
+          "TopoAtlas.ThreeTerm.Homology",
+          "TopoAtlas.ThreeTerm.classOf_eq_iff"
+        ]
+      },
+      {
+        "title": "下降链映射",
+        "explanation": "证明链映射保持循环与边界，从而实际定义商模上的线性映射。",
+        "declarations": [
+          "TopoAtlas.ThreeTerm.ChainMap.map_cycle",
+          "TopoAtlas.ThreeTerm.ChainMap.map_boundary",
+          "TopoAtlas.ThreeTerm.ChainMap.homologyMap"
+        ]
+      },
+      {
+        "title": "用链同伦比较代表元",
+        "explanation": "将链同伦方程限制到循环 z；h₀d₁z=0，故 f₁z−g₁z=d₂(h₁z) 是边界。",
+        "declarations": [
+          "TopoAtlas.ThreeTerm.ChainMap.homotopic_class_eq"
+        ]
+      },
+      {
+        "title": "从代表元推到整个商模",
+        "explanation": "每个同调类都有循环代表，由代表元上的相等得到两个线性映射相等。",
+        "declarations": [
+          "TopoAtlas.ThreeTerm.classOf_surjective",
+          "TopoAtlas.ThreeTerm.ChainMap.homotopic_induce_same_map"
+        ]
+      }
+    ],
+    "gaps": [
+      "尚未在所锁定的 mathlib 版本中构造连续同伦到奇异链同伦的棱柱算子桥梁。",
+      "这里是任意中间次数的三项代数命题；不是声称整个奇异同调同伦不变性已经在本项目重新完成。"
+    ],
+    "additional_declarations": [
+      "TopoAtlas.SingularDiscrete.higher_isZero",
+      "TopoAtlas.SingularDiscrete.finiteDiscreteH0Equiv",
+      "TopoAtlas.SingularDiscrete.pointH0Iso"
+    ]
+  },
+  {
+    "id": "cup-product",
+    "title": "任意次数的真实杯积构造",
+    "subtitle": "从交替面公式、杯一同伦到分次交换商",
+    "module": "cohomology",
+    "knowledge_ids": [
+      "COH-004",
+      "COH-005",
+      "COH-006",
+      "COH-007",
+      "COH-017",
+      "DUA-010",
+      "COH-008"
+    ],
+    "scope_label": "实际有序复形，所有自然次数p、q：已验证",
+    "status": "verified",
+    "goal": "Hᵖ(K;R)×Hᑫ(K;R)→Hᵖ⁺ᑫ(K;R)，含普通H⁰、结合单位律及分次交换律",
+    "scope": "对子列表闭合的严格有序复形，在任意交换环上定义真实交替面微分与前后面Alexander–Whitney公式，证明δ²=0、所有次数带符号Leibniz及实际循环商上的全p,q杯积。进一步显式构造cup₁并证明链同伦恒等式，推出完整分次交换律；零次分支保持普通H⁰。已验证双线性、结合律、单位和保实际严格单形映射的自然性；一般模型与9顶点例子有实际比较等价。 原商类型已有AddCommGroup/Module实例及cupBilinear；显式边界子模与投影核相等，并与标准子模商线性等价。",
+    "core_declaration": "TopoAtlas.Cohomology.General.cup_respects_cohomology",
+    "steps": [
+      {
+        "title": "明确单形及所有交替面",
+        "explanation": "单形为实际严格有序列表，且对子列表封闭。递归δ被证明等于Σ(-1)^i eraseIdx_i，随后证明对任意余链δ²=0。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.OrderedComplex",
+          "TopoAtlas.Cohomology.General.delta_eq_face_sum",
+          "TopoAtlas.Cohomology.General.delta_delta"
+        ]
+      },
+      {
+        "title": "证明任意次数Leibniz",
+        "explanation": "杯积用take(p+1)与drop p取得共享一个顶点的前后面；对p递归证明δ(f∪g)=δf∪g+(-1)^p f∪δg，而非预设该恒等式。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.cup",
+          "TopoAtlas.Cohomology.General.leibniz"
+        ]
+      },
+      {
+        "title": "下降商类并保留普通H⁰",
+        "explanation": "实际边界原像在空列表取值零；因此H⁰没有非零入边界。分别处理p=0、q=0与正次数，给出更换代表元的原像并证明全部次数杯积良定。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.Related",
+          "TopoAtlas.Cohomology.General.h0_class_eq_iff",
+          "TopoAtlas.Cohomology.General.cup_respects_cohomology",
+          "TopoAtlas.Cohomology.General.cupClass",
+          "TopoAtlas.Cohomology.General.supportedQuotientEquiv"
+        ]
+      },
+      {
+        "title": "建立运算规律",
+        "explanation": "原循环商已构造AddCommGroup和Module R实例，旧加法/数乘与实例定义相同；杯积打包为真实双线性映射，并证明结合、单位及保实际严格单形映射的逆变自然性。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.cup_add_left",
+          "TopoAtlas.Cohomology.General.cupClass_associative",
+          "TopoAtlas.Cohomology.General.cup_unit_left",
+          "TopoAtlas.Cohomology.General.cup_unit_right",
+          "TopoAtlas.Cohomology.General.ComplexMap.cup_naturality",
+          "TopoAtlas.Cohomology.General.cupBilinear"
+        ]
+      },
+      {
+        "title": "构造杯一同伦，证明分次交换",
+        "explanation": "cupOne是具体重叠面插入求和的递归实现。其δ恒等式把交换差变成显式余边界；零次因子由实际边上的常值关系单独处理，得到所有p,q的符号(-1)^(pq)。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.cupOne",
+          "TopoAtlas.Cohomology.General.cupOne_homotopy",
+          "TopoAtlas.Cohomology.General.cupOne_related",
+          "TopoAtlas.Cohomology.General.cupClass_graded_commutative"
+        ]
+      },
+      {
+        "title": "连接一般构造与可计算有限例子",
+        "explanation": "先证明一般列表模型与三骨架模型的H¹、H²及杯积兼容；再将9顶点模型完整嵌入一般模型，得到一般AW杯积的坐标公式xy′+yx′。",
+        "declarations": [
+          "TopoAtlas.Cohomology.Comparison.cup_comparison",
+          "TopoAtlas.Cohomology.TorusBridge.generalH1Equiv",
+          "TopoAtlas.Cohomology.TorusBridge.generalH2Equiv",
+          "TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates"
+        ]
+      }
+    ],
+    "additional_declarations": [
+      "TopoAtlas.Cohomology.LowDegree.SkeletonMap.cup_naturality",
+      "TopoAtlas.Cohomology.LowDegree.cup_add_left",
+      "TopoAtlas.Cohomology.LowDegree.cup_smul_right",
+      "TopoAtlas.Cohomology.LowDegree.cup_skew_commutative",
+      "TopoAtlas.Cohomology.TorusExample.h1Equiv",
+      "TopoAtlas.Cohomology.TorusExample.h2Equiv",
+      "TopoAtlas.Cohomology.TorusExample.alpha_cup_beta_generator",
+      "TopoAtlas.Cohomology.General.cup_smul_left",
+      "TopoAtlas.Cohomology.General.cup_smul_right",
+      "TopoAtlas.Cohomology.General.unitClass_nonzero",
+      "TopoAtlas.Cohomology.General.cup_related_left",
+      "TopoAtlas.Cohomology.General.cup_related_right",
+      "TopoAtlas.Cohomology.Comparison.h1Equiv",
+      "TopoAtlas.Cohomology.Comparison.h2Equiv"
+    ],
+    "gaps": [
+      "一般列表模型与任意连续空间奇异上同调之间的比较同构仍未构造。",
+      "自然性当前要求顶点映射保实际严格有序单形；不能直接声称所有连续映射或折叠单形的映射已覆盖。",
+      "全次数运算与分次交换律已证明，但尚未打包为单个分次直和环类型类。"
+    ]
+  },
+  {
+    "id": "higher-homotopy",
+    "title": "两种拼接为什么迫使交换性",
+    "subtitle": "Eckmann–Hilton 论证与真实高阶同伦群",
+    "module": "homotopy",
+    "knowledge_ids": [
+      "HTP-010",
+      "HTP-011"
+    ],
+    "scope_label": "抽象论证与 mathlib 拓扑应用：已验证",
+    "status": "verified",
+    "goal": "πₙ(X,x) 为交换群，n≥2",
+    "scope": "项目直接证明两种共有单位元并满足交换法则的运算必相同、交换且结合。另有一条透明的 mathlib 复用桥，将结论应用于其真实定义的高阶同伦群。",
+    "core_declaration": "TopoAtlas.Homotopy.higher_homotopy_commutative",
+    "steps": [
+      {
+        "title": "记录两个方向的拼接",
+        "explanation": "DoubleComposition 要求共同单位元以及二维交换法则，不预先要求交换性或结合性。",
+        "declarations": [
+          "TopoAtlas.Homotopy.DoubleComposition"
+        ]
+      },
+      {
+        "title": "两种运算其实相同",
+        "explanation": "把交换法则中的两个位置取为单位元，得到 horizontal=vertical。",
+        "declarations": [
+          "TopoAtlas.Homotopy.DoubleComposition.operations_agree"
+        ]
+      },
+      {
+        "title": "把两个非单位元放在对角位置",
+        "explanation": "再次使用交换法则，推出两个元素可以交换；同一结构还能推出结合性。",
+        "declarations": [
+          "TopoAtlas.Homotopy.DoubleComposition.horizontal_commutative",
+          "TopoAtlas.Homotopy.DoubleComposition.horizontal_associative"
+        ]
+      },
+      {
+        "title": "进入实际的高阶同伦群",
+        "explanation": "调用 mathlib 已验证的立方环路商及其 CommGroup 实例。该步骤明确标为已有成果复用，不计作项目原创拓扑构造。",
+        "declarations": [
+          "TopoAtlas.Homotopy.higher_homotopy_commutative"
+        ]
+      }
+    ],
+    "gaps": [
+      "抽象双运算的证明与高阶同伦群桥梁分开呈现。",
+      "立方环路、同伦商及交换群实例来自锁定版本的 mathlib；本项目没有声称原创这些已有成果。"
+    ]
+  },
+  {
+    "id": "cech-gauge",
+    "title": "有限取向符号的规范不变量",
+    "subtitle": "允许缺边缺面，连接加法余链与乘法符号",
+    "module": "characteristic",
+    "knowledge_ids": [
+      "CHR-004",
+      "CHR-005",
+      "CHR-006",
+      "CHR-007"
+    ],
+    "scope_label": "任意有序三骨架的F₂符号模型：已验证",
+    "status": "verified",
+    "goal": "a′ᵢⱼ=bᵢ+aᵢⱼ−bⱼ ⇒ [a′]=[a]；[a]=0 ⇔ 可选局部框架使全部边符号为+1",
+    "scope": "在真实有序骨架上定义一次闭余链和边界商，允许缺边及缺三角形。证明局部框架变化给出余边界；再证明F₂到整数±1的乘法符号转换与转移律，得到有限符号系统的取向障碍。旧CechOne模块另保留完整一骨架上的对称写法和回路例子。",
+    "core_declaration": "TopoAtlas.OrientationGauge.class_gauge_invariant",
+    "steps": [
+      {
+        "title": "保留神经实际存在的单形",
+        "explanation": "使用实际边和三角形谓词；不因三个顶点存在便填入三角形。闭性只在实际三角形上要求。",
+        "declarations": [
+          "TopoAtlas.Cohomology.LowDegree.ThreeSkeleton",
+          "TopoAtlas.Cohomology.LowDegree.Cycle1"
+        ]
+      },
+      {
+        "title": "构造局部框架变化",
+        "explanation": "用bᵢ+aᵢⱼ−bⱼ定义新余链，并证明三角形闭性、复合律和逆变换。",
+        "declarations": [
+          "TopoAtlas.OrientationGauge.gauge",
+          "TopoAtlas.OrientationGauge.gauge_add",
+          "TopoAtlas.OrientationGauge.gauge_inverse"
+        ]
+      },
+      {
+        "title": "证明实际商类不变",
+        "explanation": "明确给出差余链的零次原像−b，所以两个闭余链在同一个实际H¹商中相等。",
+        "declarations": [
+          "TopoAtlas.OrientationGauge.gauge_related",
+          "TopoAtlas.OrientationGauge.class_gauge_invariant"
+        ]
+      },
+      {
+        "title": "把加法类翻译成乘法符号",
+        "explanation": "sign(0)=1、sign(1)=−1；证明加法对应乘法、三角形转移律与框架反号公式，并刻画何时能令所有实际边的符号为正。",
+        "declarations": [
+          "TopoAtlas.OrientationGauge.sign_add",
+          "TopoAtlas.OrientationGauge.transition_cocycle",
+          "TopoAtlas.OrientationGauge.transition_gauge",
+          "TopoAtlas.OrientationGauge.class_zero_iff_positive_frames"
+        ]
+      },
+      {
+        "title": "检查不变量确实可以非零",
+        "explanation": "在缺少二维面的三边回路上给出具体F₂转移数据，holonomy为1，从而商类非零；尚未把这个有限例子直接识别为几何Möbius丛。",
+        "declarations": [
+          "TopoAtlas.Examples.mobius_holonomy",
+          "TopoAtlas.Examples.mobius_class_nontrivial"
+        ]
+      }
+    ],
+    "gaps": [
+      "尚未把一般实向量丛的连续转移矩阵及其行列式符号构造成该有限模型。",
+      "覆盖神经、良覆盖条件及Čech—奇异上同调比较仍需拓扑桥梁。",
+      "本有限取向符号定理不等同于一般Stiefel–Whitney类体系的存在性、自然性和分类理论。"
+    ],
+    "additional_declarations": [
+      "TopoAtlas.CechOne.class_gauge_invariant",
+      "TopoAtlas.CechOne.class_trivial_iff"
+    ]
+  },
+  {
+    "id": "intersection-pairing",
+    "title": "有限复形上的完整分类与杯积对偶",
+    "subtitle": "从显式原像到真正的线性对偶同构",
+    "module": "duality",
+    "knowledge_ids": [
+      "COH-004",
+      "COH-006",
+      "DUA-009",
+      "DUA-010",
+      "COH-017"
+    ],
+    "scope_label": "9顶点模型：全次数分类与H¹完美杯积对偶已验证",
+    "status": "verified",
+    "goal": "(H⁰,H¹,H²)≃ₗ(F₂,F₂²,F₂)，n≥3时Hⁿ=0；H¹≃ₗHom(H¹,F₂)",
+    "scope": "在明确列出的9顶点、27边、18面有序复形上，循环商已具有实际模结构。生成树和双树原像给出H¹、H²的线性等价；连接性证明H⁰≃R，面维数证明n≥3消失，后二者适用于任意交换环。F₂上的实际AW杯积与面迹给出xy′+yx′，并为任意线性泛函显式构造杯积对偶类，得到H¹到其线性对偶的同构。",
+    "core_declaration": "TopoAtlas.Cohomology.TorusBridge.finiteCupDuality",
+    "steps": [
+      {
+        "title": "固定支持并确定零次与高次",
+        "explanation": "所有单形由18个面及子列表生成。生成树说明零次闭余链在所有顶点取值相同；不存在四顶点单形，因此H⁰≃R且n≥3全部消失。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusBridge.orderedComplex",
+          "TopoAtlas.Cohomology.TorusBridge.generalH0LinearEquiv",
+          "TopoAtlas.Cohomology.TorusBridge.higher_class_eq_zero"
+        ]
+      },
+      {
+        "title": "把一次类规约到两个周期",
+        "explanation": "沿显式生成树积分，给出任意一次闭余链减去xα+yβ后的零次原像。由此构造H¹与F₂²的双向逆，而不是仅报告矩阵秩。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusExample.normalization_on_edges",
+          "TopoAtlas.Cohomology.TorusExample.cocycle_related_basis",
+          "TopoAtlas.Cohomology.TorusExample.h1Equiv",
+          "TopoAtlas.Cohomology.TorusBridge.generalH1LinearEquiv"
+        ]
+      },
+      {
+        "title": "把二次类规约到总迹",
+        "explanation": "双图生成树的子树求和给出任意二余链减去总迹乘单面生成元后的原像；故总迹完整区分H²。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusExample.trace_normalization_on_faces",
+          "TopoAtlas.Cohomology.TorusExample.cocycle2_related_trace",
+          "TopoAtlas.Cohomology.TorusExample.h2Equiv",
+          "TopoAtlas.Cohomology.TorusBridge.generalH2LinearEquiv"
+        ]
+      },
+      {
+        "title": "计算真实杯积矩阵",
+        "explanation": "利用杯积双线性与四个生成元配对，推出所有一次类的迹配对公式xy′+yx′，并得到α²=β²=0、αβ生成H²。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusExample.cupPairing_coordinates",
+          "TopoAtlas.Cohomology.TorusExample.alpha_square_zero",
+          "TopoAtlas.Cohomology.TorusExample.beta_square_zero",
+          "TopoAtlas.Cohomology.TorusExample.alpha_cup_beta_generator"
+        ]
+      },
+      {
+        "title": "构造真正的完美线性对偶",
+        "explanation": "先用两个生成元检测单射性，再对任意线性泛函f选择坐标(f(β),f(α))的实际上同调类并验证其杯积求值恰是f。由此得到H¹≃ₗHom(H¹,F₂)，不仅是非退化性的名字。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusBridge.generalCupPairing_injective",
+          "TopoAtlas.Cohomology.TorusBridge.generalCupPairing_surjective",
+          "TopoAtlas.Cohomology.TorusBridge.finiteCupDuality",
+          "TopoAtlas.Cohomology.TorusBridge.finiteCupDuality_apply"
+        ]
+      },
+      {
+        "title": "把结果运回一般次数的AW库",
+        "explanation": "用18个面及其所有子列表构造一般有序复形，并证明其三骨架就是本例；H¹/H²等价与杯积比较把完整坐标公式运输回通用杯积。",
+        "declarations": [
+          "TopoAtlas.Cohomology.TorusBridge.orderedComplex",
+          "TopoAtlas.Cohomology.TorusBridge.lowSkeleton_eq",
+          "TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates"
+        ]
+      }
+    ],
+    "gaps": [
+      "有限复形的几何实现与标准拓扑环面之间的同胚尚未在Lean中构造。",
+      "尚未构造该单纯上同调与一般奇异上同调的比较同构。",
+      "任意闭曲面的对偶胞腔、帽积及一般Poincaré对偶仍是后续目标；另有独立的任意有限秩辛形式代数模块。"
+    ],
+    "additional_declarations": [
+      "TopoAtlas.Duality.intersection_nondegenerate",
+      "TopoAtlas.Duality.intersection_right_nondegenerate",
+      "TopoAtlas.Cohomology.TorusExample.h1_ncard",
+      "TopoAtlas.Cohomology.TorusExample.h2_ncard",
+      "TopoAtlas.Cohomology.TorusExample.cupPairing_nondegenerate",
+      "TopoAtlas.Cohomology.TorusExample.trace_delta1"
+    ]
+  }
+]

@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-12-10T13:57:54.398620+00:00",
+  "status": "verified",
+  "verification_kind": "candidate-package-byte-integrity",
+  "artifact_role": "candidate",
+  "candidate_file_name": "TopoAtlas-candidate.zip",
+  "candidate_sha256": "c5536cc5f8f909e1ddde90dae17aee4a3c59b133c8c55748de942d937e11d383",
+  "expected_candidate_sha256": "c5536cc5f8f909e1ddde90dae17aee4a3c59b133c8c55748de942d937e11d383",
+  "candidate_size_bytes": 8233612,
+  "proof_snapshot": "2026-12-10T13:19:12.662061+00:00",
+  "mathematical_compilation_rerun": false,
+  "method": "Read ZIP members without extraction; compare frozen proof hashes, copied audit scripts, catalogs, environment exports, graphs, site payload and every downloadable Lean source.",
+  "source_checks": [
+    {
+      "path": "Audit.lean",
+      "expected_sha256": "03fe744a09fd9887c854abd60dde06282a033a600f8691c30999cd07b1a58dec",
+      "archived_sha256": "03fe744a09fd9887c854abd60dde06282a033a600f8691c30999cd07b1a58dec",
+      "matches": true,
+      "download_path": "dist/sources/lean/Audit.lean",
+      "download_sha256": "03fe744a09fd9887c854abd60dde06282a033a600f8691c30999cd07b1a58dec",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas.lean",
+      "expected_sha256": "bb94f9316b4819fff923daba490f8f6cef677761d5ee687d3ae54f34d7134864",
+      "archived_sha256": "bb94f9316b4819fff923daba490f8f6cef677761d5ee687d3ae54f34d7134864",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas.lean",
+      "download_sha256": "bb94f9316b4819fff923daba490f8f6cef677761d5ee687d3ae54f34d7134864",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/CharacteristicClasses/CechOne.lean",
+      "expected_sha256": "dd5985591da573f0ea7f94757adfbbb21427ba4e96f8b0cce09ca03a441cc988",
+      "archived_sha256": "dd5985591da573f0ea7f94757adfbbb21427ba4e96f8b0cce09ca03a441cc988",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/CharacteristicClasses/CechOne.lean",
+      "download_sha256": "dd5985591da573f0ea7f94757adfbbb21427ba4e96f8b0cce09ca03a441cc988",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
+      "expected_sha256": "660f11b271e7b7a30167cbabeea5cb450e203c70e6110ed41f7f5388023f7d1a",
+      "archived_sha256": "660f11b271e7b7a30167cbabeea5cb450e203c70e6110ed41f7f5388023f7d1a",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
+      "download_sha256": "660f11b271e7b7a30167cbabeea5cb450e203c70e6110ed41f7f5388023f7d1a",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/CupBilinearity.lean",
+      "expected_sha256": "9d484e4002766b3201290a8c6231db09bb861b8e9bab7bc033f2822346878405",
+      "archived_sha256": "9d484e4002766b3201290a8c6231db09bb861b8e9bab7bc033f2822346878405",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/CupBilinearity.lean",
+      "download_sha256": "9d484e4002766b3201290a8c6231db09bb861b8e9bab7bc033f2822346878405",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/CupNaturality.lean",
+      "expected_sha256": "0e7dad3e87ddde00ace0e3a852ca0350dc2d0005d6f23ef02f5aec43521ab52a",
+      "archived_sha256": "0e7dad3e87ddde00ace0e3a852ca0350dc2d0005d6f23ef02f5aec43521ab52a",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/CupNaturality.lean",
+      "download_sha256": "0e7dad3e87ddde00ace0e3a852ca0350dc2d0005d6f23ef02f5aec43521ab52a",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/CupOne.lean",
+      "expected_sha256": "7ee96991c2ca5de206df4d873e51fd2d345b246c47c8c099f538e9c9c056cfae",
+      "archived_sha256": "7ee96991c2ca5de206df4d873e51fd2d345b246c47c8c099f538e9c9c056cfae",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/CupOne.lean",
+      "download_sha256": "7ee96991c2ca5de206df4d873e51fd2d345b246c47c8c099f538e9c9c056cfae",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GeneralCohomology.lean",
+      "expected_sha256": "4c3385fe94a34247fd403c52eb0284ba50e6a6af4af6b376582d2e297d2ad4b3",
+      "archived_sha256": "4c3385fe94a34247fd403c52eb0284ba50e6a6af4af6b376582d2e297d2ad4b3",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GeneralCohomology.lean",
+      "download_sha256": "4c3385fe94a34247fd403c52eb0284ba50e6a6af4af6b376582d2e297d2ad4b3",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GeneralCup.lean",
+      "expected_sha256": "6f6aebbdf806815defd3073292034a8496da9d895035490ba99202a3618a4678",
+      "archived_sha256": "6f6aebbdf806815defd3073292034a8496da9d895035490ba99202a3618a4678",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GeneralCup.lean",
+      "download_sha256": "6f6aebbdf806815defd3073292034a8496da9d895035490ba99202a3618a4678",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GeneralModule.lean",
+      "expected_sha256": "7d90f67841651647333b7097de4a03ae31710bef6874d1f30a4d7a2cfc761f54",
+      "archived_sha256": "7d90f67841651647333b7097de4a03ae31710bef6874d1f30a4d7a2cfc761f54",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GeneralModule.lean",
+      "download_sha256": "7d90f67841651647333b7097de4a03ae31710bef6874d1f30a4d7a2cfc761f54",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GeneralNaturality.lean",
+      "expected_sha256": "53dcf992ef8b1ef3367988e11ea8c8fbf77911b154fd1aba6b2176eb62be5493",
+      "archived_sha256": "53dcf992ef8b1ef3367988e11ea8c8fbf77911b154fd1aba6b2176eb62be5493",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GeneralNaturality.lean",
+      "download_sha256": "53dcf992ef8b1ef3367988e11ea8c8fbf77911b154fd1aba6b2176eb62be5493",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GeneralOperations.lean",
+      "expected_sha256": "68bbfa88264a62f4eb9a2f1f9414693d2b50e5c0d5d4f0f874854bd300fe9e6d",
+      "archived_sha256": "68bbfa88264a62f4eb9a2f1f9414693d2b50e5c0d5d4f0f874854bd300fe9e6d",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GeneralOperations.lean",
+      "download_sha256": "68bbfa88264a62f4eb9a2f1f9414693d2b50e5c0d5d4f0f874854bd300fe9e6d",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/GradedCommutativity.lean",
+      "expected_sha256": "109433b612bc8290d847e859a2cf1b869aa0e72ddfa327c80f98555dcc9ce2de",
+      "archived_sha256": "109433b612bc8290d847e859a2cf1b869aa0e72ddfa327c80f98555dcc9ce2de",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/GradedCommutativity.lean",
+      "download_sha256": "109433b612bc8290d847e859a2cf1b869aa0e72ddfa327c80f98555dcc9ce2de",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/LowDegreeComparison.lean",
+      "expected_sha256": "88cd8457a12b74eb0cb65b52a0e57de49fe3bda8aa48b50ddcac1267937acec2",
+      "archived_sha256": "88cd8457a12b74eb0cb65b52a0e57de49fe3bda8aa48b50ddcac1267937acec2",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/LowDegreeComparison.lean",
+      "download_sha256": "88cd8457a12b74eb0cb65b52a0e57de49fe3bda8aa48b50ddcac1267937acec2",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/LowDegreeCup.lean",
+      "expected_sha256": "de3263ed4bbbb1f40d2adcc7c985de21d0433c59c01d072a755f7a13cd86e3cd",
+      "archived_sha256": "de3263ed4bbbb1f40d2adcc7c985de21d0433c59c01d072a755f7a13cd86e3cd",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/LowDegreeCup.lean",
+      "download_sha256": "de3263ed4bbbb1f40d2adcc7c985de21d0433c59c01d072a755f7a13cd86e3cd",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/ProductDescent.lean",
+      "expected_sha256": "0a10ccf8ef8649bb0957fb45965e62e5af5eb23c78e828e049ee983b9655421b",
+      "archived_sha256": "0a10ccf8ef8649bb0957fb45965e62e5af5eb23c78e828e049ee983b9655421b",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/ProductDescent.lean",
+      "download_sha256": "0a10ccf8ef8649bb0957fb45965e62e5af5eb23c78e828e049ee983b9655421b",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusCertificates.lean",
+      "expected_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+      "archived_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusCertificates.lean",
+      "download_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusCohomology.lean",
+      "expected_sha256": "027adb64e28b5e7c08f8c9d14db49afc583786041342f9dbbc3f77a676ef1145",
+      "archived_sha256": "027adb64e28b5e7c08f8c9d14db49afc583786041342f9dbbc3f77a676ef1145",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusCohomology.lean",
+      "download_sha256": "027adb64e28b5e7c08f8c9d14db49afc583786041342f9dbbc3f77a676ef1145",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusCupExample.lean",
+      "expected_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+      "archived_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusCupExample.lean",
+      "download_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusDuality.lean",
+      "expected_sha256": "2967cc0677f8097e22c236fbdec7eeece40ab4b1c34c7daeca596fd58eac5449",
+      "archived_sha256": "2967cc0677f8097e22c236fbdec7eeece40ab4b1c34c7daeca596fd58eac5449",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusDuality.lean",
+      "download_sha256": "2967cc0677f8097e22c236fbdec7eeece40ab4b1c34c7daeca596fd58eac5449",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusGeneralBridge.lean",
+      "expected_sha256": "8edde0f2f2f7e0c455e35df0318e1f47cb97e9cc7329c75a1a92c8c183fb1479",
+      "archived_sha256": "8edde0f2f2f7e0c455e35df0318e1f47cb97e9cc7329c75a1a92c8c183fb1479",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusGeneralBridge.lean",
+      "download_sha256": "8edde0f2f2f7e0c455e35df0318e1f47cb97e9cc7329c75a1a92c8c183fb1479",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusLinear.lean",
+      "expected_sha256": "2ae31024f29cb0c988fe2bf2128e5320e4adb6c225efc129d1e3cabafe86deb0",
+      "archived_sha256": "2ae31024f29cb0c988fe2bf2128e5320e4adb6c225efc129d1e3cabafe86deb0",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusLinear.lean",
+      "download_sha256": "2ae31024f29cb0c988fe2bf2128e5320e4adb6c225efc129d1e3cabafe86deb0",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Cohomology/TorusPerfectPairing.lean",
+      "expected_sha256": "584d43d8c0ff1feb1d6421a3655f3a0ccb6d419939f33a598559e7bae321c74a",
+      "archived_sha256": "584d43d8c0ff1feb1d6421a3655f3a0ccb6d419939f33a598559e7bae321c74a",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Cohomology/TorusPerfectPairing.lean",
+      "download_sha256": "584d43d8c0ff1feb1d6421a3655f3a0ccb6d419939f33a598559e7bae321c74a",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Duality/IntersectionForm.lean",
+      "expected_sha256": "71435eeab23433b098e68c7e89543f3128abbad08553262e981483f30f4f8401",
+      "archived_sha256": "71435eeab23433b098e68c7e89543f3128abbad08553262e981483f30f4f8401",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Duality/IntersectionForm.lean",
+      "download_sha256": "71435eeab23433b098e68c7e89543f3128abbad08553262e981483f30f4f8401",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Examples.lean",
+      "expected_sha256": "4ed03dbe8d5e0a82b48766823c0a878a6a225a2aab26a457ead3f31433cad0a2",
+      "archived_sha256": "4ed03dbe8d5e0a82b48766823c0a878a6a225a2aab26a457ead3f31433cad0a2",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Examples.lean",
+      "download_sha256": "4ed03dbe8d5e0a82b48766823c0a878a6a225a2aab26a457ead3f31433cad0a2",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Foundations/ChainComplex.lean",
+      "expected_sha256": "c4a4840cdfba31456aa48c952f859215fcc39e1dc72a26e1162474f447639ad2",
+      "archived_sha256": "c4a4840cdfba31456aa48c952f859215fcc39e1dc72a26e1162474f447639ad2",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Foundations/ChainComplex.lean",
+      "download_sha256": "c4a4840cdfba31456aa48c952f859215fcc39e1dc72a26e1162474f447639ad2",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Homology/InducedMaps.lean",
+      "expected_sha256": "81321f1e27d4b7ec73ecc8daf3369142c510768190b78b1fa484dcc7e0908889",
+      "archived_sha256": "81321f1e27d4b7ec73ecc8daf3369142c510768190b78b1fa484dcc7e0908889",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Homology/InducedMaps.lean",
+      "download_sha256": "81321f1e27d4b7ec73ecc8daf3369142c510768190b78b1fa484dcc7e0908889",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Homology/SingularDiscrete.lean",
+      "expected_sha256": "4615396afc41ab2ac4194d7f6bf4e56df88ac1a6227cda5a29cd9ac5e0c12257",
+      "archived_sha256": "4615396afc41ab2ac4194d7f6bf4e56df88ac1a6227cda5a29cd9ac5e0c12257",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Homology/SingularDiscrete.lean",
+      "download_sha256": "4615396afc41ab2ac4194d7f6bf4e56df88ac1a6227cda5a29cd9ac5e0c12257",
+      "download_matches": true
+    },
+    {
+      "path": "TopoAtlas/Homotopy/EckmannHilton.lean",
+      "expected_sha256": "82eb85727035a04b15463dc2034fb1ca2941357bf265e068ca0040442f1a2ec6",
+      "archived_sha256": "82eb85727035a04b15463dc2034fb1ca2941357bf265e068ca0040442f1a2ec6",
+      "matches": true,
+      "download_path": "dist/sources/lean/TopoAtlas/Homotopy/EckmannHilton.lean",
+      "download_sha256": "82eb85727035a04b15463dc2034fb1ca2941357bf265e068ca0040442f1a2ec6",
+      "download_matches": true
+    },
+    {
+      "path": "lake-manifest.json",
+      "expected_sha256": "c42926a59b0852ab65b0a1dd3d42668e8904a05d40f2046da69fc1fea0cd2297",
+      "archived_sha256": "c42926a59b0852ab65b0a1dd3d42668e8904a05d40f2046da69fc1fea0cd2297",
+      "matches": true
+    },
+    {
+      "path": "lakefile.toml",
+      "expected_sha256": "c556247a93733a74bd85425a8956c8cd98c18ee61ed0c1bf67d70b0a996e276e",
+      "archived_sha256": "c556247a93733a74bd85425a8956c8cd98c18ee61ed0c1bf67d70b0a996e276e",
+      "matches": true
+    },
+    {
+      "path": "lean-toolchain",
+      "expected_sha256": "e8173aad377a6d70041e5f7a5d8895ed587628f5cab243c53a18c40a1b7b6bf8",
+      "archived_sha256": "e8173aad377a6d70041e5f7a5d8895ed587628f5cab243c53a18c40a1b7b6bf8",
+      "matches": true
+    }
+  ],
+  "script_checks": [
+    {
+      "path": "scripts/lean-audit.py",
+      "expected_sha256": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
+      "archived_sha256": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
+      "matches": true
+    },
+    {
+      "path": "scripts/lean-clean-verify.py",
+      "expected_sha256": "435090c4595198802bd48a0ef30fb41bb812759984b25fde55e045be6f92045d",
+      "archived_sha256": "435090c4595198802bd48a0ef30fb41bb812759984b25fde55e045be6f92045d",
+      "matches": true
+    },
+    {
+      "path": "scripts/lean-generate-torus.py",
+      "expected_sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+      "archived_sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+      "matches": true
+    },
+    {
+      "path": "scripts/lean-inventory.py",
+      "expected_sha256": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
+      "archived_sha256": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
+      "matches": true
+    }
+  ],
+  "report_checks": [
+    {
+      "path": "reports/lean-verification.json",
+      "sha256": "8867cbfc3923d5aea47f54fe2a5d67dd21eae99dd7e2b2aef39ba44983e08048",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-last-attempt.json",
+      "sha256": "4070162e11dcc4f918eaf5734d86d2a964501b79e2a241b1d13eaa87a7e6b35e",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-catalog.json",
+      "sha256": "d51da89cf349bde27b43e18a22044ece7bf4f44b35436990083b4fea19830119",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-environment.json",
+      "sha256": "b710ae0cadc42601882f2bb5e0a70885fbf969fd8f3dfe4116e3bd44f264cd3d",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-selected.json",
+      "sha256": "097f4769177876ca71585864d0604763189039ce54d66f2c0dd38619ec308565",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-dependencies.json",
+      "sha256": "e8d8bec04bd5ecce6b849eb7c253a3e6251d4a2deaa1060a1b25fb7dd0becca7",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-core-trails.json",
+      "sha256": "2be102409ffc3557522994dee24270f121d6c860f979646f86e04e1e7c49ad99",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-independent-verification.json",
+      "sha256": "e01e34e7647ed5e719d24b8e919d244f3744510ee95c3abed7a327c8112818e8",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-platform-regression.json",
+      "sha256": "c9440c982ec6c827b6345ffc3ef282afe50684b851175e90c34c248fafcc332d",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-generator-reproducibility.json",
+      "sha256": "260de7420bf3d6db6dba708355affa7debdb13d67d3336d3a71302a76bc8bfb8",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-torus-certificates.json",
+      "sha256": "4946d1e6f52e7d312b419ce7409a6af30e3fe5c942b535b20aa730df54b01ccf",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    },
+    {
+      "path": "reports/lean-release-check.json",
+      "sha256": "2a5f6317bc7a2c9a1afdc0eed3dd31d1c4a03ca4953bf4927a24b0ca93a94067",
+      "matches_workspace": true,
+      "browser_evidence_matches": true
+    }
+  ],
+  "checks": {
+    "candidate_sha256_matches": true,
+    "member_names_unique_and_safe": true,
+    "all_29_sources_match_frozen_hashes": true,
+    "all_29_download_copies_match": true,
+    "all_29_embedded_source_copies_match": true,
+    "lock_files_match": true,
+    "all_four_audit_scripts_match": true,
+    "all_436_explicit_declarations_present": true,
+    "catalog_environment_inventory_match": true,
+    "raw_dependencies_match_expression_exports": true,
+    "website_catalog_graph_audit_trails_match": true,
+    "all_knowledge_links_resolve": true,
+    "no_lake_cache_or_olean_files": true,
+    "no_probe_draft_fixture_or_working_logs": true,
+    "lean_reproduction_documentation_included": true
+  },
+  "errors": [],
+  "archive_entries": 772,
+  "lean_source_files": 29,
+  "downloadable_lean_source_files": 29,
+  "lock_files": 3,
+  "explicit_declarations": 436,
+  "theorems": 261,
+  "definitions": 166,
+  "structures": 9,
+  "dependency_nodes": 1392,
+  "dependency_edges": 22473,
+  "lean_version": "4.26.0",
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "finite_pairing_scope": "本版已对指定九顶点有序复形的实际 H¹(K;F₂)，证明由杯积及全部18面之和的模2求值诱导的 H¹≃ₗHom_F₂(H¹,F₂) 线性同构；尚未构造该复形几何实现与标准环面的同胚、与奇异上同调的比较，也未证明任意闭流形的一般 Poincaré 对偶。",
+  "finished_at": "2026-12-10T13:57:55.253762+00:00"
+}

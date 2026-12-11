@@ -1,0 +1,226 @@
+{
+  "scope": "Independent read-only release-content availability check; no article or Lean source changes and no repeated proof audit.",
+  "entry_count": 97,
+  "proof_level_counts": {
+    "complete": 41,
+    "worked-example": 14,
+    "definition": 17,
+    "outline": 21,
+    "overview": 4
+  },
+  "proof_level_labels": {
+    "complete": "完整证明",
+    "worked-example": "完整算例",
+    "definition": "定义",
+    "outline": "证明纲要",
+    "overview": "综述"
+  },
+  "exercise_coverage": {
+    "entries_with_exercise_section": 97,
+    "entries_with_answer_inside_exercise_section": 97,
+    "entries_with_both": 97,
+    "section_title_explicitly_mentions_answers": 94,
+    "answers_present_under_differently_named_exercise_heading": [
+      "COH-003",
+      "COH-010",
+      "FND-016"
+    ],
+    "missing_exercises_or_answers": [],
+    "method": "Markdown heading containing 练习/自测/思考题, plus an explicit bold 解答/答案 marker before the next same-or-higher-level heading."
+  },
+  "svg_assets_total": 48,
+  "distinct_svg_assets_referenced": 48,
+  "unreferenced_svg_assets": [],
+  "figure_count_note": "svg_assets counts files owned by the volume directory; distinct_figures_referenced includes shared figures. HOM-014 also reuses one foundation figure, so summing references would double-count it.",
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "数学基础",
+      "entries": 16,
+      "svg_assets": 8,
+      "distinct_figures_referenced": 8,
+      "cross_volume_figures": [],
+      "entries_with_exercises_and_answers": 16,
+      "proof_levels": {
+        "definition": 6,
+        "complete": 9,
+        "overview": 1
+      },
+      "static_volume": "dist/volumes/foundations.html",
+      "static_volume_contains_all_entries": true
+    },
+    {
+      "id": "homology",
+      "title": "同调理论",
+      "entries": 18,
+      "svg_assets": 10,
+      "distinct_figures_referenced": 11,
+      "cross_volume_figures": [
+        "figures/foundations/cw-torus.svg"
+      ],
+      "entries_with_exercises_and_answers": 18,
+      "proof_levels": {
+        "definition": 3,
+        "complete": 9,
+        "outline": 2,
+        "worked-example": 3,
+        "overview": 1
+      },
+      "static_volume": "dist/volumes/homology.html",
+      "static_volume_contains_all_entries": true
+    },
+    {
+      "id": "cohomology",
+      "title": "上同调理论",
+      "entries": 17,
+      "svg_assets": 6,
+      "distinct_figures_referenced": 6,
+      "cross_volume_figures": [],
+      "entries_with_exercises_and_answers": 17,
+      "proof_levels": {
+        "worked-example": 4,
+        "complete": 9,
+        "definition": 1,
+        "outline": 2,
+        "overview": 1
+      },
+      "static_volume": "dist/volumes/cohomology.html",
+      "static_volume_contains_all_entries": true
+    },
+    {
+      "id": "homotopy",
+      "title": "同伦群理论",
+      "entries": 16,
+      "svg_assets": 8,
+      "distinct_figures_referenced": 8,
+      "cross_volume_figures": [],
+      "entries_with_exercises_and_answers": 16,
+      "proof_levels": {
+        "definition": 3,
+        "complete": 4,
+        "worked-example": 3,
+        "outline": 5,
+        "overview": 1
+      },
+      "static_volume": "dist/volumes/homotopy.html",
+      "static_volume_contains_all_entries": true
+    },
+    {
+      "id": "characteristic",
+      "title": "示性类理论",
+      "entries": 16,
+      "svg_assets": 8,
+      "distinct_figures_referenced": 8,
+      "cross_volume_figures": [],
+      "entries_with_exercises_and_answers": 16,
+      "proof_levels": {
+        "definition": 2,
+        "complete": 5,
+        "worked-example": 2,
+        "outline": 7
+      },
+      "static_volume": "dist/volumes/characteristic.html",
+      "static_volume_contains_all_entries": true
+    },
+    {
+      "id": "duality",
+      "title": "Poincaré 对偶",
+      "entries": 14,
+      "svg_assets": 8,
+      "distinct_figures_referenced": 8,
+      "cross_volume_figures": [],
+      "entries_with_exercises_and_answers": 14,
+      "proof_levels": {
+        "complete": 5,
+        "definition": 2,
+        "outline": 5,
+        "worked-example": 2
+      },
+      "static_volume": "dist/volumes/duality.html",
+      "static_volume_contains_all_entries": true
+    }
+  ],
+  "readme_recommended_entrances": [
+    {
+      "recommendation": "初次建立同调语言",
+      "route": "#/paths/first-homology",
+      "pathway_title": "从边界到同调",
+      "entry_count": 11,
+      "exists": true
+    },
+    {
+      "recommendation": "学习上同调的乘法",
+      "route": "#/volume/cohomology",
+      "entries": [
+        "COH-004",
+        "COH-005",
+        "COH-006"
+      ],
+      "exists": true
+    },
+    {
+      "recommendation": "看文字证明如何进入Lean",
+      "route": "#/lean",
+      "formal_pathway_ids": [
+        "chain-homotopy",
+        "cup-product",
+        "higher-homotopy",
+        "cech-gauge",
+        "intersection-pairing"
+      ],
+      "all_core_declarations_exist": true,
+      "exists": true
+    },
+    {
+      "recommendation": "理解示性类的几何意义",
+      "route": "#/volume/characteristic",
+      "entries": [
+        "CHR-002",
+        "CHR-004",
+        "CHR-006"
+      ],
+      "exists": true
+    },
+    {
+      "recommendation": "研读对偶",
+      "route": "#/volume/duality",
+      "entries": [
+        "DUA-003",
+        "DUA-004",
+        "DUA-006",
+        "DUA-008"
+      ],
+      "exists": true
+    },
+    {
+      "recommendation": "连续阅读或打印",
+      "file": "dist/reading.html",
+      "all_97_article_anchors_exist": true,
+      "six_volume_files_exist": true,
+      "exists": true
+    }
+  ],
+  "readme_recommended_entrances_all_exist": true,
+  "all_five_reading_pathways_resolve": true,
+  "all_six_volume_starts_resolve": true,
+  "start_html_and_dist_index_exist": true,
+  "source_snapshot_sha256": "507db1ef671db62d819f1e182f8254ef5c92dc9916320617f6ec25b4fffa6012",
+  "snapshot_hash_method": "SHA-256 of sorted catalog/entry paths plus README/modules/pathways, each UTF-8 path and raw file bytes separated by NUL.",
+  "limitations": "This verifies static entry, route, declaration, file and reading-anchor availability; browser-interaction acceptance is recorded separately.",
+  "reviewed_at_utc": "2026-12-10T14:12:52Z",
+  "snapshot_input_file_count": 103,
+  "verified_build_snapshot": {
+    "generatedAt": "2026-12-10T14:12:39.105Z",
+    "contentHash": "75f0203255790c71b101ef402308049a6d42a5940a3e09a29c115c1faf23134c",
+    "version": "0.1.0"
+  },
+  "supplemental_guide_entry": {
+    "file": "dist/guide.html",
+    "sidebar_link_exists": true,
+    "exists": true
+  },
+  "supplemental_document_sha256": {
+    "docs/QA.md": "0d4b3b94021004c3c3dc1de94bcecde1359ae728b34e7027feeafeee0da3782b",
+    "docs/USER-GUIDE.md": "1ca0c45e58c376fe8f494ca31b43b45e6b71d44f7808dcea1d5e2b026e0867a2"
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" role="img" aria-labelledby="title desc">
+<title id="title">同一个非零同调类的两条循环代表</title><desc id="desc">原圆周由顶点0、1、2和三条边组成。沿边01粘上填充三角形013后，蓝色直接边01可以改为绿色两边03再31。共享的灰色两边相同，两循环之差是三角形013的边界。</desc>
+<defs><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#40699b"/></marker><marker id="teal" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#087f78"/></marker><marker id="grey" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#748597"/></marker></defs>
+<rect width="800" height="530" rx="12" fill="#fff"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" fill="#18334e">
+<text x="400" y="39" font-size="24" font-weight="600">换一段走法，差的是一块二维边界</text>
+<path d="M210 220L510 220L360 350Z" fill="#e8f2ee" stroke="#afc5bc" stroke-width="1.5"/>
+<path d="M510 220L600 85L210 220" fill="none" stroke="#748597" stroke-width="3"/>
+<path d="M527 194L570 130" fill="none" stroke="#748597" stroke-width="3" marker-end="url(#grey)"/>
+<path d="M480 127L315 184" fill="none" stroke="#748597" stroke-width="3" marker-end="url(#grey)"/>
+<path d="M210 220H510" stroke="#40699b" stroke-width="4"/>
+<path d="M278 220H427" stroke="#40699b" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M210 220L360 350L510 220" fill="none" stroke="#087f78" stroke-width="4"/>
+<path d="M245 250L323 318 M392 322L468 256" fill="none" stroke="#087f78" stroke-width="4" marker-end="url(#teal)"/>
+<g fill="#18334e"><circle cx="210" cy="220" r="5"/><circle cx="510" cy="220" r="5"/><circle cx="600" cy="85" r="5"/><circle cx="360" cy="350" r="5"/></g>
+<text x="180" y="232" font-size="23">v₀</text><text x="540" y="235" font-size="23">v₁</text><text x="630" y="88" font-size="23">v₂</text><text x="360" y="380" font-size="23">v₃</text>
+<text x="361" y="204" font-size="22" fill="#40699b">e₀₁</text><text x="250" y="309" font-size="22" fill="#087f78">e₀₃</text><text x="479" y="309" font-size="22" fill="#087f78">−e₁₃</text><text x="360" y="272" font-size="25" fill="#75968b">f₀₁₃</text>
+<text x="400" y="421" font-size="22" fill="#40699b">z = e₀₁ + e₁₂ − e₀₂</text>
+<text x="400" y="455" font-size="22" fill="#087f78">z′ = e₀₃ − e₁₃ + e₁₂ − e₀₂</text>
+<text x="400" y="496" font-size="24">z − z′ = ∂f₀₁₃，所以 [z] = [z′]</text>
+</g></svg>

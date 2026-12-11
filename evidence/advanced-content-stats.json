@@ -1,0 +1,14 @@
+{
+  "articles": 46,
+  "svgFigures": 24,
+  "proofLevels": {
+    "definition": 7,
+    "complete": 14,
+    "worked-example": 7,
+    "outline": 17,
+    "overview": 1
+  },
+  "unicodeCharacters": 103836,
+  "chineseCharacters": 42417,
+  "missingLinksOrFigures": []
+}

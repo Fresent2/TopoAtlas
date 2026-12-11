@@ -1,0 +1,48 @@
+{
+  "started_at": "2026-12-10T13:18:38.957318+00:00",
+  "finished_at": "2026-12-10T13:19:12.675554+00:00",
+  "platform": "linux",
+  "test": "Audit under forced ASCII Python locale and console defaults",
+  "environment_overrides": {
+    "LC_ALL": "C",
+    "LANG": "C",
+    "PYTHONUTF8": "0",
+    "PYTHONCOERCECLOCALE": "0",
+    "PYTHONIOENCODING": "ascii"
+  },
+  "exit_code": 0,
+  "status": "verified",
+  "scripts": [
+    {
+      "script": "scripts/lean-audit.py",
+      "sha256": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
+      "explicit_utf8_io": true
+    },
+    {
+      "script": "scripts/lean-inventory.py",
+      "sha256": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
+      "explicit_utf8_io": true
+    },
+    {
+      "script": "scripts/lean-generate-torus.py",
+      "sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+      "explicit_utf8_io": true
+    },
+    {
+      "script": "scripts/lean-clean-verify.py",
+      "sha256": "435090c4595198802bd48a0ef30fb41bb812759984b25fde55e045be6f92045d",
+      "explicit_utf8_io": true
+    }
+  ],
+  "pure_windows_path_key_test": true,
+  "report_keys_use_posix": true,
+  "lean_sources_unchanged": true,
+  "proof_snapshot": "2026-12-10T13:19:12.662061+00:00",
+  "windows_native_runtime_tested": false,
+  "macos_runtime_tested": false,
+  "checked_at": "2026-12-10T13:20:11.300986+00:00",
+  "unicode_and_spaced_path_independent_rebuild": true,
+  "independent_finished_at": "2026-12-10T13:22:13.373162+00:00",
+  "all_negative_tests_rejected": true,
+  "independent_stage_path_note": "Second independent run used a temporary parent directory containing Chinese characters and a space on Linux."
+}

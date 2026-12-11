@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-labelledby="title desc">
+<title id="title">张量积微分中的方形定向</title><desc id="desc">水平边e和竖直边f的张量形成方形。右边向上、上边向左、左边向下、下边向右，第二因子微分前的负号保证四边统一沿逆时针方向排列。</desc>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#40699b"/></marker><marker id="teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#087f78"/></marker></defs>
+<rect width="800" height="490" rx="12" fill="#fff"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" fill="#18334e">
+<text x="400" y="39" font-size="24" font-weight="600">张量积的负号使四条边方向相容</text>
+<rect x="246" y="112" width="300" height="230" fill="#edf4f7" stroke="#8190a0" stroke-width="1.5"/>
+<path d="M286 342 H498" stroke="#40699b" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M506 112 H288" stroke="#40699b" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M546 302 V150" stroke="#087f78" stroke-width="4" marker-end="url(#teal)"/>
+<path d="M246 150 V302" stroke="#087f78" stroke-width="4" marker-end="url(#teal)"/>
+<g fill="#18334e"><circle cx="246" cy="112" r="5"/><circle cx="546" cy="112" r="5"/><circle cx="246" cy="342" r="5"/><circle cx="546" cy="342" r="5"/></g>
+<text x="245" y="90" font-size="18">(v₀,w₁)</text><text x="547" y="90" font-size="18">(v₁,w₁)</text>
+<text x="245" y="373" font-size="18">(v₀,w₀)</text><text x="547" y="373" font-size="18">(v₁,w₀)</text>
+<text x="396" y="97" font-size="22" fill="#40699b">− e ⊗ w₁</text>
+<text x="396" y="371" font-size="22" fill="#40699b">+ e ⊗ w₀</text>
+<text x="155" y="234" font-size="23" fill="#087f78">− v₀ ⊗ f</text>
+<text x="642" y="234" font-size="23" fill="#087f78">+ v₁ ⊗ f</text>
+<text x="396" y="230" font-size="30">e ⊗ f</text><text x="396" y="262" font-size="18" fill="#6d7c8d">先水平，后竖直</text>
+<text x="400" y="422" font-size="24">∂(e ⊗ f) = ∂e ⊗ f − e ⊗ ∂f</text>
+<text x="400" y="458" font-size="20" fill="#6d7c8d">再取边界：每个角各出现一次正号和一次负号</text>
+</g></svg>

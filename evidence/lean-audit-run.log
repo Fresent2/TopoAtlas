@@ -1,0 +1,53 @@
+Inventory: 436 explicit declarations. Verification is not inferred from source text.
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+
+Build completed successfully (1957 jobs).
+
+_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.General.cupOne_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.General.cupClass_graded_commutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.General.supportedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.General.cupBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.generalH0LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.generalH1LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.generalH2LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.higher_class_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.TorusBridge.finiteCupDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{
+  "started_at": "2026-12-10T13:18:39.024636+00:00",
+  "finished_at": "2026-12-10T13:19:12.662061+00:00",
+  "lean_version": "4.26.0",
+  "status": "verified",
+  "lean_toolchain_output": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "mathlib_tracked_checkout_clean": true,
+  "build_exit_code": 0,
+  "audit_exit_code": 0,
+  "explicit_declarations": 436,
+  "theorems": 261,
+  "definitions": 166,
+  "structures": 9,
+  "mathlib_reuse_bridges": 11,
+  "project_authored_declarations": 425,
+  "core_declarations": 34,
+  "axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_axioms_within_whitelist": true,
+  "dependency_nodes": 1392,
+  "dependency_edges": 22473,
+  "audit_inputs_sha256": {
+    "scripts/lean-inventory.py": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
+    "scripts/lean-audit.py": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
+    "scripts/lean-generate-torus.py": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81"
+  },
+  "inputs_unchanged_during_audit": true,
+  "runtime_platform": "linux",
+  "report_encoding": "utf-8",
+  "path_key_convention": "posix-relative",
+  "counting_note": "Counts of explicitly authored named declarations, not automatically generated projections, not a claim of school acceptance or new mathematical theorems."
+}
