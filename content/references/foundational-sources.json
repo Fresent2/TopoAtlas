@@ -1,0 +1,107 @@
+[
+  {
+    "id": "hatcher-at",
+    "authors": [
+      "Allen Hatcher"
+    ],
+    "title": "Algebraic Topology",
+    "year": 2002,
+    "kind": "textbook",
+    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+    "description": "作者公开教材；条目按章节定位，并保留理论条件与证明范围。"
+  },
+  {
+    "id": "hatcher-vb",
+    "authors": [
+      "Allen Hatcher"
+    ],
+    "title": "Vector Bundles and K-Theory",
+    "kind": "author-notes",
+    "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+    "description": "作者公开向量丛讲义；用于转移函数、分类与示性类。"
+  },
+  {
+    "id": "miller-at",
+    "authors": [
+      "Haynes Miller"
+    ],
+    "title": "Lectures on Algebraic Topology",
+    "year": 2021,
+    "kind": "lecture-notes",
+    "url": "https://math.mit.edu/~hrm/papers/lectures-905-906.pdf",
+    "description": "MIT 代数拓扑讲义，2021-08-27版；包含同调代数、UCT、Künneth、Čech与对偶。"
+  },
+  {
+    "id": "bott-tu",
+    "authors": [
+      "Raoul Bott",
+      "Loring W. Tu"
+    ],
+    "title": "Differential Forms in Algebraic Topology",
+    "year": 1982,
+    "kind": "textbook",
+    "url": "https://link.springer.com/book/10.1007/978-1-4757-3951-0",
+    "description": "Springer GTM 82；de Rham理论、Čech-de Rham复形与示性类。"
+  },
+  {
+    "id": "lean-reference",
+    "authors": [
+      "Lean project"
+    ],
+    "title": "The Lean Language Reference",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/",
+    "description": "Lean 官方语言手册；版本化构建报告是实际验证的依据。"
+  },
+  {
+    "id": "lean-proof-validation",
+    "authors": [
+      "Lean project"
+    ],
+    "title": "Validating a Lean Proof",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+    "description": "解释内核检查、形式化陈述对应和公理审计的实际保证。"
+  },
+  {
+    "id": "lean-axioms",
+    "authors": [
+      "Lean project"
+    ],
+    "title": "Axioms — Lean Language Reference",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/Axioms/",
+    "description": "官方公理声明与 #print axioms 传递依赖检查说明。"
+  },
+  {
+    "id": "mathlib-singular",
+    "authors": [
+      "mathlib contributors"
+    ],
+    "title": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+    "kind": "official-documentation",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicTopology/SingularHomology/Basic.html",
+    "description": "奇异链与同调函子的正式定义及离散空间例子。"
+  },
+  {
+    "id": "mathlib-homotopy-invariance",
+    "authors": [
+      "mathlib contributors"
+    ],
+    "title": "Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance",
+    "kind": "official-documentation",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.html",
+    "description": "由单纯集合同伦得到奇异链同伦及同调不变性的实际库模块。"
+  },
+  {
+    "id": "guillemin-forms",
+    "authors": [
+      "Victor Guillemin"
+    ],
+    "title": "18.952 — Theory of Differential Forms",
+    "year": 2014,
+    "kind": "author-course",
+    "url": "https://math.mit.edu/classes/18.952/2014SP/index.html",
+    "description": "MIT 作者课程与公开讲义入口，覆盖微分形式、Stokes及de Rham理论。"
+  }
+]

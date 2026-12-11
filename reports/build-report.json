@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "iteration": "01",
+  "generatedAt": "2026-12-10T14:29:41.976Z",
+  "contentHash": "75f0203255790c71b101ef402308049a6d42a5940a3e09a29c115c1faf23134c",
+  "partial": false,
+  "stats": {
+    "entries": 97,
+    "modules": 6,
+    "completeProofs": 41,
+    "workedExamples": 14,
+    "definitions": 28,
+    "theorems": 51,
+    "figures": 48,
+    "edges": 226,
+    "formulas": 4752,
+    "hanCharacters": 81476,
+    "leanDeclarations": 436,
+    "leanVerified": 436,
+    "mappedEntries": 24
+  },
+  "valid": true,
+  "evidenceValid": true,
+  "errors": [],
+  "mathErrors": [],
+  "warnings": [],
+  "buildMilliseconds": 2395
+}

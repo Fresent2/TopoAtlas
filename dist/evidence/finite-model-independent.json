@@ -1,0 +1,540 @@
+{
+  "checked_at_utc": "2026-12-10T12:23:22.683364+00:00",
+  "method": "Independent standard-library Python finite incidence and GF(2) calculation; not a machine proof",
+  "source": "lean/TopoAtlas/Cohomology/TorusCupExample.lean",
+  "source_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+  "vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      1,
+      6
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      8
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      0,
+      6,
+      8
+    ],
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      1,
+      2,
+      7
+    ],
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      1,
+      6,
+      7
+    ],
+    [
+      2,
+      3,
+      5
+    ],
+    [
+      2,
+      7,
+      8
+    ],
+    [
+      3,
+      4,
+      7
+    ],
+    [
+      3,
+      5,
+      6
+    ],
+    [
+      3,
+      6,
+      7
+    ],
+    [
+      4,
+      5,
+      8
+    ],
+    [
+      4,
+      7,
+      8
+    ],
+    [
+      5,
+      6,
+      8
+    ]
+  ],
+  "counts": {
+    "vertices": 9,
+    "edges": 27,
+    "faces": 18,
+    "euler_characteristic": 0
+  },
+  "boundary_squared_zero": true,
+  "each_edge_has_two_faces": true,
+  "dual_graph_connected": true,
+  "integer_orientation_consistent": true,
+  "face_orientation_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "vertex_links": [
+    {
+      "vertex": 0,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 1,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 2,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 3,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 4,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 5,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 6,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 7,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    },
+    {
+      "vertex": 8,
+      "link_vertices": 6,
+      "link_edges": 6,
+      "is_cycle": true
+    }
+  ],
+  "mod_two_boundary_ranks": [
+    8,
+    17
+  ],
+  "mod_two_betti_numbers": [
+    1,
+    2,
+    1
+  ],
+  "cup_evaluations_by_face": [
+    {
+      "index": 0,
+      "vertices": [
+        0,
+        1,
+        4
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 1,
+      "vertices": [
+        0,
+        1,
+        6
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 2,
+      "vertices": [
+        0,
+        2,
+        3
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 3,
+      "vertices": [
+        0,
+        2,
+        8
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 4,
+      "vertices": [
+        0,
+        3,
+        4
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 5,
+      "vertices": [
+        0,
+        6,
+        8
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 6,
+      "vertices": [
+        1,
+        2,
+        5
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 7,
+      "vertices": [
+        1,
+        2,
+        7
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 8,
+      "vertices": [
+        1,
+        4,
+        5
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 9,
+      "vertices": [
+        1,
+        6,
+        7
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 10,
+      "vertices": [
+        2,
+        3,
+        5
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 11,
+      "vertices": [
+        2,
+        7,
+        8
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 12,
+      "vertices": [
+        3,
+        4,
+        7
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 13,
+      "vertices": [
+        3,
+        5,
+        6
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 1,
+      "beta_square": 0
+    },
+    {
+      "index": 14,
+      "vertices": [
+        3,
+        6,
+        7
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 15,
+      "vertices": [
+        4,
+        5,
+        8
+      ],
+      "alpha_cup_beta": 1,
+      "beta_cup_alpha": 0,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 16,
+      "vertices": [
+        4,
+        7,
+        8
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 0,
+      "beta_square": 0
+    },
+    {
+      "index": 17,
+      "vertices": [
+        5,
+        6,
+        8
+      ],
+      "alpha_cup_beta": 0,
+      "beta_cup_alpha": 1,
+      "alpha_square": 1,
+      "beta_square": 0
+    }
+  ],
+  "cup_trace_values": {
+    "alpha_cup_beta": 1,
+    "beta_cup_alpha": 1,
+    "alpha_square": 0,
+    "beta_square": 0
+  },
+  "all_checks_passed": true,
+  "scope": "Verifies this explicit finite model. Does not formally prove its geometric realization is a torus or compare its cohomology with singular cohomology."
+}

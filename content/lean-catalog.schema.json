@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://topoatlas.local/schemas/lean-catalog.schema.json",
+  "title":"TopoAtlas verified Lean declaration catalog",
+  "type":"array",
+  "items":{
+    "type":"object",
+    "required":["declaration","source","line","kind","origin","coverage","status","statement","axioms","axiom_whitelist_passed","source_sha256","knowledge_ids"],
+    "properties":{
+      "declaration":{"type":"string","minLength":1},"source":{"type":"string","pattern":"\\.lean$"},
+      "line":{"type":"integer","minimum":1},"kind":{"enum":["theorem","definition","structure"]},
+      "origin":{"enum":["project-new","mathlib-reuse"]},
+      "coverage":{"enum":["exact","equivalent","special-case","conditional","partial","unformalized"]},
+      "status":{"const":"verified"},"statement":{"type":"string","minLength":1},
+      "axioms":{"type":"array","uniqueItems":true,"items":{"enum":["propext","Classical.choice","Quot.sound"]}},
+      "axiom_whitelist_passed":{"const":true},"source_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+      "knowledge_ids":{"type":"array","items":{"type":"string","pattern":"^(FND|HOM|COH|HTP|CHR|DUA)-[0-9]{3}$"}}
+    }
+  }
+}

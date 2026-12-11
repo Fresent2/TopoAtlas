@@ -1,0 +1,162 @@
+{
+  "reviewed_at_utc": "2026-12-10T14:05:36.437197+00:00",
+  "review_type": "Targeted mathematical and explanation consistency review by the primary agent, with explicitly identified cross-author reviews by content agents",
+  "entry_ids": [
+    "DUA-004",
+    "DUA-008",
+    "COH-006",
+    "CHR-014",
+    "FND-014",
+    "FND-015",
+    "FND-016",
+    "HOM-008",
+    "HOM-009",
+    "DUA-007",
+    "DUA-014",
+    "HTP-012",
+    "HTP-013",
+    "HTP-014",
+    "HTP-015",
+    "DUA-005",
+    "DUA-012",
+    "COH-017",
+    "COH-013",
+    "COH-011",
+    "COH-014",
+    "COH-003",
+    "COH-015",
+    "CHR-004",
+    "CHR-012",
+    "CHR-016"
+  ],
+  "entry_count": 26,
+  "source_sha256": {
+    "content/entries/DUA-004.md": "5fcb38bfaec70ca3e0cd0ae52943f97d29c6b31ccda6ac4f1a0159427b25ea28",
+    "content/entries/DUA-008.md": "02be5f36cd056c282a1e7bac73e7eb464e15507c77bcc3edc6c0bf1f767903da",
+    "content/entries/COH-006.md": "f0d2ca54ae25344487fcbb98e173bb37a0fd2da9b661fa007e317f82cf05f174",
+    "content/entries/CHR-014.md": "4920b6a4b384a05cca76163f0f32090be8d8c2deddd09683fc4f2e830f58a58c",
+    "content/entries/FND-014.md": "67d91e27516004e8f648face1035ea971808d424d03099663639b18d65fec771",
+    "content/entries/FND-015.md": "1acc16cd2a9690cd53c9619f9848b4f5039b12cd7a30e46d4def7dd9bbaf147f",
+    "content/entries/FND-016.md": "a3cabc1d21971fe48dbde26e91c4de6f57926b8cf41aa419830b2dfadd213707",
+    "content/entries/HOM-008.md": "41e5748d630e0218a5b8edbabfe86ea0b0973c21e0f22c5660ee546d33355db1",
+    "content/entries/HOM-009.md": "412cd183a5255abafc0470b2248c61312dc3783e49b7bd0aac4af3dc6ac01aeb",
+    "content/entries/DUA-007.md": "ea6037e36ee34bc20a613ffc5580ba824120e0f7518f3ebb0b180a8394d12aac",
+    "content/entries/DUA-014.md": "89c5124c4c45e71b39edaf68659323756f26d9ee1f89c0309223bfc40587ec7a",
+    "content/entries/HTP-012.md": "f785f4ceac7368c095338e746f00f75e51d1b0d596e88923cb4c0c2e92c61273",
+    "content/entries/HTP-013.md": "4198b47b8d154e8c8513395776a33c646f840a4ac390f699987e8d3869cfd1b2",
+    "content/entries/HTP-014.md": "fc2e6d41d88ad3d6075d3a962a0e0860d6f3f170df30e748973f843049de959e",
+    "content/entries/HTP-015.md": "e74bb3f997b436aa0acfc7a01be1eb131f308b3a28a1bb10d3b966b18474c642",
+    "content/entries/DUA-005.md": "29dbafd1df8382e17ea05a085fb6952a486f78136469daed7c8e83f4333ca194",
+    "content/entries/DUA-012.md": "7930328b7eb306b79d0ddf51d1e9927c83502387ec4e0141b2b4a60b17115d03",
+    "content/entries/COH-017.md": "9f939ee9718183f193290e7059d93270207fac79f26582a7904cd9012a2595f3",
+    "content/entries/COH-013.md": "bca2d404d3f4cc84fe786708343b05f00259fa5f02f06b4f6fb101182552364c",
+    "content/entries/COH-011.md": "dca3e4dcffa7cc586847e5ae6e80c938c3192b5a271c0d97a49cff3286517971",
+    "content/entries/COH-014.md": "fe2fb196a4338a8f9e965b5ba896ba27fe65677edcb545fe4fc213668e9d47af",
+    "content/entries/COH-003.md": "be9c202f4e34b68a65a6fc06dcd07bf3253406aa72ce6b885905e2117ceef91a",
+    "content/entries/COH-015.md": "ee0963888f11974a99629fd2dd7c132b4c82694cbcd25ed6e761da4b0ec3bbd3",
+    "content/entries/CHR-004.md": "519896a689e2c9bb1ac4c86d110e1dee12b84114cb931f0b0913410ad09c5936",
+    "content/entries/CHR-012.md": "82cbae4022867b84fec0550746dd7f73b810d22cd92532ad087c0803bccb93c1",
+    "content/entries/CHR-016.md": "263235e70d719b60f73545dbed6105cc2f798b98a6d0cba4ff0b0cb382f940f2"
+  },
+  "checks": [
+    {
+      "entries": [
+        "DUA-004",
+        "DUA-007",
+        "DUA-008",
+        "DUA-012"
+      ],
+      "focus": "Cap boundary signs, dual-cell incidence signs, quotient representative independence, and boundary-orientation consistency.",
+      "result": "Consistent under the stated conventions; one reversed prose reference in DUA-008 was corrected by naming the actual dual face/edge."
+    },
+    {
+      "entries": [
+        "COH-006",
+        "COH-017"
+      ],
+      "focus": "Closedness hypotheses, both representative changes, ordinary degree zero, actual quotient classification and perfect-pairing surjectivity.",
+      "result": "Proofs retain the required hypotheses; displayed finite pairing is explicitly distinguished from general topological duality."
+    },
+    {
+      "entries": [
+        "CHR-014"
+      ],
+      "focus": "Odd Chern classes of complexified real bundles and possible 2-torsion; RP4 counterexample to an unqualified integral Whitney formula.",
+      "result": "Integer and rational claims are separated and the low-degree correction term is retained."
+    },
+    {
+      "entries": [
+        "FND-014",
+        "FND-015",
+        "FND-016",
+        "HOM-008",
+        "HOM-009"
+      ],
+      "focus": "Ordinary/reduced conventions, finite support, actual cycle and boundary witnesses, and interpretation of formal evidence.",
+      "result": "Definitions and low-degree cases are explicit; all three positions in the long exact sequence include reverse-inclusion witnesses."
+    },
+    {
+      "entries": [
+        "HTP-012",
+        "HTP-013",
+        "HTP-014",
+        "HTP-015"
+      ],
+      "focus": "Basepoints, group versus pointed-set exactness, relative lifting inputs, where Hurewicz applies, and same-map hypotheses for Whitehead.",
+      "result": "General theorems retain outline status when prerequisite lifting/CW arguments are not fully established in-page; the Hopf computation lists those inputs."
+    },
+    {
+      "entries": [
+        "DUA-005",
+        "DUA-014"
+      ],
+      "focus": "Compact support and local systems; ordinary versus relative fundamental classes and the distinction between local outline and general Lean theorem.",
+      "result": "Support, orientability and coefficient conditions remain visible; no claim that the finite Lean model proves general Poincare duality."
+    },
+    {
+      "entries": [
+        "COH-013"
+      ],
+      "focus": "The projective-plane/Bockstein paragraph had syntactically accepted but visibly incorrect TeX escaping.",
+      "result": "Seven command escapes corrected. A scan of all article sources found only one other double-slash-letter occurrence, the intentional cases row break before variable K in HTP-001, which was retained."
+    },
+    {
+      "entries": [
+        "COH-011",
+        "COH-014"
+      ],
+      "reviewer": "primary agent",
+      "focus": "Fixed-cover nerve versus space cohomology, good-cover hypotheses, disconnected overlap coefficients; CPn ring primitive generators, complex orientation and the use of Poincare duality as a stated prerequisite.",
+      "result": "Finite-gauge proof is separated from the cited nerve comparison theorem. The CPn argument explicitly requires intersection theory, derives primitivity from evaluation one, distinguishes O(1) from O(-1), and its exercise evaluates the square of 3h as 9."
+    },
+    {
+      "entries": [
+        "COH-003",
+        "COH-015"
+      ],
+      "reviewer": "advanced_content agent reviewing foundation-authored articles",
+      "focus": "Integral cohomology universal coefficients, Ext quotient model, exactness and non-natural splitting; Bockstein choice independence, naturality, torsion image and the mod-two cup-square calculation.",
+      "result": "No concrete error found. Free-chain hypotheses, the self-chain-map counterexample to natural splitting, RP2 computations, and the m=4 order-two example were checked. Read-only review; no test rerun."
+    },
+    {
+      "entries": [
+        "CHR-004",
+        "CHR-012",
+        "CHR-016"
+      ],
+      "reviewer": "foundational_content agent reviewing advanced-authored articles",
+      "focus": "Finite good-cover orientation cocycles; Euler class degree, integral orientation sign and nonzero-section obstruction; complex orientation and top-Chern comparison.",
+      "result": "No concrete error found. Complete status is confined to the actual finite orientation criterion and nonzero-section implies vanishing argument. The top-Chern comparison retains outline status and the complex orientation convention. CW base-space assumptions inherited from prerequisite articles should accompany any standalone quotation; this is a non-blocking self-containedness note."
+    }
+  ],
+  "changes": [
+    "DUA-008: replace reversed first/second boundary references by the explicit dual face D(v) and dual edge D(e); no formula or Lean source changed.",
+    "COH-013: seven mistakenly doubled TeX command backslashes corrected in the projective-plane/Bockstein paragraph; content meaning unchanged. Actual browser rendering checked."
+  ],
+  "limitations": [
+    "This is a targeted reading review, not a second formal proof system or a claim to have independently checked every theorem in all 97 articles.",
+    "General theorems may invoke the explicitly listed textbook results.",
+    "This review does not count as a real learner pilot."
+  ],
+  "last_reviewed_at_utc": "2026-12-10T14:25:53.285881+00:00"
+}

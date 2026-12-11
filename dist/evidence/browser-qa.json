@@ -1,0 +1,187 @@
+{
+  "recorded_at_utc": "2026-12-10T13:53:54.172548+00:00",
+  "status": "passed-with-explicit-platform-limitations",
+  "base_url": "http://127.0.0.1:4173/",
+  "browser": "Chrome cloud browser",
+  "method": "Actual UI interactions through browser controls; DOM and screenshots used as evidence. Checks occurred across the development session; changed anchors, SVG glyphs and guide were rechecked after fixes.",
+  "checks": [
+    {
+      "id": "home-and-library",
+      "status": "passed",
+      "observation": "首页六卷和97条目；中文及编号检索COH-017；目录进入正文"
+    },
+    {
+      "id": "mathematics-rendering",
+      "status": "passed",
+      "observation": "COH-017实际103处KaTeX片段，图片加载完成，无桌面横向溢出"
+    },
+    {
+      "id": "reader-tabs-and-toc",
+      "status": "passed",
+      "observation": "正文/Lean/联系/笔记切换；从笔记点目录回正文；URL保留section"
+    },
+    {
+      "id": "keyboard-tabs",
+      "status": "passed",
+      "observation": "ArrowRight选择Lean；Home回正文，aria-selected和内容相符"
+    },
+    {
+      "id": "notes-roundtrip",
+      "status": "passed",
+      "observation": "合成纯文本笔记含<em>原样保存，刷新与跨页保留；实际JSON导出及合并导入成功"
+    },
+    {
+      "id": "synthetic-note-cleanup",
+      "status": "passed",
+      "observation": "通过界面恢复0收藏、0已读、0篇笔记；历史阅读只在本浏览器"
+    },
+    {
+      "id": "formal-mapping-filter",
+      "status": "passed",
+      "observation": "COH-017默认8核心结论，可切换110全部关联；真实导学与声明页可跳转"
+    },
+    {
+      "id": "source-download",
+      "status": "passed",
+      "observation": "通过Blob实际下载TorusCohomology.lean，7549字节，SHA256与受审计源码相同"
+    },
+    {
+      "id": "proof-reading",
+      "status": "passed",
+      "observation": "有限杯积配对第5步展开generalCupPairing_surjective，显示实际56–69行源码"
+    },
+    {
+      "id": "graph-filters",
+      "status": "passed",
+      "observation": "链同伦声明一层项目邻域10节点36边；只声明类型7节点16边；证明项含基础库48节点180边"
+    },
+    {
+      "id": "narrow-layout",
+      "status": "passed",
+      "observation": "可见iframe宽390/768，内容宽375/753等于scrollWidth；菜单和键盘切换正常。不是移动系统模拟"
+    },
+    {
+      "id": "light-and-dark",
+      "status": "passed",
+      "observation": "实际切换主题；最终恢复浅色；数学图中↦嵌入字体经刷新确认"
+    },
+    {
+      "id": "static-reading-anchor",
+      "status": "passed",
+      "observation": "FND001锚点top24.21875；COH017远距离点击top23.625，两次读取稳定；修复lazySVG无尺寸的位移"
+    },
+    {
+      "id": "student-guide",
+      "status": "passed",
+      "observation": "实际打开guide.html，7个目录标题可读；自测锚点和沿证明阅读跳转均正常"
+    },
+    {
+      "id": "app-console",
+      "status": "passed",
+      "observation": "最终读取102条错误记录均来自浏览器扩展；未捕获本应用来源错误"
+    },
+    {
+      "id": "file-protocol",
+      "status": "blocked",
+      "observation": "测试浏览器禁止file://协议导航；没有绕过策略，未计为通过"
+    },
+    {
+      "name": "COH-013 corrected TeX commands",
+      "status": "passed",
+      "checked_at_utc": "2026-12-10T14:14:02.271820+00:00",
+      "url": "http://127.0.0.1:4173/#/entry/COH-013?section=section-4",
+      "math_annotations": [
+        "\\mathbb{RP}^2",
+        "\\delta^1=\\times2",
+        "t",
+        "\\rho_2\\beta_2(t)=t\\smile t",
+        "t^2\\ne0"
+      ],
+      "source_sha256": "bca2d404d3f4cc84fe786708343b05f00259fa5f02f06b4f6fb101182552364c",
+      "screenshot": "reports/browser-screenshots/coh013-corrected.jpg",
+      "id": "coh013-mathematical-command-rendering",
+      "observation": "Reloaded current local site, found COH-013 through the search UI, opened its fourth section and read the actual mathematical notation in both screenshot and DOM. Five annotations are correctly singly escaped, with zero katex-error elements."
+    }
+  ],
+  "final_source_sha256": {
+    "src/app.js": "1e1662d511fe71f68005add1eea20201b8ab922d80cfd63e4f965059833aae1e",
+    "src/core.js": "6778361efaf45b2d43cc89e389098d5c57158b28b7a41627d2042e4ab983f3ea",
+    "src/style.css": "b0b38522cb65a4438d53dfe4642c975078eea25c0ca8f1db9feee1cee8d8a1ae",
+    "src/index.html": "923299500151a77e7216d0d7a6ff869ee8aaabd804074ea901b66d30b26bb853",
+    "scripts/lib.mjs": "92413be24ed84f88d1b3b4477d977b8802a84e953813a92d5c36379e537c688d",
+    "scripts/guide.mjs": "b91fde7deea085d43b03a7861f5e976b46382b2c69d57ebe34ad4c6a3583dd04"
+  },
+  "downloaded_lean": {
+    "path": "TopoAtlas/Cohomology/TorusCohomology.lean",
+    "bytes": 7549,
+    "sha256": "027adb64e28b5e7c08f8c9d14db49afc583786041342f9dbbc3f77a676ef1145",
+    "matches_audited_source": true
+  },
+  "screenshots": [
+    {
+      "file": "browser-screenshots/article-reading.jpg",
+      "sha256": "103d549908ce1bab81e76a3ac36cb8900e4f32810e6d9a1845cbe408ac802f38"
+    },
+    {
+      "file": "browser-screenshots/dark-reading.jpg",
+      "sha256": "85eba96558454bcea19a37456b7245e6f477d39afe17ade308b85d93d878ffe2"
+    },
+    {
+      "file": "browser-screenshots/dependency-graph.jpg",
+      "sha256": "8a300c7e1699a856687698001f269200442b8026eeb7aa1452acd6015ed8bb12"
+    },
+    {
+      "file": "browser-screenshots/home.jpg",
+      "sha256": "95996cb1384235eaa76c38b4bb2e95d43183fc4b0c022e2b3618268874e7904a"
+    },
+    {
+      "file": "browser-screenshots/narrow-article.jpg",
+      "sha256": "c639e5828084d0fc034c9e5ee757ee222696f727726081218c2251d1743fc1cf"
+    },
+    {
+      "file": "browser-screenshots/narrow-home.jpg",
+      "sha256": "b7e39e6ba599c9079b7595aa2a845c4974172ad01cd5cd248f8e8639d9463021"
+    },
+    {
+      "file": "browser-screenshots/proof-reading.jpg",
+      "sha256": "1b60b9cd52f9523460822c272145337039dbdd423784ed3283236685ae00ad92"
+    },
+    {
+      "file": "browser-screenshots/static-reading.jpg",
+      "sha256": "eafab45de8ccd56be47039091e4640c461b24d6a8cdebcbc7007ad68d9d517d5"
+    },
+    {
+      "file": "browser-screenshots/student-guide.jpg",
+      "sha256": "c9ae050c3a5837f6ba66259fc77c5f59f324b88ef182db06cc16a93ec1ef799d"
+    },
+    {
+      "file": "browser-screenshots/coh013-corrected.jpg",
+      "sha256": "142417610cd6ccdd178f3ff36be237efa7d23bf2df449aafa5fcc2a0e9da696b",
+      "bytes": 127995,
+      "description": "Actual corrected COH-013 Bockstein paragraph after seven double escapes were fixed."
+    }
+  ],
+  "not_performed": [
+    "Native Windows end-to-end test",
+    "Native macOS end-to-end test",
+    "Mobile device or touchscreen test",
+    "Screen-reader application test",
+    "Five real learner pilot",
+    "Successful file:// browser navigation"
+  ],
+  "scope_note": "Automated/manual agent UI validation is not a human teaching pilot. No private user notes are packaged. Narrow screenshots were captured before the final guide link and SVG font patch; desktop article, dark, home and guide screenshots were refreshed afterwards.",
+  "last_targeted_recheck_at_utc": "2026-12-10T14:14:02.271820+00:00",
+  "delivery_preview_capture": {
+    "captured_at_utc": "2026-12-10T14:22:47.892441+00:00",
+    "url": "http://127.0.0.1:4173/#/formal/intersection-pairing",
+    "step": "5. 构造真正的完美线性对偶",
+    "expanded_declaration": "TopoAtlas.Cohomology.TorusBridge.generalCupPairing_surjective",
+    "source_lines": [
+      56,
+      69
+    ],
+    "screenshot": "browser-screenshots/formal-proof.jpg",
+    "sha256": "b13755c49e66e68f75983587ea125f8ed9a0db86cfe33e2b6388c7db45637052",
+    "note": "Additional delivery preview of an already tested proof guide; this does not claim a new full browser test run."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-10T13:20:44.176046+00:00",
+  "status": "verified",
+  "runtime_platform": "linux",
+  "generator_sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+  "generator_exit_code": 0,
+  "source_identical": true,
+  "certificate_identical": true,
+  "generated_source_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+  "generated_certificate_sha256": "4946d1e6f52e7d312b419ce7409a6af30e3fe5c942b535b20aa730df54b01ccf",
+  "forced_ascii_locale": true,
+  "utf8_lf_output": true,
+  "trust_note": "Deterministic generation is a reproducibility check. Mathematical validity is separately established by Lean on the generated universally quantified equations."
+}

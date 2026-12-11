@@ -1,0 +1,20 @@
+[
+  {
+    "id": "COH-017",
+    "module": "cohomology",
+    "title": "九顶点环面：从面表到完整杯积配对",
+    "titleEn": "A nine-vertex torus: explicit cohomology and cup pairing",
+    "kind": "example",
+    "level": 2,
+    "order": 17,
+    "summary": "沿着9个顶点、27条边和18个三角形，完整计算模二上同调坐标、杯积矩阵与有限配对，并逐步对应真实 Lean 证明。",
+    "prerequisites": ["COH-004", "COH-006", "HOM-016"],
+    "tags": ["环面", "模二上同调", "Alexander–Whitney", "杯积", "Lean", "有限复形", "配对"],
+    "proofLevel": "worked-example",
+    "sources": [
+      {"id": "hatcher-at", "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html", "locator": "§2.1, simplicial homology; §3.2, cup products and surfaces", "label": "Hatcher · Algebraic Topology"}
+    ],
+    "related": ["COH-009", "HOM-017", "DUA-010", "FND-016"],
+    "formalMappings": []
+  }
+]

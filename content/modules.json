@@ -1,0 +1,8 @@
+[
+  {"id":"foundations","prefix":"FND","number":"I","title":"数学基础","titleEn":"Foundations","description":"从空间的组合描述开始，建立链复形、正合性与函子的共同语言。","color":"#416d87","formula":"d_{n-1}d_n=0","start":"FND-001","objectives":["区分几何空间与代数模型","理解核、像和商的关系","阅读链映射与正合图表"]},
+  {"id":"homology","prefix":"HOM","number":"II","title":"同调理论","titleEn":"Homology","description":"沿着循环与边界的构造，理解同调群的定义、不变性与计算方法。","color":"#427b68","formula":"H_n=Z_n/B_n","start":"HOM-001","objectives":["解释为何需要对边界取商","理解长正合列的连接映射","推导球面、环面与射影平面的同调"]},
+  {"id":"cohomology","prefix":"COH","number":"III","title":"上同调理论","titleEn":"Cohomology","description":"从上链到乘法结构，追踪杯积、系数与拓扑信息之间的关系。","color":"#796692","formula":"[\\alpha]\\smile[\\beta]","start":"COH-001","objectives":["建立上同调的反变观点","逐步证明杯积的良定义性","用环结构辨别同调群相同的空间"]},
+  {"id":"homotopy","prefix":"HTP","number":"IV","title":"同伦群理论","titleEn":"Homotopy groups","description":"研究映射的连续变形，从路径群到高阶同伦与同调之间的联系。","color":"#a17448","formula":"\\pi_n(X,x_0)","start":"HTP-001","objectives":["辨别同胚与同伦等价","理解高阶同伦群为何交换","掌握 Hurewicz 定理的连接条件"]},
+  {"id":"characteristic","prefix":"CHR","number":"V","title":"示性类理论","titleEn":"Characteristic classes","description":"将向量丛的局部粘合数据转化为全局上同调不变量。","color":"#9a626a","formula":"w(E\\oplus F)=w(E)w(F)","start":"CHR-001","objectives":["从转移函数理解向量丛","追踪第一 Stiefel–Whitney 类的构造","辨别 Chern、Euler 与 Pontryagin 类的范围"]},
+  {"id":"duality","prefix":"DUA","number":"VI","title":"Poincaré 对偶","titleEn":"Poincaré duality","description":"通过定向、基本类与帽积，连接流形上的同调和上同调。","color":"#4e7c83","formula":"H^k(M)\\cong H_{n-k}(M)","start":"DUA-001","objectives":["说明闭性与定向条件的作用","理解对偶胞腔与相交配对","区分整系数、模二及相对对偶"]}
+]

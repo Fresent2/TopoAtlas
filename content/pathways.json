@@ -1,0 +1,7 @@
+[
+ {"id":"first-homology","title":"从边界到同调","subtitle":"入门路线 · 先掌握一个完整构造","description":"以三角形边界为入口，把链、循环、边界、商群和同伦不变性连接起来。","level":"基础","entries":["FND-005","FND-007","FND-008","FND-001","FND-009","HOM-001","FND-002","HOM-002","FND-003","HOM-003","HOM-013"]},
+ {"id":"cohomology-ring","title":"读懂上同调的乘法","subtitle":"进阶路线 · 逐步追踪杯积的证明","description":"在理解上链的基础上，逐项证明杯积可下降到上同调类，再通过环面和楔和检验乘法结构的作用。","level":"进阶","entries":["HOM-001","COH-001","COH-002","COH-004","COH-005","COH-006","COH-007","COH-008","COH-009"]},
+ {"id":"bundle-to-duality","title":"从向量丛走向对偶","subtitle":"专题路线 · 几何条件与上同调不变量","description":"围绕定向这一共同主题，阅读第一示性类、基本类、帽积与 Poincaré 对偶。","level":"专题","entries":["CHR-001","CHR-002","CHR-004","CHR-005","CHR-006","CHR-007","DUA-001","DUA-002","DUA-003","COH-010","DUA-005","DUA-009"]},
+ {"id":"homotopy-bridge","title":"同伦与同调的边界","subtitle":"进阶路线 · 哪些信息被保留？","description":"比较基本群、高阶同伦群与同调群，严格辨别 Hurewicz 和 Whitehead 定理的假设。","level":"进阶","entries":["HTP-001","HTP-003","HTP-007","HTP-009","HTP-010","HTP-011","HTP-014","HTP-015","HTP-016"]},
+ {"id":"duality-detail","title":"沿证明阅读 Poincaré 对偶","subtitle":"专题路线 · 从局部定向到全局配对","description":"首先厘清定理的系数与紧性，再比较组合胞腔、带边界情形与非紧情形。","level":"专题","entries":["HOM-007","HOM-009","COH-010","DUA-001","DUA-002","DUA-003","DUA-004","DUA-005","DUA-006","DUA-007","DUA-008","DUA-012","DUA-013","DUA-014"]}
+]

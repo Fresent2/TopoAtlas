@@ -1,0 +1,111 @@
+{
+  "started_at": "2026-12-10T13:20:11.381125+00:00",
+  "status": "verified",
+  "baseline_finished_at": "2026-12-10T13:19:12.662061+00:00",
+  "script_sha256": "435090c4595198802bd48a0ef30fb41bb812759984b25fde55e045be6f92045d",
+  "source_sha256": {
+    "Audit.lean": "03fe744a09fd9887c854abd60dde06282a033a600f8691c30999cd07b1a58dec",
+    "TopoAtlas/CharacteristicClasses/CechOne.lean": "dd5985591da573f0ea7f94757adfbbb21427ba4e96f8b0cce09ca03a441cc988",
+    "TopoAtlas/CharacteristicClasses/OrientationGauge.lean": "660f11b271e7b7a30167cbabeea5cb450e203c70e6110ed41f7f5388023f7d1a",
+    "TopoAtlas/Cohomology/CupBilinearity.lean": "9d484e4002766b3201290a8c6231db09bb861b8e9bab7bc033f2822346878405",
+    "TopoAtlas/Cohomology/CupNaturality.lean": "0e7dad3e87ddde00ace0e3a852ca0350dc2d0005d6f23ef02f5aec43521ab52a",
+    "TopoAtlas/Cohomology/CupOne.lean": "7ee96991c2ca5de206df4d873e51fd2d345b246c47c8c099f538e9c9c056cfae",
+    "TopoAtlas/Cohomology/GeneralCohomology.lean": "4c3385fe94a34247fd403c52eb0284ba50e6a6af4af6b376582d2e297d2ad4b3",
+    "TopoAtlas/Cohomology/GeneralCup.lean": "6f6aebbdf806815defd3073292034a8496da9d895035490ba99202a3618a4678",
+    "TopoAtlas/Cohomology/GeneralModule.lean": "7d90f67841651647333b7097de4a03ae31710bef6874d1f30a4d7a2cfc761f54",
+    "TopoAtlas/Cohomology/GeneralNaturality.lean": "53dcf992ef8b1ef3367988e11ea8c8fbf77911b154fd1aba6b2176eb62be5493",
+    "TopoAtlas/Cohomology/GeneralOperations.lean": "68bbfa88264a62f4eb9a2f1f9414693d2b50e5c0d5d4f0f874854bd300fe9e6d",
+    "TopoAtlas/Cohomology/GradedCommutativity.lean": "109433b612bc8290d847e859a2cf1b869aa0e72ddfa327c80f98555dcc9ce2de",
+    "TopoAtlas/Cohomology/LowDegreeComparison.lean": "88cd8457a12b74eb0cb65b52a0e57de49fe3bda8aa48b50ddcac1267937acec2",
+    "TopoAtlas/Cohomology/LowDegreeCup.lean": "de3263ed4bbbb1f40d2adcc7c985de21d0433c59c01d072a755f7a13cd86e3cd",
+    "TopoAtlas/Cohomology/ProductDescent.lean": "0a10ccf8ef8649bb0957fb45965e62e5af5eb23c78e828e049ee983b9655421b",
+    "TopoAtlas/Cohomology/TorusCertificates.lean": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+    "TopoAtlas/Cohomology/TorusCohomology.lean": "027adb64e28b5e7c08f8c9d14db49afc583786041342f9dbbc3f77a676ef1145",
+    "TopoAtlas/Cohomology/TorusCupExample.lean": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
+    "TopoAtlas/Cohomology/TorusDuality.lean": "2967cc0677f8097e22c236fbdec7eeece40ab4b1c34c7daeca596fd58eac5449",
+    "TopoAtlas/Cohomology/TorusGeneralBridge.lean": "8edde0f2f2f7e0c455e35df0318e1f47cb97e9cc7329c75a1a92c8c183fb1479",
+    "TopoAtlas/Cohomology/TorusLinear.lean": "2ae31024f29cb0c988fe2bf2128e5320e4adb6c225efc129d1e3cabafe86deb0",
+    "TopoAtlas/Cohomology/TorusPerfectPairing.lean": "584d43d8c0ff1feb1d6421a3655f3a0ccb6d419939f33a598559e7bae321c74a",
+    "TopoAtlas/Duality/IntersectionForm.lean": "71435eeab23433b098e68c7e89543f3128abbad08553262e981483f30f4f8401",
+    "TopoAtlas/Examples.lean": "4ed03dbe8d5e0a82b48766823c0a878a6a225a2aab26a457ead3f31433cad0a2",
+    "TopoAtlas/Foundations/ChainComplex.lean": "c4a4840cdfba31456aa48c952f859215fcc39e1dc72a26e1162474f447639ad2",
+    "TopoAtlas/Homology/InducedMaps.lean": "81321f1e27d4b7ec73ecc8daf3369142c510768190b78b1fa484dcc7e0908889",
+    "TopoAtlas/Homology/SingularDiscrete.lean": "4615396afc41ab2ac4194d7f6bf4e56df88ac1a6227cda5a29cd9ac5e0c12257",
+    "TopoAtlas/Homotopy/EckmannHilton.lean": "82eb85727035a04b15463dc2034fb1ca2941357bf265e068ca0040442f1a2ec6",
+    "TopoAtlas.lean": "bb94f9316b4819fff923daba490f8f6cef677761d5ee687d3ae54f34d7134864",
+    "lean-toolchain": "e8173aad377a6d70041e5f7a5d8895ed587628f5cab243c53a18c40a1b7b6bf8",
+    "lakefile.toml": "c556247a93733a74bd85425a8956c8cd98c18ee61ed0c1bf67d70b0a996e276e",
+    "lake-manifest.json": "c42926a59b0852ab65b0a1dd3d42668e8904a05d40f2046da69fc1fea0cd2297"
+  },
+  "dependency_cache_reused": true,
+  "runtime_platform": "linux",
+  "report_encoding": "utf-8",
+  "dependency_cache_note": "Only pinned dependency packages and their cached oleans are reused; all project modules are rebuilt in a new tree.",
+  "project_cache_empty_before_build": true,
+  "project_rebuild_exit_code": 0,
+  "independent_audit_exit_code": 0,
+  "independent_finished_at": "2026-12-10T13:21:09.687396+00:00",
+  "explicit_declarations": 436,
+  "source_hashes_match": true,
+  "statements_axioms_dependencies_match": true,
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "lean_version": "4.26.0",
+  "finished_at": "2026-12-10T13:22:13.373162+00:00",
+  "negative_tests": [
+    {
+      "case": "sorry",
+      "rejected": true,
+      "exit_code": 1,
+      "unexpected_axioms": [
+        "sorryAx"
+      ],
+      "log": "lean-negative-sorry.log"
+    },
+    {
+      "case": "new-axiom",
+      "rejected": true,
+      "exit_code": 1,
+      "unexpected_axioms": [
+        "TopoAtlasAuditFixture.untrusted"
+      ],
+      "log": "lean-negative-new-axiom.log"
+    },
+    {
+      "case": "opaque",
+      "rejected": true,
+      "exit_code": 1,
+      "unexpected_axioms": [],
+      "log": "lean-negative-opaque.log"
+    },
+    {
+      "case": "missing-declaration",
+      "rejected": true,
+      "exit_code": 1,
+      "unexpected_axioms": [],
+      "log": "lean-negative-missing-declaration.log"
+    },
+    {
+      "case": "lock-mismatch",
+      "rejected": true,
+      "exit_code": 1,
+      "last_attempt_status": "failed",
+      "log": "lean-negative-lock-mismatch.log"
+    },
+    {
+      "case": "inventory-kind-mismatch",
+      "rejected": true,
+      "exit_code": 1,
+      "last_attempt_status": "failed",
+      "log": "lean-negative-kind-mismatch.log"
+    },
+    {
+      "case": "mid-audit-source-edit",
+      "rejected": true,
+      "exit_code": 1,
+      "last_attempt_status": "failed",
+      "log": "lean-negative-mid-audit-edit.log"
+    }
+  ],
+  "all_negative_tests_rejected": true,
+  "production_sources_untouched": true
+}

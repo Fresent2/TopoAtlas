@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-10T14:29:42.963Z",
+  "finishedAt": "2026-12-10T14:29:45.079Z",
+  "status": "passed",
+  "valid": true,
+  "scope": "static-release-consistency",
+  "nodeVersion": "v24.22.3",
+  "build": {
+    "version": "0.1.0",
+    "iteration": "01",
+    "generatedAt": "2026-12-10T14:29:41.976Z",
+    "contentHash": "75f0203255790c71b101ef402308049a6d42a5940a3e09a29c115c1faf23134c",
+    "partial": false
+  },
+  "stats": {
+    "entries": 97,
+    "modules": 6,
+    "completeProofs": 41,
+    "workedExamples": 14,
+    "definitions": 28,
+    "theorems": 51,
+    "figures": 48,
+    "edges": 226,
+    "formulas": 4752,
+    "hanCharacters": 81476,
+    "leanDeclarations": 436,
+    "leanVerified": 436,
+    "mappedEntries": 24
+  },
+  "checks": {
+    "total": 8229,
+    "passed": 8229,
+    "failed": 0,
+    "categories": {
+      "assets": {
+        "total": 68,
+        "passed": 68,
+        "failed": 0
+      },
+      "catalog": {
+        "total": 1279,
+        "passed": 1279,
+        "failed": 0
+      },
+      "licenses": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0
+      },
+      "figures": {
+        "total": 49,
+        "passed": 49,
+        "failed": 0
+      },
+      "markdown": {
+        "total": 293,
+        "passed": 293,
+        "failed": 0
+      },
+      "rendering": {
+        "total": 679,
+        "passed": 679,
+        "failed": 0
+      },
+      "lean": {
+        "total": 1396,
+        "passed": 1396,
+        "failed": 0
+      },
+      "anchors": {
+        "total": 2175,
+        "passed": 2175,
+        "failed": 0
+      },
+      "resources": {
+        "total": 2061,
+        "passed": 2061,
+        "failed": 0
+      },
+      "books": {
+        "total": 208,
+        "passed": 208,
+        "failed": 0
+      },
+      "guide": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0
+      },
+      "build": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      }
+    }
+  },
+  "counters": {
+    "byteComparisons": 267,
+    "htmlDocuments": 9,
+    "cssFiles": 2,
+    "resourceReferences": 693,
+    "nativeFragments": 485,
+    "articleAnchors": 478,
+    "externalNavigationLinks": 5,
+    "inlineDataResources": 1,
+    "dynamicFragmentsNotExecuted": 4,
+    "markdownSources": 97,
+    "originalFigures": 48,
+    "leanSourceDownloads": 29,
+    "renderedArticles": 97,
+    "renderedFormulas": 4752
+  },
+  "leanEvidence": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "changedSources": [],
+    "checkedDeclarations": 436,
+    "checkedSources": 32,
+    "checkedTrails": 5
+  },
+  "errors": [],
+  "warnings": [],
+  "browserExecution": {
+    "performed": false,
+    "fileProtocolTested": false,
+    "httpRuntimeTested": false
+  },
+  "limitations": [
+    "This gate reads files and validates static HTML/CSS references. It does not execute JavaScript, open a browser, or test interactions.",
+    "A browser refusing file:// access is not a passed runtime test. Native browser and HTTP checks must be recorded separately in QA.",
+    "Inline app routes and the app-created main anchor are left for browser QA. External citation links are navigation, not runtime dependencies.",
+    "Lean evidence is checked against current hashes and reports; this script does not rerun the Lean compiler or prove geometric comparison theorems.",
+    "The gate report itself is excluded from copied-evidence equality checks to avoid a build/report self-reference cycle. Copy its latest result into the release evidence after this gate if desired."
+  ]
+}

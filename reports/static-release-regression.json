@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-10T14:02:04.959Z",
+  "finishedAt": "2026-12-10T14:02:32.307Z",
+  "status": "passed",
+  "scriptSha256": "54693c95e00a65bb5119616dbe8c19bf8d045837d85a590b42bbb3535dc200b5",
+  "projectSourceUnchanged": true,
+  "platform": "linux",
+  "nodeVersion": "v24.22.3",
+  "isolatedTemporaryCopy": true,
+  "unicodeAndSpacedTemporaryPath": true,
+  "browserExecutionPerformed": false,
+  "isolatedBaselineRebuilt": true,
+  "baselineBuild": {
+    "generatedAt": "2026-12-10T14:02:06.853Z",
+    "contentHash": "4fda14c9b8eec280ebc3ffbcdef324637aa3f0125f7c255a767eb4b4c383caca",
+    "stats": {
+      "entries": 97,
+      "modules": 6,
+      "completeProofs": 41,
+      "workedExamples": 14,
+      "definitions": 28,
+      "theorems": 51,
+      "figures": 48,
+      "edges": 226,
+      "formulas": 4752,
+      "hanCharacters": 81476,
+      "leanDeclarations": 436,
+      "leanVerified": 436,
+      "mappedEntries": 24
+    }
+  },
+  "results": [
+    {
+      "name": "clean copied release",
+      "expectedErrorCode": null,
+      "exitCode": 0,
+      "reportValid": true,
+      "detectedErrorCodes": [],
+      "passed": true
+    },
+    {
+      "name": "changed published application",
+      "expectedErrorCode": "BYTE_MISMATCH",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "BYTE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "name": "missing font asset",
+      "expectedErrorCode": "MISSING_RESOURCE",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "VALUE_MISMATCH",
+        "FILE_UNREADABLE",
+        "BYTE_MISMATCH",
+        "MISSING_RESOURCE"
+      ],
+      "passed": true
+    },
+    {
+      "name": "external CSS runtime dependency",
+      "expectedErrorCode": "EXTERNAL_RUNTIME_RESOURCE",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "BYTE_MISMATCH",
+        "EXTERNAL_RUNTIME_RESOURCE"
+      ],
+      "passed": true
+    },
+    {
+      "name": "external srcset candidate after inline data",
+      "expectedErrorCode": "EXTERNAL_RUNTIME_RESOURCE",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "EXTERNAL_RUNTIME_RESOURCE"
+      ],
+      "passed": true
+    },
+    {
+      "name": "broken reading anchor",
+      "expectedErrorCode": "MISSING_FRAGMENT",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "MISSING_FRAGMENT"
+      ],
+      "passed": true
+    },
+    {
+      "name": "script-dependent reading link",
+      "expectedErrorCode": "SCRIPT_DEPENDENT_BOOK_LINK",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "SCRIPT_DEPENDENT_BOOK_LINK"
+      ],
+      "passed": true
+    },
+    {
+      "name": "missing published license",
+      "expectedErrorCode": "FILE_UNREADABLE",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "FILE_UNREADABLE",
+        "BYTE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "name": "changed downloadable Markdown",
+      "expectedErrorCode": "BYTE_MISMATCH",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "BYTE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "name": "changed audited Lean source",
+      "expectedErrorCode": "LEAN_EVIDENCE_INVALID",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "LEAN_EVIDENCE_INVALID",
+        "BYTE_MISMATCH",
+        "VALUE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "name": "atlas JavaScript expression is rejected without evaluation",
+      "expectedErrorCode": "ATLAS_JSON",
+      "exitCode": 1,
+      "reportValid": false,
+      "detectedErrorCodes": [
+        "ATLAS_JSON"
+      ],
+      "passed": true
+    },
+    {
+      "name": "restored copied release",
+      "expectedErrorCode": null,
+      "exitCode": 0,
+      "reportValid": true,
+      "detectedErrorCodes": [],
+      "passed": true
+    }
+  ]
+}

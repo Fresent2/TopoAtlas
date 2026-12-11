@@ -1,0 +1,1946 @@
+{
+  "schemaVersion": 1,
+  "provenance": "editorial-knowledge-prerequisites",
+  "nodes": [
+    {
+      "id": "FND-001",
+      "title": "链复形：把几何边界组织成代数",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-002",
+      "title": "链映射：让边界与映射相容",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-003",
+      "title": "链同伦：两个链映射何时给出同一同调作用",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-004",
+      "title": "正合列：用核与像表达信息传递",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-005",
+      "title": "标准单纯形与面映射",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-006",
+      "title": "抽象单纯复形与几何实现",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-007",
+      "title": "定向、整数链与边界符号",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-008",
+      "title": "边界的边界为零",
+      "module": "foundations",
+      "kind": "theorem"
+    },
+    {
+      "id": "FND-009",
+      "title": "核、像与商：同调的三种代数操作",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-010",
+      "title": "函子与自然性：结果如何随映射一起变化",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-011",
+      "title": "CW复形：用胞腔分层构造空间",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-012",
+      "title": "张量积链复形与Koszul符号",
+      "module": "foundations",
+      "kind": "theorem"
+    },
+    {
+      "id": "FND-013",
+      "title": "同伦等价、形变收缩与可缩空间",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-014",
+      "title": "增广链复形与约化同调",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-015",
+      "title": "自由阿贝尔群：有限形式和的含义",
+      "module": "foundations",
+      "kind": "definition"
+    },
+    {
+      "id": "FND-016",
+      "title": "怎样阅读一条形式化数学声明",
+      "module": "foundations",
+      "kind": "guide"
+    },
+    {
+      "id": "HOM-001",
+      "title": "循环、边界与同调群",
+      "module": "homology",
+      "kind": "definition"
+    },
+    {
+      "id": "HOM-002",
+      "title": "链映射诱导同调映射",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-003",
+      "title": "链同伦映射诱导相同同调映射",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-004",
+      "title": "奇异同调：适用于一般拓扑空间的链模型",
+      "module": "homology",
+      "kind": "definition"
+    },
+    {
+      "id": "HOM-005",
+      "title": "奇异同调的同伦不变性：棱柱证明",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-006",
+      "title": "零阶同调与道路连通分支",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-007",
+      "title": "相对同调：允许边界落在指定子空间中",
+      "module": "homology",
+      "kind": "definition"
+    },
+    {
+      "id": "HOM-008",
+      "title": "连接同态：从商复形循环找回边界",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-009",
+      "title": "链复形短正合列诱导长正合列",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-010",
+      "title": "切除定理：何时可以删去内部区域",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-011",
+      "title": "Mayer–Vietoris序列：由覆盖拼接同调",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-012",
+      "title": "胞腔同调：从骨架长正合列提取有限计算",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-013",
+      "title": "圆周与球面的同调：两条计算路线",
+      "module": "homology",
+      "kind": "example"
+    },
+    {
+      "id": "HOM-014",
+      "title": "环面与闭定向曲面的整系数同调",
+      "module": "homology",
+      "kind": "example"
+    },
+    {
+      "id": "HOM-015",
+      "title": "射影平面与Klein瓶：挠元从哪里来",
+      "module": "homology",
+      "kind": "example"
+    },
+    {
+      "id": "HOM-016",
+      "title": "Euler–Poincaré公式",
+      "module": "homology",
+      "kind": "theorem"
+    },
+    {
+      "id": "HOM-017",
+      "title": "单纯、胞腔与奇异同调如何比较",
+      "module": "homology",
+      "kind": "guide"
+    },
+    {
+      "id": "HOM-018",
+      "title": "映射的度数：用顶维同调测量绕行",
+      "module": "homology",
+      "kind": "definition"
+    },
+    {
+      "id": "COH-001",
+      "title": "上链复形：对链赋值的线性函数",
+      "module": "cohomology",
+      "kind": "definition"
+    },
+    {
+      "id": "COH-002",
+      "title": "上同调的反变性与评价配对",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-003",
+      "title": "上同调泛系数定理：Hom之外还有Ext",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-004",
+      "title": "Alexander–Whitney杯积的上链公式",
+      "module": "cohomology",
+      "kind": "definition"
+    },
+    {
+      "id": "COH-005",
+      "title": "杯积的Leibniz法则",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-006",
+      "title": "杯积如何下降到上同调类",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-007",
+      "title": "杯积的结合律、单位与上同调环",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-008",
+      "title": "分次交换性与奇数次平方",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-009",
+      "title": "环面与球面楔和：群相同而环不同",
+      "module": "cohomology",
+      "kind": "example"
+    },
+    {
+      "id": "COH-010",
+      "title": "帽积：让上同调作用于同调",
+      "module": "cohomology",
+      "kind": "definition"
+    },
+    {
+      "id": "COH-011",
+      "title": "覆盖神经与Čech上循环",
+      "module": "cohomology",
+      "kind": "definition"
+    },
+    {
+      "id": "COH-012",
+      "title": "Künneth公式与乘积空间",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-013",
+      "title": "实射影空间的模2上同调环",
+      "module": "cohomology",
+      "kind": "example"
+    },
+    {
+      "id": "COH-014",
+      "title": "复射影空间与二次生成元",
+      "module": "cohomology",
+      "kind": "example"
+    },
+    {
+      "id": "COH-015",
+      "title": "Bockstein同态：系数变化产生的连接映射",
+      "module": "cohomology",
+      "kind": "theorem"
+    },
+    {
+      "id": "COH-016",
+      "title": "de Rham上同调：与微分形式理论的桥梁",
+      "module": "cohomology",
+      "kind": "guide"
+    },
+    {
+      "id": "COH-017",
+      "title": "九顶点环面：从面表到完整杯积配对",
+      "module": "cohomology",
+      "kind": "example"
+    },
+    {
+      "id": "HTP-001",
+      "title": "同伦与同伦等价",
+      "module": "homotopy",
+      "kind": "definition"
+    },
+    {
+      "id": "HTP-002",
+      "title": "形变收缩为何保持同伦型",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-003",
+      "title": "基本群：闭路为何形成群",
+      "module": "homotopy",
+      "kind": "definition"
+    },
+    {
+      "id": "HTP-004",
+      "title": "基点变换与共轭",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-005",
+      "title": "圆周基本群与绕数",
+      "module": "homotopy",
+      "kind": "example"
+    },
+    {
+      "id": "HTP-006",
+      "title": "van Kampen 定理与关系的来源",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-007",
+      "title": "双圆楔和与环面的基本群",
+      "module": "homotopy",
+      "kind": "example"
+    },
+    {
+      "id": "HTP-008",
+      "title": "覆盖映射与提升定理",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-009",
+      "title": "高阶同伦群的立方体模型",
+      "module": "homotopy",
+      "kind": "definition"
+    },
+    {
+      "id": "HTP-010",
+      "title": "Eckmann–Hilton 论证",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-011",
+      "title": "高阶同伦群为何交换",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-012",
+      "title": "纤维化与同伦长正合列",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-013",
+      "title": "Hopf 纤维化与 π₃(S²)",
+      "module": "homotopy",
+      "kind": "example"
+    },
+    {
+      "id": "HTP-014",
+      "title": "Hurewicz 定理：第一处同伦信息",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-015",
+      "title": "Whitehead 定理与弱同伦等价",
+      "module": "homotopy",
+      "kind": "theorem"
+    },
+    {
+      "id": "HTP-016",
+      "title": "同调与同伦：信息保留到哪一层",
+      "module": "homotopy",
+      "kind": "guide"
+    },
+    {
+      "id": "CHR-001",
+      "title": "向量丛的局部与整体",
+      "module": "characteristic",
+      "kind": "definition"
+    },
+    {
+      "id": "CHR-002",
+      "title": "转移函数与丛的粘合",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-003",
+      "title": "拉回丛与基本运算",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-004",
+      "title": "向量丛定向与第一 Stiefel–Whitney 类",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-005",
+      "title": "有限模2上循环的规范不变性",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-006",
+      "title": "Möbius 线丛：非平凡性的完整证明",
+      "module": "characteristic",
+      "kind": "example"
+    },
+    {
+      "id": "CHR-007",
+      "title": "Stiefel–Whitney 类与 Whitney 公式",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-008",
+      "title": "Grassmann 流形与分类映射",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-009",
+      "title": "复线丛与第一 Chern 类",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-010",
+      "title": "分裂原理与总 Chern 类",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-011",
+      "title": "Thom 类与 Thom 同构",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-012",
+      "title": "Euler 类与非零截面障碍",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-013",
+      "title": "二维球面切丛与毛球定理",
+      "module": "characteristic",
+      "kind": "example"
+    },
+    {
+      "id": "CHR-014",
+      "title": "Pontryagin 类与实丛的复化",
+      "module": "characteristic",
+      "kind": "definition"
+    },
+    {
+      "id": "CHR-015",
+      "title": "非零截面的障碍与维数条件",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "CHR-016",
+      "title": "顶 Chern 类等于实 Euler 类",
+      "module": "characteristic",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-001",
+      "title": "流形点的局部同调",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-002",
+      "title": "流形定向与定向局部系统",
+      "module": "duality",
+      "kind": "definition"
+    },
+    {
+      "id": "DUA-003",
+      "title": "基本类：把局部定向拼成整体",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-004",
+      "title": "帽积的链公式与下降证明",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-005",
+      "title": "Poincaré 对偶：完整陈述与证明路线",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-006",
+      "title": "重心细分与对偶胞腔",
+      "module": "duality",
+      "kind": "definition"
+    },
+    {
+      "id": "DUA-007",
+      "title": "对偶边界的符号与次数反转",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-008",
+      "title": "闭组合曲面的模2胞腔对偶",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-009",
+      "title": "闭定向曲面的交叉配对",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-010",
+      "title": "环面的完整对偶算例",
+      "module": "duality",
+      "kind": "example"
+    },
+    {
+      "id": "DUA-011",
+      "title": "实射影平面：系数改变对偶",
+      "module": "duality",
+      "kind": "example"
+    },
+    {
+      "id": "DUA-012",
+      "title": "Poincaré–Lefschetz 对偶与边界算例",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-013",
+      "title": "非紧流形与支撑条件",
+      "module": "duality",
+      "kind": "theorem"
+    },
+    {
+      "id": "DUA-014",
+      "title": "非定向流形的扭系数对偶",
+      "module": "duality",
+      "kind": "theorem"
+    }
+  ],
+  "edges": [
+    {
+      "source": "FND-001",
+      "target": "FND-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-002.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "FND-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-003.prerequisites"
+    },
+    {
+      "source": "FND-002",
+      "target": "FND-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-003.prerequisites"
+    },
+    {
+      "source": "FND-009",
+      "target": "FND-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-004.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "FND-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-006.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "FND-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-007.prerequisites"
+    },
+    {
+      "source": "FND-006",
+      "target": "FND-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-007.prerequisites"
+    },
+    {
+      "source": "FND-015",
+      "target": "FND-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-007.prerequisites"
+    },
+    {
+      "source": "FND-007",
+      "target": "FND-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-008.prerequisites"
+    },
+    {
+      "source": "FND-002",
+      "target": "FND-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-010.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "FND-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-011.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "FND-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-012.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "FND-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-014.prerequisites"
+    },
+    {
+      "source": "FND-015",
+      "target": "FND-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-014.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "FND-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-016.prerequisites"
+    },
+    {
+      "source": "FND-009",
+      "target": "FND-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → FND-016.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "HOM-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-001.prerequisites"
+    },
+    {
+      "source": "FND-009",
+      "target": "HOM-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-001.prerequisites"
+    },
+    {
+      "source": "FND-002",
+      "target": "HOM-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-002.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "HOM-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-002.prerequisites"
+    },
+    {
+      "source": "FND-003",
+      "target": "HOM-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-003.prerequisites"
+    },
+    {
+      "source": "HOM-002",
+      "target": "HOM-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-003.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "HOM-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-004.prerequisites"
+    },
+    {
+      "source": "FND-008",
+      "target": "HOM-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-004.prerequisites"
+    },
+    {
+      "source": "FND-015",
+      "target": "HOM-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-004.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "HOM-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-004.prerequisites"
+    },
+    {
+      "source": "HOM-003",
+      "target": "HOM-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-005.prerequisites"
+    },
+    {
+      "source": "HOM-004",
+      "target": "HOM-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-005.prerequisites"
+    },
+    {
+      "source": "FND-013",
+      "target": "HOM-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-005.prerequisites"
+    },
+    {
+      "source": "HOM-004",
+      "target": "HOM-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-006.prerequisites"
+    },
+    {
+      "source": "FND-015",
+      "target": "HOM-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-006.prerequisites"
+    },
+    {
+      "source": "HOM-004",
+      "target": "HOM-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-007.prerequisites"
+    },
+    {
+      "source": "FND-009",
+      "target": "HOM-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-007.prerequisites"
+    },
+    {
+      "source": "FND-004",
+      "target": "HOM-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-008.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "HOM-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-008.prerequisites"
+    },
+    {
+      "source": "HOM-007",
+      "target": "HOM-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-008.prerequisites"
+    },
+    {
+      "source": "HOM-008",
+      "target": "HOM-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-009.prerequisites"
+    },
+    {
+      "source": "HOM-002",
+      "target": "HOM-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-009.prerequisites"
+    },
+    {
+      "source": "HOM-007",
+      "target": "HOM-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-010.prerequisites"
+    },
+    {
+      "source": "HOM-009",
+      "target": "HOM-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-010.prerequisites"
+    },
+    {
+      "source": "FND-006",
+      "target": "HOM-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-010.prerequisites"
+    },
+    {
+      "source": "HOM-009",
+      "target": "HOM-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-011.prerequisites"
+    },
+    {
+      "source": "HOM-010",
+      "target": "HOM-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-011.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "HOM-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-012.prerequisites"
+    },
+    {
+      "source": "HOM-009",
+      "target": "HOM-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-012.prerequisites"
+    },
+    {
+      "source": "HOM-010",
+      "target": "HOM-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-012.prerequisites"
+    },
+    {
+      "source": "HOM-011",
+      "target": "HOM-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-013.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "HOM-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-013.prerequisites"
+    },
+    {
+      "source": "FND-014",
+      "target": "HOM-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-013.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "HOM-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-014.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "HOM-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-014.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "HOM-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-015.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "HOM-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-015.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "HOM-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-016.prerequisites"
+    },
+    {
+      "source": "FND-004",
+      "target": "HOM-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-016.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "HOM-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-016.prerequisites"
+    },
+    {
+      "source": "HOM-004",
+      "target": "HOM-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-017.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "HOM-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-017.prerequisites"
+    },
+    {
+      "source": "FND-006",
+      "target": "HOM-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-017.prerequisites"
+    },
+    {
+      "source": "HOM-013",
+      "target": "HOM-018",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-018.prerequisites"
+    },
+    {
+      "source": "HOM-005",
+      "target": "HOM-018",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-018.prerequisites"
+    },
+    {
+      "source": "HOM-002",
+      "target": "HOM-018",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HOM-018.prerequisites"
+    },
+    {
+      "source": "FND-001",
+      "target": "COH-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-001.prerequisites"
+    },
+    {
+      "source": "FND-015",
+      "target": "COH-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-001.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "COH-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-001.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-002.prerequisites"
+    },
+    {
+      "source": "HOM-002",
+      "target": "COH-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-002.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-003.prerequisites"
+    },
+    {
+      "source": "COH-002",
+      "target": "COH-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-003.prerequisites"
+    },
+    {
+      "source": "FND-004",
+      "target": "COH-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-003.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-004.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "COH-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-004.prerequisites"
+    },
+    {
+      "source": "FND-007",
+      "target": "COH-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-004.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "COH-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-005.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-005.prerequisites"
+    },
+    {
+      "source": "COH-005",
+      "target": "COH-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-006.prerequisites"
+    },
+    {
+      "source": "FND-009",
+      "target": "COH-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-006.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "COH-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-007.prerequisites"
+    },
+    {
+      "source": "COH-006",
+      "target": "COH-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-007.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-008.prerequisites"
+    },
+    {
+      "source": "FND-012",
+      "target": "COH-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-008.prerequisites"
+    },
+    {
+      "source": "HOM-014",
+      "target": "COH-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-009.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-009.prerequisites"
+    },
+    {
+      "source": "COH-008",
+      "target": "COH-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-009.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "COH-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-010.prerequisites"
+    },
+    {
+      "source": "COH-006",
+      "target": "COH-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-010.prerequisites"
+    },
+    {
+      "source": "HOM-001",
+      "target": "COH-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-010.prerequisites"
+    },
+    {
+      "source": "FND-006",
+      "target": "COH-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-011.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-011.prerequisites"
+    },
+    {
+      "source": "FND-012",
+      "target": "COH-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-012.prerequisites"
+    },
+    {
+      "source": "COH-003",
+      "target": "COH-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-012.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-012.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-013.prerequisites"
+    },
+    {
+      "source": "COH-008",
+      "target": "COH-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-013.prerequisites"
+    },
+    {
+      "source": "HOM-015",
+      "target": "COH-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-013.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-014.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "COH-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-014.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-015.prerequisites"
+    },
+    {
+      "source": "HOM-008",
+      "target": "COH-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-015.prerequisites"
+    },
+    {
+      "source": "COH-003",
+      "target": "COH-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-015.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "COH-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-016.prerequisites"
+    },
+    {
+      "source": "COH-007",
+      "target": "COH-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-016.prerequisites"
+    },
+    {
+      "source": "HOM-017",
+      "target": "COH-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-016.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "COH-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-017.prerequisites"
+    },
+    {
+      "source": "COH-006",
+      "target": "COH-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-017.prerequisites"
+    },
+    {
+      "source": "HOM-016",
+      "target": "COH-017",
+      "type": "prerequisite",
+      "evidence": "content/catalog → COH-017.prerequisites"
+    },
+    {
+      "source": "FND-013",
+      "target": "HTP-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-001.prerequisites"
+    },
+    {
+      "source": "HTP-001",
+      "target": "HTP-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-002.prerequisites"
+    },
+    {
+      "source": "HTP-001",
+      "target": "HTP-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-003.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-004.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-005.prerequisites"
+    },
+    {
+      "source": "HTP-008",
+      "target": "HTP-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-005.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-006.prerequisites"
+    },
+    {
+      "source": "HTP-004",
+      "target": "HTP-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-006.prerequisites"
+    },
+    {
+      "source": "HTP-006",
+      "target": "HTP-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-007.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "HTP-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-007.prerequisites"
+    },
+    {
+      "source": "HTP-001",
+      "target": "HTP-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-008.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-008.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-009.prerequisites"
+    },
+    {
+      "source": "FND-005",
+      "target": "HTP-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-009.prerequisites"
+    },
+    {
+      "source": "HTP-003",
+      "target": "HTP-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-010.prerequisites"
+    },
+    {
+      "source": "HTP-009",
+      "target": "HTP-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-011.prerequisites"
+    },
+    {
+      "source": "HTP-010",
+      "target": "HTP-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-011.prerequisites"
+    },
+    {
+      "source": "HTP-008",
+      "target": "HTP-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-012.prerequisites"
+    },
+    {
+      "source": "HTP-009",
+      "target": "HTP-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-012.prerequisites"
+    },
+    {
+      "source": "FND-004",
+      "target": "HTP-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-012.prerequisites"
+    },
+    {
+      "source": "HTP-012",
+      "target": "HTP-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-013.prerequisites"
+    },
+    {
+      "source": "HTP-014",
+      "target": "HTP-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-013.prerequisites"
+    },
+    {
+      "source": "HTP-009",
+      "target": "HTP-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-014.prerequisites"
+    },
+    {
+      "source": "HOM-004",
+      "target": "HTP-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-014.prerequisites"
+    },
+    {
+      "source": "HOM-013",
+      "target": "HTP-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-014.prerequisites"
+    },
+    {
+      "source": "HTP-009",
+      "target": "HTP-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-015.prerequisites"
+    },
+    {
+      "source": "HTP-014",
+      "target": "HTP-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-015.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "HTP-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-015.prerequisites"
+    },
+    {
+      "source": "HTP-007",
+      "target": "HTP-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-016.prerequisites"
+    },
+    {
+      "source": "HTP-013",
+      "target": "HTP-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-016.prerequisites"
+    },
+    {
+      "source": "HTP-015",
+      "target": "HTP-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-016.prerequisites"
+    },
+    {
+      "source": "COH-009",
+      "target": "HTP-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → HTP-016.prerequisites"
+    },
+    {
+      "source": "HTP-001",
+      "target": "CHR-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-001.prerequisites"
+    },
+    {
+      "source": "CHR-001",
+      "target": "CHR-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-002.prerequisites"
+    },
+    {
+      "source": "CHR-001",
+      "target": "CHR-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-003.prerequisites"
+    },
+    {
+      "source": "CHR-002",
+      "target": "CHR-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-003.prerequisites"
+    },
+    {
+      "source": "CHR-002",
+      "target": "CHR-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-004.prerequisites"
+    },
+    {
+      "source": "COH-011",
+      "target": "CHR-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-004.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "CHR-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-005.prerequisites"
+    },
+    {
+      "source": "COH-002",
+      "target": "CHR-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-005.prerequisites"
+    },
+    {
+      "source": "CHR-002",
+      "target": "CHR-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-005.prerequisites"
+    },
+    {
+      "source": "CHR-001",
+      "target": "CHR-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-006.prerequisites"
+    },
+    {
+      "source": "CHR-004",
+      "target": "CHR-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-006.prerequisites"
+    },
+    {
+      "source": "CHR-005",
+      "target": "CHR-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-006.prerequisites"
+    },
+    {
+      "source": "CHR-003",
+      "target": "CHR-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-007.prerequisites"
+    },
+    {
+      "source": "CHR-004",
+      "target": "CHR-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-007.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "CHR-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-007.prerequisites"
+    },
+    {
+      "source": "CHR-001",
+      "target": "CHR-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-008.prerequisites"
+    },
+    {
+      "source": "CHR-003",
+      "target": "CHR-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-008.prerequisites"
+    },
+    {
+      "source": "HTP-001",
+      "target": "CHR-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-008.prerequisites"
+    },
+    {
+      "source": "CHR-002",
+      "target": "CHR-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-009.prerequisites"
+    },
+    {
+      "source": "CHR-008",
+      "target": "CHR-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-009.prerequisites"
+    },
+    {
+      "source": "HTP-005",
+      "target": "CHR-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-009.prerequisites"
+    },
+    {
+      "source": "CHR-009",
+      "target": "CHR-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-010.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "CHR-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-010.prerequisites"
+    },
+    {
+      "source": "CHR-003",
+      "target": "CHR-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-010.prerequisites"
+    },
+    {
+      "source": "CHR-001",
+      "target": "CHR-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-011.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "CHR-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-011.prerequisites"
+    },
+    {
+      "source": "HOM-007",
+      "target": "CHR-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-011.prerequisites"
+    },
+    {
+      "source": "CHR-011",
+      "target": "CHR-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-012.prerequisites"
+    },
+    {
+      "source": "CHR-003",
+      "target": "CHR-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-012.prerequisites"
+    },
+    {
+      "source": "CHR-012",
+      "target": "CHR-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-013.prerequisites"
+    },
+    {
+      "source": "CHR-009",
+      "target": "CHR-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-013.prerequisites"
+    },
+    {
+      "source": "CHR-016",
+      "target": "CHR-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-013.prerequisites"
+    },
+    {
+      "source": "HOM-018",
+      "target": "CHR-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-013.prerequisites"
+    },
+    {
+      "source": "CHR-010",
+      "target": "CHR-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-014.prerequisites"
+    },
+    {
+      "source": "CHR-016",
+      "target": "CHR-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-014.prerequisites"
+    },
+    {
+      "source": "CHR-011",
+      "target": "CHR-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-015.prerequisites"
+    },
+    {
+      "source": "CHR-012",
+      "target": "CHR-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-015.prerequisites"
+    },
+    {
+      "source": "HTP-009",
+      "target": "CHR-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-015.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "CHR-015",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-015.prerequisites"
+    },
+    {
+      "source": "CHR-009",
+      "target": "CHR-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-016.prerequisites"
+    },
+    {
+      "source": "CHR-010",
+      "target": "CHR-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-016.prerequisites"
+    },
+    {
+      "source": "CHR-011",
+      "target": "CHR-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-016.prerequisites"
+    },
+    {
+      "source": "CHR-012",
+      "target": "CHR-016",
+      "type": "prerequisite",
+      "evidence": "content/catalog → CHR-016.prerequisites"
+    },
+    {
+      "source": "HOM-007",
+      "target": "DUA-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-001.prerequisites"
+    },
+    {
+      "source": "HOM-009",
+      "target": "DUA-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-001.prerequisites"
+    },
+    {
+      "source": "HOM-010",
+      "target": "DUA-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-001.prerequisites"
+    },
+    {
+      "source": "HTP-002",
+      "target": "DUA-001",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-001.prerequisites"
+    },
+    {
+      "source": "DUA-001",
+      "target": "DUA-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-002.prerequisites"
+    },
+    {
+      "source": "CHR-004",
+      "target": "DUA-002",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-002.prerequisites"
+    },
+    {
+      "source": "DUA-001",
+      "target": "DUA-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-003.prerequisites"
+    },
+    {
+      "source": "DUA-002",
+      "target": "DUA-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-003.prerequisites"
+    },
+    {
+      "source": "HOM-007",
+      "target": "DUA-003",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-003.prerequisites"
+    },
+    {
+      "source": "COH-010",
+      "target": "DUA-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-004.prerequisites"
+    },
+    {
+      "source": "FND-007",
+      "target": "DUA-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-004.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "DUA-004",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-004.prerequisites"
+    },
+    {
+      "source": "DUA-002",
+      "target": "DUA-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-005.prerequisites"
+    },
+    {
+      "source": "DUA-003",
+      "target": "DUA-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-005.prerequisites"
+    },
+    {
+      "source": "DUA-004",
+      "target": "DUA-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-005.prerequisites"
+    },
+    {
+      "source": "HOM-011",
+      "target": "DUA-005",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-005.prerequisites"
+    },
+    {
+      "source": "FND-006",
+      "target": "DUA-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-006.prerequisites"
+    },
+    {
+      "source": "FND-011",
+      "target": "DUA-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-006.prerequisites"
+    },
+    {
+      "source": "DUA-001",
+      "target": "DUA-006",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-006.prerequisites"
+    },
+    {
+      "source": "DUA-006",
+      "target": "DUA-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-007.prerequisites"
+    },
+    {
+      "source": "FND-007",
+      "target": "DUA-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-007.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "DUA-007",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-007.prerequisites"
+    },
+    {
+      "source": "DUA-006",
+      "target": "DUA-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-008.prerequisites"
+    },
+    {
+      "source": "COH-001",
+      "target": "DUA-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-008.prerequisites"
+    },
+    {
+      "source": "HOM-012",
+      "target": "DUA-008",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-008.prerequisites"
+    },
+    {
+      "source": "DUA-005",
+      "target": "DUA-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-009.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "DUA-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-009.prerequisites"
+    },
+    {
+      "source": "HOM-014",
+      "target": "DUA-009",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-009.prerequisites"
+    },
+    {
+      "source": "FND-007",
+      "target": "DUA-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-010.prerequisites"
+    },
+    {
+      "source": "COH-004",
+      "target": "DUA-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-010.prerequisites"
+    },
+    {
+      "source": "DUA-004",
+      "target": "DUA-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-010.prerequisites"
+    },
+    {
+      "source": "HOM-017",
+      "target": "DUA-010",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-010.prerequisites"
+    },
+    {
+      "source": "HOM-015",
+      "target": "DUA-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-011.prerequisites"
+    },
+    {
+      "source": "COH-003",
+      "target": "DUA-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-011.prerequisites"
+    },
+    {
+      "source": "COH-013",
+      "target": "DUA-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-011.prerequisites"
+    },
+    {
+      "source": "DUA-005",
+      "target": "DUA-011",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-011.prerequisites"
+    },
+    {
+      "source": "DUA-003",
+      "target": "DUA-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-012.prerequisites"
+    },
+    {
+      "source": "DUA-004",
+      "target": "DUA-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-012.prerequisites"
+    },
+    {
+      "source": "HOM-009",
+      "target": "DUA-012",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-012.prerequisites"
+    },
+    {
+      "source": "DUA-001",
+      "target": "DUA-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-013.prerequisites"
+    },
+    {
+      "source": "DUA-003",
+      "target": "DUA-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-013.prerequisites"
+    },
+    {
+      "source": "DUA-005",
+      "target": "DUA-013",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-013.prerequisites"
+    },
+    {
+      "source": "DUA-002",
+      "target": "DUA-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-014.prerequisites"
+    },
+    {
+      "source": "DUA-005",
+      "target": "DUA-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-014.prerequisites"
+    },
+    {
+      "source": "DUA-011",
+      "target": "DUA-014",
+      "type": "prerequisite",
+      "evidence": "content/catalog → DUA-014.prerequisites"
+    }
+  ]
+}

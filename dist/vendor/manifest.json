@@ -1,0 +1,30 @@
+[
+  {
+    "name": "katex",
+    "version": "0.19.1",
+    "archive_sha256": "24da5a599eb2fcede2e270b99a6ff48bca816beecc95feeb84e8cccbd1bb34fd",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/katex"
+  },
+  {
+    "name": "marked",
+    "version": "18.4.1",
+    "archive_sha256": "1fff39e398ee8031cdb36acf7e9573885641553c69ffc60e40fc100924aeaad0",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/marked"
+  },
+  {
+    "name": "cytoscape",
+    "version": "3.35.1",
+    "archive_sha256": "50e442572bcfb79abd1e373f204b9dc2a9ff8955ec0ed97ce829f2ec61c78248",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/cytoscape"
+  },
+  {
+    "name": "@cfworker/json-schema",
+    "version": "4.1.1",
+    "archive_sha256": "f3a8076b450505f0671fa78a6efb5e7726883e2c6dfb13b29261872803610203",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/@cfworker/json-schema"
+  }
+]

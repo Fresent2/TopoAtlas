@@ -1,0 +1,159 @@
+[
+  {
+    "id": "hatcher-at",
+    "authors": "Allen Hatcher",
+    "title": "Algebraic Topology",
+    "year": 2002,
+    "kind": "textbook",
+    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+    "description": "作者公开教材；条目按章节定位，并保留理论条件与证明范围。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "同调",
+      "上同调",
+      "同伦群",
+      "对偶"
+    ]
+  },
+  {
+    "id": "hatcher-vb",
+    "authors": "Allen Hatcher",
+    "title": "Vector Bundles and K-Theory",
+    "kind": "author-notes",
+    "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+    "description": "作者公开向量丛讲义；用于转移函数、分类与示性类。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "向量丛",
+      "示性类"
+    ]
+  },
+  {
+    "id": "miller-at",
+    "authors": "Haynes Miller",
+    "title": "Lectures on Algebraic Topology",
+    "year": 2021,
+    "kind": "lecture-notes",
+    "url": "https://math.mit.edu/~hrm/papers/lectures-905-906.pdf",
+    "description": "MIT 代数拓扑讲义，2021-08-27版；包含同调代数、UCT、Künneth、Čech与对偶。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "同调代数",
+      "对偶"
+    ]
+  },
+  {
+    "id": "bott-tu",
+    "authors": "Raoul Bott · Loring W. Tu",
+    "title": "Differential Forms in Algebraic Topology",
+    "year": 1982,
+    "kind": "textbook",
+    "url": "https://link.springer.com/book/10.1007/978-1-4757-3951-0",
+    "description": "Springer GTM 82；de Rham理论、Čech-de Rham复形与示性类。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "微分形式",
+      "示性类"
+    ]
+  },
+  {
+    "id": "lean-reference",
+    "authors": "Lean project",
+    "title": "The Lean Language Reference",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/",
+    "description": "Lean 官方语言手册；版本化构建报告是实际验证的依据。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "Lean 语法"
+    ]
+  },
+  {
+    "id": "lean-proof-validation",
+    "authors": "Lean project",
+    "title": "Validating a Lean Proof",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+    "description": "解释内核检查、形式化陈述对应和公理审计的实际保证。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "证明核验"
+    ]
+  },
+  {
+    "id": "lean-axioms",
+    "authors": "Lean project",
+    "title": "Axioms — Lean Language Reference",
+    "kind": "official-documentation",
+    "url": "https://lean-lang.org/doc/reference/latest/Axioms/",
+    "description": "官方公理声明与 #print axioms 传递依赖检查说明。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "公理审计"
+    ]
+  },
+  {
+    "id": "mathlib-singular",
+    "authors": "mathlib contributors",
+    "title": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+    "kind": "official-documentation",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicTopology/SingularHomology/Basic.html",
+    "description": "奇异链与同调函子的正式定义及离散空间例子。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "奇异链",
+      "mathlib"
+    ]
+  },
+  {
+    "id": "mathlib-homotopy-invariance",
+    "authors": "mathlib contributors",
+    "title": "Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance",
+    "kind": "official-documentation",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.html",
+    "description": "在线更新的官方文档。该模块不在本项目锁定的 mathlib v4.26.0 中；这里作为后续奇异同调桥接的阅读线索，不计入本轮已编译成果。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "同伦不变性",
+      "后续桥接"
+    ]
+  },
+  {
+    "id": "guillemin-forms",
+    "authors": "Victor Guillemin",
+    "title": "18.952 — Theory of Differential Forms",
+    "year": 2014,
+    "kind": "author-course",
+    "url": "https://math.mit.edu/classes/18.952/2014SP/index.html",
+    "description": "MIT 作者课程与公开讲义入口，覆盖微分形式、Stokes及de Rham理论。",
+    "access": "作者 / 官方页面",
+    "topics": [
+      "微分形式",
+      "Stokes"
+    ]
+  },
+  {
+    "id": "mathlib-eckmann-hilton",
+    "title": "Eckmann–Hilton argument",
+    "authors": "mathlib contributors",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/EckmannHilton.html",
+    "description": "两种含单位的运算在互换律下相同且交换。项目同时保留直接代数证明和固定版本中高阶同伦群的复用桥梁。",
+    "topics": [
+      "高阶同伦群",
+      "Lean"
+    ],
+    "access": "官方文档"
+  },
+  {
+    "id": "mathematics-in-lean",
+    "title": "Mathematics in Lean",
+    "authors": "Jeremy Avigad · Patrick Massot and contributors",
+    "url": "https://leanprover-community.github.io/mathematics_in_lean/",
+    "description": "面向数学工作者的 Lean 学习资料，介绍证明、代数结构、线性映射、商空间与拓扑。在线版本可能不同于本项目锁定的工具链。",
+    "topics": [
+      "Lean 入门",
+      "证明策略"
+    ],
+    "access": "官方教程"
+  }
+]

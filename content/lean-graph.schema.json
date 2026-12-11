@@ -1,0 +1,22 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://topoatlas.local/schemas/lean-graph.schema.json",
+  "title":"TopoAtlas elaborated Lean declaration dependencies",
+  "type":"object",
+  "required":["schema_version","method","edge_direction","nodes","edges"],
+  "properties":{
+    "schema_version":{"const":"1.0"},
+    "method":{"type":"string","minLength":15},
+    "edge_direction":{"const":"dependent-to-dependency"},
+    "scope":{"type":"string"},
+    "nodes":{"type":"array","items":{"type":"object","required":["id","external"],"properties":{
+      "id":{"type":"string","minLength":1},"label":{"type":"string"},"module":{"type":"string"},
+      "kind":{"type":"string"},"origin":{"type":"string"},"external":{"type":"boolean"},
+      "knowledge_ids":{"type":"array","items":{"type":"string"}}
+    }}},
+    "edges":{"type":"array","items":{"type":"object","required":["source","target","kind"],"properties":{
+      "source":{"type":"string","minLength":1},"target":{"type":"string","minLength":1},
+      "kind":{"enum":["type","proof"]}
+    },"additionalProperties":false}}
+  }
+}

@@ -1,0 +1,4 @@
+Static release gate: PASSED — 8229/8229 checks passed; 0 errors.
+9 HTML documents, 2 CSS files, 693 references, 478 native article links.
+97 Markdown sources, 48 original SVGs, 29 audited Lean downloads.
+Browser execution: not performed (including file://). Report: reports/static-release-validation.json

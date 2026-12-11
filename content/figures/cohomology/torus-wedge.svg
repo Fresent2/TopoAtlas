@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="title desc">
+<title id="title">环面与球面楔和的杯积比较</title>
+<desc id="desc">左侧用相对边按箭头识别的正方形表示环面，两个基本方向在商空间中交叉一次。右侧两个圆与二维球面严格只在共同点相接。它们上同调群相同，一次类杯积不同。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8Z" fill="#6d7c8d"/></marker><marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L6 3.5 L0 7Z" fill="#087f78"/></marker><marker id="gold" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L6 3.5 L0 7Z" fill="#b97b2e"/></marker></defs>
+<rect width="800" height="470" rx="12" fill="#fff"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle" fill="#18334e">
+<text x="400" y="40" font-size="24" font-weight="600">相同的上同调群，不同的乘法</text>
+<rect x="102" y="89" width="196" height="182" rx="1" fill="#edf3f8" stroke="#40699b" stroke-width="2"/>
+<path d="M145 89 H238" fill="none" stroke="#6d7c8d" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M145 271 H238" fill="none" stroke="#6d7c8d" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M102 235 V128" fill="none" stroke="#6d7c8d" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M298 235 V128" fill="none" stroke="#6d7c8d" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M102 180 H298" stroke="#b97b2e" stroke-width="4" fill="none" marker-end="url(#gold)"/>
+<path d="M200 271 V89" stroke="#087f78" stroke-width="4" fill="none" marker-end="url(#green)"/>
+<circle cx="200" cy="180" r="5" fill="#18334e"/>
+<text x="200" y="304" font-size="24">T²：相对边分别识别</text>
+<circle cx="600" cy="137" r="70" fill="#e8f0f8" stroke="#40699b" stroke-width="2"/>
+<ellipse cx="600" cy="137" rx="70" ry="20" fill="none" stroke="#40699b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M600 207 C535 207 475 235 495 265 C520 295 585 265 600 207Z" fill="none" stroke="#b97b2e" stroke-width="4"/>
+<path d="M600 207 C665 207 725 235 705 265 C680 295 615 265 600 207Z" fill="none" stroke="#087f78" stroke-width="4"/>
+<circle cx="600" cy="207" r="6" fill="#18334e"/>
+<text x="600" y="304" font-size="24">S¹ ∨ S¹ ∨ S²</text>
+<text x="200" y="351" font-size="26" fill="#087f78">a ∪ b = u ≠ 0</text>
+<text x="600" y="351" font-size="21" fill="#6d7c8d">所有一次类乘积均为 0</text>
+<text x="400" y="409" font-size="23">两者 H⁰ = ℤ，H¹ = ℤ²，H² = ℤ</text>
+<text x="400" y="442" font-size="19" fill="#6d7c8d">杯积保留了加法群无法表达的空间信息</text>
+</g></svg>

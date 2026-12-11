@@ -1,0 +1,28 @@
+{
+  "started_at_utc": "2026-12-10T13:50:31.133819+00:00",
+  "finished_at_utc": "2026-12-10T13:50:31.586855+00:00",
+  "command": [
+    "node",
+    "scripts/test.mjs",
+    "--test-reporter=tap"
+  ],
+  "status": "passed",
+  "exit_code": 0,
+  "elapsed_seconds": 0.453,
+  "node_version": "v24.22.3",
+  "runtime_platform": "linux",
+  "tests": {
+    "tests": 24,
+    "pass": 24,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "test_sources_sha256": {
+    "tests/content.test.mjs": "d5c218fdd0858a6787ca719bd7860d2abe2ce951fe7642a601dfbba903fb3e1a",
+    "tests/core.test.mjs": "39c5496b477584a4c80bb893d801826d2cfaa3e790e8d965eb57413f00d577dd",
+    "tests/evidence.test.mjs": "df0a0fc187b080ad419d44dacddd3bec87e20148348fdb90372e541ff0ffd6bd",
+    "tests/server.test.mjs": "a405ef026b6dd181e0eb8e8bd41cd03ca566e70fcfb40c5f70bcf77b8d5cb2dc"
+  },
+  "scope": "Node automated logic, content, evidence and local HTTP service tests; not browser or human participant tests"
+}

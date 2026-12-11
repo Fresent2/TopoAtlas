@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "failed",
+  "startedAt": "2026-12-10T13:48:33.277113+00:00",
+  "finishedAt": "2026-12-10T13:50:37.383293+00:00",
+  "runs": [
+    {
+      "name": "validate",
+      "argv": [
+        "node",
+        "scripts/validate.mjs"
+      ],
+      "nodeVersion": "v20.11.1",
+      "startedAt": "2026-12-10T13:48:33.731736+00:00",
+      "finishedAt": "2026-12-10T13:48:34.542242+00:00",
+      "exitCode": 0,
+      "seconds": 0.811,
+      "log": "reports/node20-validate-initial.log",
+      "logSha256": "604c2a37cbf2c20afde7fd0335a55ac4eb5933a7776ab8ffa646eacdb3082b6c"
+    },
+    {
+      "name": "tests",
+      "argv": [
+        "node",
+        "scripts/test.mjs"
+      ],
+      "nodeVersion": "v20.11.1",
+      "startedAt": "2026-12-10T13:48:34.542339+00:00",
+      "finishedAt": "2026-12-10T13:48:35.011667+00:00",
+      "exitCode": 0,
+      "seconds": 0.469,
+      "log": "reports/node20-tests-initial.log",
+      "logSha256": "b77215ce5fd13c9cc1dcb49df0b5299f41bb8613ca31b494c4164ba9b3b27d5b"
+    },
+    {
+      "name": "build",
+      "argv": [
+        "node",
+        "scripts/build.mjs"
+      ],
+      "nodeVersion": "v20.11.1",
+      "startedAt": "2026-12-10T13:48:35.011804+00:00",
+      "finishedAt": "2026-12-10T13:48:37.271590+00:00",
+      "exitCode": 0,
+      "seconds": 2.26,
+      "log": "reports/node20-build-initial.log",
+      "logSha256": "511cd3e12b8f7b03360c92ec7913a46225cef7d96911a73c42a6d5ad158f9061"
+    }
+  ],
+  "error": "Command '['/workspace/scratch/79da1cd0b716/toolchains/node-v20.11.1-linux-x64/bin/node', 'scripts/check-release.mjs']' timed out after 120 seconds",
+  "temporaryCopyRemovedAfterReview": true,
+  "note": "Initial real Node20 run before the streaming-tokenizer correction. The static gate timed out; no compatible gate pass is claimed for this attempt."
+}

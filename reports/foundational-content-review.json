@@ -1,0 +1,49 @@
+{
+  "scope": "FND-001–016, HOM-001–018, COH-001–016; exact snapshot of 50 authored articles",
+  "entry_count": 50,
+  "source_characters": 99648,
+  "han_characters": 36903,
+  "parsed_math_formulas": 2371,
+  "math_errors": [],
+  "authored_svg_count": 23,
+  "proof_levels": {
+    "complete": 27,
+    "definition": 10,
+    "outline": 4,
+    "worked-example": 6,
+    "overview": 3
+  },
+  "checks": {
+    "crosslink_targets_exist": true,
+    "metadata_targets_exist": true,
+    "image_targets_exist": true,
+    "svg_xml_valid": true,
+    "svg_accessible_titles_and_descriptions": true,
+    "all_authored_svgs_rendered_and_visually_reviewed": true
+  },
+  "independent_finite_model_review": {
+    "entry": "COH-017 (authored by root, reviewed independently)",
+    "periodic_grid_faces_match": 18,
+    "cup_table_entries_checked": 72,
+    "distinct_cocycles_checked": 1024,
+    "normalization_formula_passed": true,
+    "scope": "Code-assisted finite enumeration and paper/source review; does not substitute for Lean kernel verification.",
+    "trace_primitive_coefficients_checked": 324,
+    "dual_tree_subtree_formulas_match": true
+  },
+  "limitations": [
+    "Natural-language complete proofs and compiled Lean coverage are separate statuses.",
+    "Excision still cites construction of support-controlled subdivision homotopy.",
+    "Cellular comparison still cites relative skeletal concentration and CW compactness.",
+    "Singular-model comparison, Künneth, Čech comparison and geometric Poincaré duality are not formally verified by the general cup modules."
+  ],
+  "general_cup_semantic_review": {
+    "report": "reports/general-cup-semantics-review.md",
+    "actual_ordinary_nonreduced_supported_quotient": true,
+    "arbitrary_degree_cup_descent": true,
+    "explicit_cup_one_graded_commutativity": true,
+    "actual_h1_h2_low_degree_comparisons": true,
+    "actual_finite_cup_linear_duality": true,
+    "lean_sources_modified": false
+  }
+}

@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: Display and inline mathematics render to accessible KaTeX and MathML
+ok 1 - Display and inline mathematics render to accessible KaTeX and MathML
+  ---
+  duration_ms: 37.293785
+  ...
+# Subtest: Markdown code fences remain literal even when they contain math delimiters
+ok 2 - Markdown code fences remain literal even when they contain math delimiters
+  ---
+  duration_ms: 0.747501
+  ...
+# Subtest: Bad mathematical source is reported instead of receiving a green status
+ok 3 - Bad mathematical source is reported instead of receiving a green status
+  ---
+  duration_ms: 0.617762
+  ...
+# Subtest: Repeated headings get distinct targets and knowledge links retain IDs
+ok 4 - Repeated headings get distinct targets and knowledge links retain IDs
+  ---
+  duration_ms: 4.755281
+  ...
+# Subtest: Prerequisite validation rejects missing endpoints and actual cycles
+ok 5 - Prerequisite validation rejects missing endpoints and actual cycles
+  ---
+  duration_ms: 0.291835
+  ...
+# Subtest: All configured reading routes refer to real knowledge entries without duplicate steps
+ok 6 - All configured reading routes refer to real knowledge entries without duplicate steps
+  ---
+  duration_ms: 1.889897
+  ...
+# Subtest: Bibliography metadata resolves every cited source ID
+ok 7 - Bibliography metadata resolves every cited source ID
+  ---
+  duration_ms: 1.548949
+  ...
+# Subtest: Offline index uses local runtime assets and a complete no-script reading option
+ok 8 - Offline index uses local runtime assets and a complete no-script reading option
+  ---
+  duration_ms: 0.251544
+  ...
+# Subtest: Every lazy SVG reserves its actual ratio without inspecting paths outside authored figures
+ok 9 - Every lazy SVG reserves its actual ratio without inspecting paths outside authored figures
+  ---
+  duration_ms: 30.202913
+  ...
+# Subtest: Chinese mathematical search ranks a title above a body mention
+ok 10 - Chinese mathematical search ranks a title above a body mention
+  ---
+  duration_ms: 2.335246
+  ...
+# Subtest: Search accepts accented names and readable knowledge IDs
+ok 11 - Search accepts accented names and readable knowledge IDs
+  ---
+  duration_ms: 0.156255
+  ...
+# Subtest: Local graph traversal never cascades beyond the requested hop count
+ok 12 - Local graph traversal never cascades beyond the requested hop count
+  ---
+  duration_ms: 1.7004
+  ...
+# Subtest: Local graph supports incoming links and cyclic references safely
+ok 13 - Local graph supports incoming links and cyclic references safely
+  ---
+  duration_ms: 0.140565
+  ...
+# Subtest: Lean dependencies are reversed only for the stated source convention
+ok 14 - Lean dependencies are reversed only for the stated source convention
+  ---
+  duration_ms: 0.205423
+  ...
+# Subtest: Type and proof references remain distinguishable when visual arrows merge
+ok 15 - Type and proof references remain distinguishable when visual arrows merge
+  ---
+  duration_ms: 0.36178
+  ...
+# Subtest: External proof references are opt-in and capped without losing the focus
+ok 16 - External proof references are opt-in and capped without losing the focus
+  ---
+  duration_ms: 0.396008
+  ...
+# Subtest: Module filters eliminate dangling arrows and handle an out-of-scope focus
+ok 17 - Module filters eliminate dangling arrows and handle an out-of-scope focus
+  ---
+  duration_ms: 0.263634
+  ...
+# Subtest: Notebook import merges valid records without executing or rewriting note text
+ok 18 - Notebook import merges valid records without executing or rewriting note text
+  ---
+  duration_ms: 0.267768
+  ...
+# Subtest: Invalid notebook import is rejected before the original data changes
+ok 19 - Invalid notebook import is rejected before the original data changes
+  ---
+  duration_ms: 0.309457
+  ...
+# Subtest: A post-verification source edit invalidates published Lean evidence
+ok 20 - A post-verification source edit invalidates published Lean evidence
+  ---
+  duration_ms: 12.1972
+  ...
+# Subtest: A failed build or an unapproved transitive axiom cannot pass release validation
+ok 21 - A failed build or an unapproved transitive axiom cannot pass release validation
+  ---
+  duration_ms: 0.973937
+  ...
+# Subtest: Proof guides and dependency graphs may not reference missing audited declarations
+ok 22 - Proof guides and dependency graphs may not reference missing audited declarations
+  ---
+  duration_ms: 0.636522
+  ...
+# Subtest: A later failed audit or changed audit script cannot reuse a prior successful report
+ok 23 - A later failed audit or changed audit script cannot reuse a prior successful report
+  ---
+  duration_ms: 1.314586
+  ...
+# Subtest: Local server delivers HTML, handles HEAD, and confines requests to its document root
+ok 24 - Local server delivers HTML, handles HEAD, and confines requests to its document root
+  ---
+  duration_ms: 41.763438
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 223.88737

@@ -1,0 +1,10 @@
+Independent stage created; no project build cache copied.
+Independently rebuilt and audited 436 declarations; all signatures and dependencies match.
+Negative audit rejected sorry as expected.
+Negative audit rejected new-axiom as expected.
+Negative audit rejected opaque as expected.
+Negative audit rejected missing-declaration as expected.
+Negative audit rejected inconsistent mathlib lock and recorded failed state.
+Negative audit rejected an inventory/kernel kind mismatch.
+Negative audit rejected source modification during verification.
+Independent rebuild and fail-closed audit checks complete.
