@@ -96,6 +96,7 @@ guard("assets", () => {
   for (const [source, dest] of [
     ["src/index.html", "index.html"], ["src/app.js", "assets/app.js"],
     ["src/core.js", "assets/core.js"], ["src/style.css", "assets/style.css"],
+    ["src/torus.js", "assets/torus.js"],
     ["public/favicon.svg", "assets/favicon.svg"],
     ["vendor/katex/dist/katex.min.css", "vendor/katex/katex.min.css"],
     ["vendor/cytoscape/dist/cytoscape.min.js", "vendor/cytoscape/cytoscape.min.js"],

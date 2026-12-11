@@ -84,6 +84,7 @@ const cp = (src, dest) => {
 cp("src/index.html", "index.html");
 cp("src/app.js", "assets/app.js");
 cp("src/core.js", "assets/core.js");
+cp("src/torus.js", "assets/torus.js");
 cp("src/style.css", "assets/style.css");
 cp("public/favicon.svg", "assets/favicon.svg");
 cp("vendor/katex/dist/katex.min.css", "vendor/katex/katex.min.css");

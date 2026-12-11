@@ -133,6 +133,7 @@
     file: '<path d="M5 2h9l5 5v15H5V2Z"/><path d="M14 2v6h5M8 12h8M8 16h8"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
     minus: '<path d="M5 12h14"/>',
+    reset: '<path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7"/>',
     fit: '<path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5"/>',
     leaf: '<path d="M20 3C3 2 2 10 5 16s15 5 15-13ZM4 21 15 9"/>',
     external: '<path d="M14 3h7v7M21 3 10 14M11 3H3v18h18v-8"/>',
@@ -476,8 +477,86 @@
       )}</div><div class="callout gold"><h3>这条证明路径尚未覆盖的部分</h3><ul>${(trail.gaps || []).map((g) => `<li>${e(g)}</li>`).join("")}</ul></div><div class="next-prev"><a href="#/lean"><span>返回</span><strong>Lean 形式化定理库</strong></a><a href="#/lean?declaration=${encodeURIComponent(trail.core_declaration)}"><span>继续核对</span><strong>核心定理的源码与公理</strong></a></div></div><aside class="reader-aside"><div class="aside-section"><h3>证明步骤</h3><nav class="toc">${trail.steps.map((step, i) => `<a href="#/formal/${e(id)}" data-action="jump" data-target="proof-step-${i}">${i + 1}. ${e(step.title)}</a>`).join("")}</nav></div><div class="aside-section"><h3>配套数学正文</h3>${(trail.knowledge_ids || []).map((k) => `<a class="aside-link" href="#/entry/${k}">${e(byId.get(k)?.title || k)}</a>`).join("")}</div><div class="aside-section"><h3>阅读方法</h3><p>先读每一步中文说明，再展开对应 Lean 声明。源码节选中使用的变量、类型与导入可在完整文件中核对。</p></div></aside></div>`;
   }
   function graphPage() {
-    return `<header class="page-heading"><div><p class="eyebrow">KNOWLEDGE & PROOF GRAPH</p><h1>在联系中理解数学</h1><p>教学先修关系帮助组织阅读；机器依赖来自 Lean 编译环境中的真实声明引用。点击节点或使用下方选择框，沿着关系继续阅读。</p></div><div class="heading-actions"><button class="button small" data-action="export-graph">${icon("download")}导出完整 JSON</button></div></header><div class="graph-toolbar"><div class="graph-mode" role="group" aria-label="图谱类型"><button data-action="graph-mode" data-value="concept" class="${state.graphMode === "concept" ? "active" : ""}">知识先修图</button><button data-action="graph-mode" data-value="proof" class="${state.graphMode === "proof" ? "active" : ""}">Lean 机器依赖</button></div><select id="graph-module" aria-label="图谱理论筛选"><option value="all">全部六卷</option>${D.modules.map((m) => `<option value="${m.id}" ${state.graphModule === m.id ? "selected" : ""}>${e(m.title)}</option>`).join("")}</select><button class="button small" data-action="graph-clear">查看全图</button><div style="margin-left:auto;display:flex;gap:3px"><button class="icon-button" data-action="graph-in" aria-label="放大图谱">${icon("plus")}</button><button class="icon-button" data-action="graph-out" aria-label="缩小图谱">${icon("minus")}</button><button class="icon-button" data-action="graph-fit" aria-label="适合画布">${icon("fit")}</button></div></div><div class="graph-options"><label>定位节点 <select id="graph-focus-select" aria-label="选择图谱节点"></select></label><label>展开范围 <select id="graph-hops" aria-label="展开相邻层数"><option value="1" ${state.graphHops === 1 ? "selected" : ""}>一层相邻</option><option value="2" ${state.graphHops === 2 ? "selected" : ""}>两层相邻</option></select></label><label id="graph-kind-label">引用来源 <select id="graph-edge-kind" aria-label="筛选机器引用类型"><option value="all">类型与证明</option><option value="proof">证明项引用</option><option value="type">声明类型引用</option></select></label><label id="graph-external-label" class="checkbox-label"><input id="graph-external" type="checkbox" ${state.graphExternal ? "checked" : ""}> 包含基础库</label></div><div class="graph-body"><div id="graph-canvas" role="img" aria-label="数学知识关系图；下方另有可键盘浏览的关系列表"></div><aside class="graph-detail" id="graph-detail"></aside></div><div class="graph-legend">${D.modules.map((m) => `<span><i class="legend-swatch" style="background:${m.color}"></i>${e(m.title)}</span>`).join("")}</div><p class="graph-hint" id="graph-summary" role="status"></p><details class="graph-accessible"><summary>以文字浏览当前关系（键盘可用）</summary><ul id="graph-edge-list"></ul></details>`;
+    const mode = state.graphMode;
+    return `<header class="page-heading graph-heading"><div><h1>知识图谱</h1>
+      <p>沿先修关系探索六卷代数拓扑，或切换到 Lean 查看证明依赖。</p></div>
+      <button class="button small" data-action="export-graph">${icon("download")}导出完整 JSON</button></header>
+    <section id="graph-workspace" class="graph-workspace" data-mode="${mode}" aria-label="交互图谱">
+      <div class="graph-toolbar">
+        <div class="graph-mode" role="group" aria-label="图谱类型">
+          <button data-action="graph-mode" data-value="concept" class="${mode === "concept" ? "active" : ""}" aria-pressed="${mode === "concept"}">知识先修图</button>
+          <button data-action="graph-mode" data-value="proof" class="${mode === "proof" ? "active" : ""}" aria-pressed="${mode === "proof"}">Lean 机器依赖</button>
+        </div>
+        <select id="graph-module" aria-label="图谱理论筛选"><option value="all">全部六卷</option>
+          ${D.modules.map(m => `<option value="${e(m.id)}" ${state.graphModule === m.id ? "selected" : ""}>${e(m.title)}</option>`).join("")}</select>
+        <button class="button small" data-action="graph-clear">查看全图</button>
+        <div class="proof-camera">
+          <button class="icon-button" data-action="graph-in" aria-label="放大图谱">${icon("plus")}</button>
+          <button class="icon-button" data-action="graph-out" aria-label="缩小图谱">${icon("minus")}</button>
+          <button class="icon-button" data-action="graph-fit" aria-label="适合画布">${icon("fit")}</button>
+        </div>
+      </div>
+      <div class="graph-options">
+        <label>定位节点 <select id="graph-focus-select" aria-label="选择图谱节点"></select></label>
+        <label>展开范围 <select id="graph-hops" aria-label="展开相邻层数">
+          <option value="1" ${state.graphHops === 1 ? "selected" : ""}>一层相邻</option>
+          <option value="2" ${state.graphHops === 2 ? "selected" : ""}>两层相邻</option></select></label>
+        <label id="graph-kind-label">引用来源 <select id="graph-edge-kind" aria-label="筛选机器引用类型"><option value="all">类型与证明</option><option value="proof">证明项引用</option><option value="type">声明类型引用</option></select></label>
+        <label id="graph-external-label" class="checkbox-label"><input id="graph-external" type="checkbox" ${state.graphExternal ? "checked" : ""}> 包含基础库</label>
+      </div>
+      <div class="graph-body"><div id="graph-canvas" role="region" aria-label="数学知识关系图"></div><aside class="graph-detail" id="graph-detail" aria-label="图谱详情"></aside></div>
+    </section>
+    <div class="graph-legend">${D.modules.map(m => `<span><i class="legend-swatch" style="background:${m.color}"></i>${e(m.title)}</span>`).join("")}</div>
+    <p class="graph-hint" id="graph-summary" role="status"></p>
+    <details class="graph-accessible"><summary>以文字浏览当前关系（键盘可用）</summary><ul id="graph-edge-list"></ul></details>`;
   }
+  function torusCanvas() {
+    return `<div class="torus-scene" tabindex="0" role="group" aria-label="三维环面。方向键旋转，加减键缩放，Home 复位，也可使用上方定位节点。"><canvas aria-hidden="true"></canvas><div class="torus-stars"></div></div>
+      <div class="torus-caption"><strong>环面星图</strong><span aria-label="环面是两个圆的乘积">T² = S¹ × S¹</span></div>
+      <div class="torus-gestures"><span class="mouse-gesture">拖动旋转 · 滚轮缩放</span><span class="touch-gesture">单指旋转 · 双指缩放</span></div>
+      <div class="torus-dock" role="group" aria-label="星图视角控制">
+        <button data-action="graph-out" aria-label="缩小星图" title="缩小">${icon("minus")}</button><output id="torus-zoom" aria-label="缩放比例" aria-live="off">100%</output>
+        <button data-action="graph-in" aria-label="放大星图" title="放大">${icon("plus")}</button>
+        <button class="dock-separator" data-action="graph-fit" aria-label="复位星图视角" title="复位视角">${icon("reset")}</button>
+        <button data-action="graph-expand" aria-label="全屏查看星图" aria-pressed="false" title="全屏查看星图">${icon("fit")}</button>
+      </div>`;
+  }
+  function starDirectory(view) {
+    const counts = new Map();
+    for (const n of D.graph.nodes) counts.set(n.module, (counts.get(n.module) || 0) + 1);
+    return `<h3>六卷星区</h3><p class="star-stats">${view.nodes.length} 个星点 · ${view.edges.length} 条先修关系</p>
+      <div class="star-volumes">${D.modules.map(m => `<button data-action="graph-volume" data-id="${e(m.id)}" aria-pressed="${state.graphModule === m.id}">
+        <i style="--volume:${m.color}"></i><span>${e(m.title)}</span><small>${counts.get(m.id) || 0}</small></button>`).join("")}</div>
+      <p>点选星点查看完整标题。沿亮起的箭头，可从先修知识走到后续条目。</p>`;
+  }
+  function showStar(id, center = false) {
+    const x = byId.get(id);
+    if (!x) return;
+    state.graph?.select(id, center);
+    const follows = D.entries.filter(t => t.prerequisites.includes(id));
+    function connections(title, items, direction) {
+      return `<section class="star-relations ${direction}"><h4>${title}<small>${items.length}</small></h4>${items.length ?
+        items.map(n => `<div><button data-action="graph-trace" data-id="${e(n.id)}" title="在星图中定位">${e(n.title)}</button>
+          <a href="#/entry/${e(n.id)}" aria-label="阅读${e(n.title)}" title="阅读条目">${icon("book")}</a></div>`).join("") :
+        `<p>${direction === "prior" ? "可从这里开始阅读。" : "当前图谱的这条路径到此结束。"}</p>`}</section>`;
+    }
+    $("#graph-detail").innerHTML = `<p class="star-identity">${e(id)} · ${e(byModule.get(x.module)?.title)}</p>
+      <h3>${e(x.title)}</h3><p>${e(x.summary)}</p>
+      <a class="button primary" href="#/entry/${e(id)}">${icon("book")}阅读知识条目</a>
+      <button class="button small" data-action="graph-focus" data-id="${e(id)}">只看附近关系</button>
+      ${connections("先修知识", x.prerequisites.map(k => byId.get(k)).filter(Boolean), "prior")}
+      ${connections("后续条目", follows, "next")}`;
+    $("#graph-detail").scrollTop = 0;
+  }
+  function updateExpandControl() {
+    const workspace = $("#graph-workspace"), button = $('[data-action="graph-expand"]');
+    if (!workspace || !button) return;
+    const expanded = document.fullscreenElement === workspace || workspace.classList.contains("is-expanded");
+    button.setAttribute("aria-pressed", String(expanded));
+    button.title = expanded ? "退出全屏" : "全屏查看星图";
+    button.setAttribute("aria-label", button.title);
+  }
+  document.addEventListener("fullscreenchange", updateExpandControl);
   function normalizedProofGraph() {
     return Core.proofGraph(D.lean.graph || {});
   }
@@ -501,6 +580,8 @@
     }
     const target = $("#graph-canvas");
     if (!target) return;
+    target.replaceChildren();
+    $("#graph-workspace").dataset.mode = state.graphMode;
     const proof = state.graphMode === "proof",
       raw = proof ? normalizedProofGraph() : D.graph;
     const view = Core.graphView(raw, {
@@ -509,9 +590,10 @@
       hops: state.graphHops,
       includeExternal: proof && state.graphExternal,
       edgeKind: proof ? state.graphEdgeKind : "all",
-      maxNodes: 160,
+      maxNodes: proof ? 160 : Infinity,
     });
     const { nodes, edges, focus } = view;
+    state.graphFocus = focus;
     $("#graph-kind-label").hidden = !proof;
     $("#graph-external-label").hidden = !proof;
     $("#graph-edge-kind").value = state.graphEdgeKind;
@@ -543,11 +625,23 @@
             `<li>${nodeLink(ed.source)} <span aria-label="指向">→</span> ${nodeLink(ed.target)}${proof ? ` <span class="muted">（${ed.kinds.map((k) => (k === "type" ? "类型" : "证明")).join("、")}）</span>` : ""}</li>`,
         )
         .join("") || "<li>当前范围没有关系。</li>";
-    $("#graph-detail").innerHTML =
-      `<p class="eyebrow">SELECT A NODE</p><h3>${proof ? "从一个证明出发" : "从一个知识点出发"}</h3><p>点击节点查看说明。滚轮缩放，拖动空白处移动视图。也可以使用上方“定位节点”选择框。</p><p>${proof ? "箭头由被引用声明指向使用它的声明。默认显示本项目声明；勾选“包含基础库”可查看 mathlib 和 Lean 的依赖边界。" : "箭头由前置知识指向依赖它的条目。选择一个节点后，展开它的一层或两层联系。"}</p>`;
+    $("#graph-detail").innerHTML = proof
+      ? '<h3>从一个证明出发</h3><p>点选声明查看说明。箭头从被引用声明指向引用者。滚轮缩放，拖动空白处平移。</p>'
+      : starDirectory(view);
     if (!nodes.length) {
       target.innerHTML =
         '<div class="empty-state" style="height:100%;border:0"><h2>当前范围没有节点</h2><p>请调整模块或依赖类型。</p></div>';
+      return;
+    }
+    if (!proof) {
+      target.innerHTML = torusCanvas();
+      state.graph = new window.TopoAtlasTorus($(".torus-scene", target), {
+        graph: D.graph, modules: D.modules, view, moduleId: state.graphModule, onSelect: showStar,
+        onZoom: value => { $("#torus-zoom").textContent = Math.round(value * 100) + "%"; },
+      });
+      if (focus) showStar(focus);
+      updateExpandControl();
+      syncGraphRoute();
       return;
     }
     if (typeof window.cytoscape !== "function") {
@@ -588,7 +682,7 @@
       ...nodes.map((n) => ({
         data: {
           id: n.id,
-          label: proof ? n.id.split(".").slice(-2).join(".") : n.title,
+          label: n.id.split(".").slice(-2).join("."),
           color:
             byModule.get(n.module)?.color ||
             (n.external ? "#8b9890" : "#477f6a"),
@@ -673,12 +767,12 @@
       wheelSensitivity: 0.22,
     });
     state.graph.on("tap", "node", (event) =>
-      selectGraphNode(event.target.id(), proof),
+      selectProofNode(event.target.id()),
     );
-    if (focus) selectGraphNode(focus, proof);
+    if (focus) selectProofNode(focus);
     syncGraphRoute();
   }
-  function selectGraphNode(id, proof) {
+  function selectProofNode(id) {
     const cy = state.graph;
     if (!cy) return;
     const n = cy.getElementById(id);
@@ -688,22 +782,9 @@
     ne.removeClass("faded");
     n.addClass("emphasis");
     ne.edges().addClass("active-edge");
-    if (proof) {
-      const d = D.lean.catalog.find((x) => (x.declaration || x.name) === id);
-      $("#graph-detail").innerHTML =
-        `<p class="eyebrow">LEAN DECLARATION</p><h3 class="mono" style="font-size:13px;overflow-wrap:anywhere">${e(id)}</h3><p>${e((d?.description || d?.summary || "该节点是编译环境中实际引用的声明。").replace(/\*\*/g, ""))}</p><p>${n.connectedEdges().length} 条直接关联</p>${d ? `<a class="button" href="#/lean?declaration=${encodeURIComponent(id)}">阅读代码与核验</a><button class="button small" data-action="graph-focus" data-id="${e(id)}">只看附近关系</button>` : '<p class="scope-label">外部基础库声明，作为证明依赖的边界节点展示。</p>'}`;
-      return;
-    }
-    const x = byId.get(id);
-    if (!x) return;
-    const follows = D.entries.filter((t) => t.prerequisites.includes(id));
+    const d = D.lean.catalog.find((x) => (x.declaration || x.name) === id);
     $("#graph-detail").innerHTML =
-      `<p class="eyebrow">${id}</p><h3>${e(x.title)}</h3><p>${e(x.summary)}</p>${badgeProof(x)}<a class="button primary" href="#/entry/${id}">阅读知识条目</a><div class="aside-section"><h3 style="font-size:13px;font-family:var(--sans)">前置知识 · ${x.prerequisites.length}</h3><div class="mini-list">${x.prerequisites.map((p) => `<a href="#/entry/${p}">${e(byId.get(p)?.title || p)}</a>`).join("") || "基础入口"}</div></div><div class="aside-section"><h3 style="font-size:13px;font-family:var(--sans)">后续条目 · ${follows.length}</h3><div class="mini-list">${follows
-        .slice(0, 6)
-        .map((t) => `<a href="#/entry/${t.id}">${e(t.title)}</a>`)
-        .join(
-          "",
-        )}</div></div><button class="button small" data-action="graph-focus" data-id="${id}">只看附近关系</button>`;
+      `<p class="eyebrow">LEAN DECLARATION</p><h3 class="mono" style="font-size:13px;overflow-wrap:anywhere">${e(id)}</h3><p>${e((d?.description || d?.summary || "该节点是编译环境中实际引用的声明。").replace(/\*\*/g, ""))}</p><p>${n.connectedEdges().length} 条直接关联</p>${d ? `<a class="button" href="#/lean?declaration=${encodeURIComponent(id)}">阅读代码与核验</a><button class="button small" data-action="graph-focus" data-id="${e(id)}">只看附近关系</button>` : '<p class="scope-label">外部基础库声明，作为证明依赖的边界节点展示。</p>'}`;
   }
   function qualityPage() {
     const a = D.lean.audit || {},
@@ -998,7 +1079,7 @@
       button.innerHTML = icon(
         document.documentElement.dataset.theme === "dark" ? "sun" : "moon",
       );
-      if (state.route.path[0] === "graph") initGraph();
+      if (state.route.path[0] === "graph" && state.graphMode === "proof") initGraph();
       return;
     }
     if (a === "bookmark" || a === "mark-read") {
@@ -1136,6 +1217,10 @@
       return;
     }
     if (a === "graph-mode") {
+      if (button.dataset.value === state.graphMode) return;
+      const workspace = $("#graph-workspace");
+      if (document.fullscreenElement === workspace) await document.exitFullscreen();
+      workspace.classList.remove("is-expanded");
       state.graphMode = button.dataset.value;
       state.graphModule = "all";
       $("#graph-module").value = "all";
@@ -1143,10 +1228,40 @@
         state.graphMode === "proof"
           ? "TopoAtlas.ThreeTerm.ChainMap.homotopic_induce_same_map"
           : null;
-      $$('[data-action="graph-mode"]').forEach((b) =>
-        b.classList.toggle("active", b.dataset.value === state.graphMode),
-      );
+      $$('[data-action="graph-mode"]').forEach(b => {
+        const active = b.dataset.value === state.graphMode;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
       initGraph();
+      return;
+    }
+    if (a === "graph-volume") {
+      state.graphModule = state.graphModule === button.dataset.id ? "all" : button.dataset.id;
+      $("#graph-module").value = state.graphModule;
+      state.graphFocus = null;
+      initGraph();
+      return;
+    }
+    if (a === "graph-trace") {
+      const id = button.dataset.id;
+      if (state.graphFocus || !state.graph?.nodes.has(id)) {
+        if (state.graphModule !== byId.get(id)?.module) state.graphModule = "all";
+        $("#graph-module").value = state.graphModule;
+        state.graphFocus = id;
+        initGraph();
+      } else showStar(id, true);
+      return;
+    }
+    if (a === "graph-expand") {
+      const workspace = $("#graph-workspace");
+      if (document.fullscreenElement === workspace) await document.exitFullscreen();
+      else if (workspace.classList.contains("is-expanded")) workspace.classList.remove("is-expanded");
+      else {
+        try { await workspace.requestFullscreen(); }
+        catch { workspace.classList.add("is-expanded"); }
+      }
+      updateExpandControl();
       return;
     }
     if (a === "graph-clear") {
@@ -1162,11 +1277,13 @@
       return;
     }
     if (a === "graph-fit") {
-      state.graph?.fit(undefined, 42);
+      if (state.graphMode === "concept") state.graph?.fit();
+      else state.graph?.fit(undefined, 42);
       return;
     }
     if (a === "graph-in" || a === "graph-out") {
-      if (state.graph)
+      if (state.graphMode === "concept") state.graph?.zoomBy(a === "graph-in" ? 1.3 : 1 / 1.3);
+      else if (state.graph)
         state.graph.zoom({
           level: state.graph.zoom() * (a === "graph-in" ? 1.3 : 0.77),
           renderedPosition: {
@@ -1236,6 +1353,7 @@
     }
     if (event.target.id === "graph-hops") {
       state.graphHops = Number(event.target.value);
+      if (!state.graphFocus && state.graphMode === "concept") state.graphFocus = state.graph?.selected || null;
       initGraph();
     }
     if (event.target.id === "graph-external") {
@@ -1293,6 +1411,8 @@
       openSearch();
     }
     if (event.key === "Escape") {
+      $("#graph-workspace.is-expanded")?.classList.remove("is-expanded");
+      updateExpandControl();
       closeSearch();
       $("#sidebar")?.classList.remove("open");
       $(".sidebar-backdrop")?.remove();
