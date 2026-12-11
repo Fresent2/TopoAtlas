@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">赤道接合函数的绕数</title><desc id="desc">南北两片平凡线丛沿赤道由圆周到单位复数的函数接合。两次绕行给第一 Chern 数的绝对值二，符号由边界与标架约定决定。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">赤道接合函数的绕数</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<circle cx="160.00" cy="174.00" r="83" fill="none" stroke="#38658b" stroke-width="3"/>
+<path d="M77,174 C100,201 220,201 243,174" stroke="#26766e" stroke-width="3" fill="none"/>
+<path d="M77,174 C100,147 220,147 243,174" stroke="#26766e" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<text x="161.00" y="121.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">N</text>
+<text x="161.00" y="242.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">S</text>
+<text x="334.00" y="135.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">沿交叠赤道：g(eⁱᶿ) = exp(ikθ)</text>
+<text x="334.00" y="161.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">绕数 k 在圆盘可延拓的换帧下不变。</text></g></svg>

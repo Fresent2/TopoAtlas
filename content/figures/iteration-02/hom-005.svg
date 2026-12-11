@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">三角柱中的三个定向三单形</title><desc id="desc">三角形乘区间分为三块，三块依次含四个顶点 0₀1₀2₀2₁、0₀1₀1₁2₁、0₀0₁1₁2₁。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">三角柱中的三个定向三单形</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="50.00,236.00 185.00,236.00 122.00,181.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M50.00,236.00 L185.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M66.00,152.00 L201.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M50.00,236.00 L66.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M185.00,236.00 L122.00,181.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M201.00,152.00 L138.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M185.00,236.00 L201.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M122.00,181.00 L50.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M138.00,97.00 L66.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M122.00,181.00 L138.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M50.00,236.00 L185.00,236.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M50.00,236.00 L122.00,181.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M50.00,236.00 L138.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="50.00" cy="236.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M185.00,236.00 L122.00,181.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M185.00,236.00 L138.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="185.00" cy="236.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M122.00,181.00 L138.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="122.00" cy="181.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<circle cx="138.00" cy="97.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="127.00" y="271.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">i = 2</text>
+<polygon points="288.00,236.00 423.00,236.00 439.00,152.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M288.00,236.00 L423.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M304.00,152.00 L439.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M288.00,236.00 L304.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M423.00,236.00 L360.00,181.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M439.00,152.00 L376.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M423.00,236.00 L439.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M360.00,181.00 L288.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M376.00,97.00 L304.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M360.00,181.00 L376.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M288.00,236.00 L423.00,236.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M288.00,236.00 L439.00,152.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M288.00,236.00 L376.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="288.00" cy="236.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M423.00,236.00 L439.00,152.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M423.00,236.00 L376.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="423.00" cy="236.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M439.00,152.00 L376.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="439.00" cy="152.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<circle cx="376.00" cy="97.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="365.00" y="271.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">i = 1</text>
+<polygon points="526.00,236.00 542.00,152.00 677.00,152.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M526.00,236.00 L661.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M542.00,152.00 L677.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M526.00,236.00 L542.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M661.00,236.00 L598.00,181.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M677.00,152.00 L614.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M661.00,236.00 L677.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M598.00,181.00 L526.00,236.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M614.00,97.00 L542.00,152.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M598.00,181.00 L614.00,97.00" fill="none" stroke="#98afa9" stroke-width="1"/>
+<path d="M526.00,236.00 L542.00,152.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M526.00,236.00 L677.00,152.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M526.00,236.00 L614.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="526.00" cy="236.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M542.00,152.00 L677.00,152.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<path d="M542.00,152.00 L614.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="542.00" cy="152.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M677.00,152.00 L614.00,97.00" fill="none" stroke="#ab562c" stroke-width="2"/>
+<circle cx="677.00" cy="152.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<circle cx="614.00" cy="97.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="603.00" y="271.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">i = 0</text></g></svg>

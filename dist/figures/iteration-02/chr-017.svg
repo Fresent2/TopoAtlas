@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">行列式的两个连通区域</title><desc id="desc">一个正定向标架与一个反射标架分别产生正、负行列式；连续转移矩阵沿连通交集不能越过零行列式。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">行列式的两个连通区域</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M158.00,222.00 L228.00,221.00" fill="none" stroke="#38658b" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M158.00,222.00 L158.00,114.00" fill="none" stroke="#ab562c" stroke-width="4" marker-end="url(#tip)"/>
+<text x="158.00" y="261.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">det &gt; 0</text>
+<path d="M394.00,222.00 L324.00,221.00" fill="none" stroke="#38658b" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M394.00,222.00 L394.00,114.00" fill="none" stroke="#ab562c" stroke-width="4" marker-end="url(#tip)"/>
+<text x="394.00" y="261.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">det &lt; 0</text>
+<text x="495.00" y="140.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">符号相乘</text>
+<text x="495.00" y="166.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">写成 F₂ 时为相加。</text>
+<text x="495.00" y="192.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">反射可实现非零符号。</text></g></svg>

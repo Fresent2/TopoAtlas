@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">一个三角形的六条最大面旗标</title><desc id="desc">三角形被三个边中点和面心分成六块，着色的一块对应顶点、边、面的一条旗标。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">一个三角形的六条最大面旗标</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="75.00,247.00 208.00,247.00 208.67,192.67" fill="#fae9d9" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<polygon points="341.00,247.00 208.00,247.00 208.67,192.67" fill="#eff5f1" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<circle cx="208.00" cy="247.00" r="4" fill="#38658b" stroke="none" stroke-width="2"/>
+<polygon points="341.00,247.00 275.50,165.50 208.67,192.67" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<polygon points="210.00,84.00 275.50,165.50 208.67,192.67" fill="#eff5f1" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<circle cx="275.50" cy="165.50" r="4" fill="#38658b" stroke="none" stroke-width="2"/>
+<polygon points="210.00,84.00 142.50,165.50 208.67,192.67" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<polygon points="75.00,247.00 142.50,165.50 208.67,192.67" fill="#eff5f1" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<circle cx="142.50" cy="165.50" r="4" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="208.67" cy="192.67" r="6" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="405.00" y="117.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">v ⊂ e ⊂ t</text>
+<text x="405.00" y="143.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">小三角形的三个顶点</text>
+<text x="405.00" y="169.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">分别是 v、边中点与面心。</text>
+<text x="405.00" y="195.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">二维网格缩小因子至多 2/3。</text></g></svg>

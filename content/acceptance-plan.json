@@ -1,0 +1,902 @@
+{
+  "selection": "以一项数学结果为单位，实质上同一命题的不同方向、公式和辅助声明合并。",
+  "verified": [
+    {
+      "knowledge_id": "FND-001",
+      "title": "链复形中每个边界都是循环",
+      "source": "ChainComplex",
+      "declarations": [
+        "boundaries_le_cycles"
+      ]
+    },
+    {
+      "knowledge_id": "FND-009",
+      "title": "同调类相等和消失的代表元判据",
+      "source": "ChainComplex",
+      "declarations": [
+        "classOf_eq_iff",
+        "classOf_eq_zero_iff"
+      ]
+    },
+    {
+      "knowledge_id": "FND-004",
+      "title": "中项正合当且仅当中项同调为零",
+      "source": "ChainComplex",
+      "declarations": [
+        "exact_iff_homology_eq_zero"
+      ]
+    },
+    {
+      "knowledge_id": "FND-002",
+      "title": "链映射保持循环和边界并下降到商",
+      "source": "InducedMaps",
+      "declarations": [
+        "map_cycle",
+        "map_boundary",
+        "homologyMap_classOf"
+      ]
+    },
+    {
+      "knowledge_id": "FND-010",
+      "title": "同调诱导映射保持恒等和复合",
+      "source": "InducedMaps",
+      "declarations": [
+        "homologyMap_id",
+        "homologyMap_comp"
+      ]
+    },
+    {
+      "knowledge_id": "FND-003",
+      "title": "链同伦的中间次数同调作用相等",
+      "source": "InducedMaps",
+      "declarations": [
+        "homotopic_induce_same_map"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-004",
+      "title": "全不连通空间正次奇异同调为零",
+      "source": "SingularDiscrete",
+      "declarations": [
+        "higher_isZero"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-006",
+      "title": "有限离散空间的零次同调有点坐标",
+      "source": "SingularDiscrete",
+      "declarations": [
+        "finiteDiscreteH0Equiv"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-013",
+      "title": "单点的普通零次同调与单位生成元",
+      "source": "SingularDiscrete",
+      "declarations": [
+        "pointH0Iso",
+        "point_generator_nonzero"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-022",
+      "title": "余积生成元的道路棱柱边界是两端之差",
+      "source": "SingularPrism",
+      "declarations": [
+        "boundary_prism",
+        "generator_boundary"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-005",
+      "title": "连续棱柱片在面和端点上的限制",
+      "source": "PrismGeometry",
+      "declarations": [
+        "restrict_tile",
+        "tile_restrict",
+        "tile_top",
+        "tile_bottom"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-005",
+      "title": "连续同伦在奇异单纯对象上给出组合棱柱",
+      "source": "PrismGeometry",
+      "declarations": [
+        "simplicialPrism"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-005",
+      "title": "标准奇异同调全次数同伦不变性",
+      "source": "PrismGeometry",
+      "declarations": [
+        "chainHomotopy",
+        "singular_homotopy_invariance"
+      ]
+    },
+    {
+      "knowledge_id": "FND-013",
+      "title": "拓扑同伦等价诱导可逆的奇异同调映射",
+      "source": "PrismGeometry",
+      "declarations": [
+        "homotopyEquivIso"
+      ]
+    },
+    {
+      "knowledge_id": "HOM-023",
+      "title": "非空可缩空间的正次奇异同调消失",
+      "source": "PrismGeometry",
+      "declarations": [
+        "contractible_higher"
+      ]
+    },
+    {
+      "knowledge_id": "COH-001",
+      "title": "有序列表余边界的删点公式及平方为零",
+      "source": "GeneralCup",
+      "declarations": [
+        "delta_eq_face_sum",
+        "delta_delta"
+      ]
+    },
+    {
+      "knowledge_id": "COH-005",
+      "title": "任意双次数的带符号杯积 Leibniz 公式",
+      "source": "GeneralCup",
+      "declarations": [
+        "leibniz"
+      ]
+    },
+    {
+      "knowledge_id": "COH-007",
+      "title": "Alexander–Whitney 乘法的链级结合律",
+      "source": "GeneralCup",
+      "declarations": [
+        "cup_associative"
+      ]
+    },
+    {
+      "knowledge_id": "COH-006",
+      "title": "实际支持上的代表元杯积下降到循环商",
+      "source": "GeneralCohomology",
+      "declarations": [
+        "cup_respects_cohomology",
+        "cupClass_representatives"
+      ]
+    },
+    {
+      "knowledge_id": "COH-001",
+      "title": "普通零次上同调类在顶点上的相等判据",
+      "source": "GeneralCohomology",
+      "declarations": [
+        "h0_class_eq_iff"
+      ]
+    },
+    {
+      "knowledge_id": "COH-006",
+      "title": "支持边界子模的标准商与上同调线性等价",
+      "source": "GeneralModule",
+      "declarations": [
+        "classLinearMap_ker",
+        "supportedQuotientEquiv"
+      ]
+    },
+    {
+      "knowledge_id": "COH-007",
+      "title": "各次上同调模之间的双线性杯积",
+      "source": "GeneralModule",
+      "declarations": [
+        "cupBilinear"
+      ]
+    },
+    {
+      "knowledge_id": "COH-007",
+      "title": "跨次数重标的上同调类结合律",
+      "source": "GeneralOperations",
+      "declarations": [
+        "cupClass_associative"
+      ]
+    },
+    {
+      "knowledge_id": "COH-007",
+      "title": "普通零次单位的两侧作用与非零条件",
+      "source": "GeneralOperations",
+      "declarations": [
+        "cup_unit_left",
+        "cup_unit_right",
+        "unitClass_nonzero"
+      ]
+    },
+    {
+      "knowledge_id": "COH-008",
+      "title": "正第二次数的带符号 cup-one 同伦公式",
+      "source": "CupOne",
+      "declarations": [
+        "cupOne_homotopy"
+      ]
+    },
+    {
+      "knowledge_id": "COH-008",
+      "title": "含零次的上同调齐次杯积分次交换律",
+      "source": "GradedCommutativity",
+      "declarations": [
+        "cupClass_graded_commutative"
+      ]
+    },
+    {
+      "knowledge_id": "COH-003",
+      "title": "严格有序映射的逆变杯积自然性",
+      "source": "GeneralNaturality",
+      "declarations": [
+        "cup_naturality",
+        "pullback_id",
+        "pullback_comp"
+      ]
+    },
+    {
+      "knowledge_id": "COH-019",
+      "title": "有限支撑分次直和上的上同调环及齐次乘法",
+      "source": "GradedRing",
+      "declarations": [
+        "gradedCupRing",
+        "pure_mul"
+      ]
+    },
+    {
+      "knowledge_id": "COH-019",
+      "title": "严格有序映射的分次直和环值逆像函子律",
+      "source": "GradedRing",
+      "declarations": [
+        "pullbackRing",
+        "pullbackRing_id",
+        "pullbackRing_comp"
+      ]
+    },
+    {
+      "knowledge_id": "COH-020",
+      "title": "折叠单形的退化面消项及余边界交换",
+      "source": "NormalizedPullback",
+      "declarations": [
+        "delta_repeat",
+        "delta_raw"
+      ]
+    },
+    {
+      "knowledge_id": "COH-020",
+      "title": "允许顶点折叠的逆像保持杯积并延拓严格逆像",
+      "source": "NormalizedPullback",
+      "declarations": [
+        "cup_naturality",
+        "strict_agrees"
+      ]
+    },
+    {
+      "knowledge_id": "COH-020",
+      "title": "退化闭包的正规化上同调等价于有序循环商",
+      "source": "DegenerateComparison",
+      "declarations": [
+        "comparison"
+      ]
+    },
+    {
+      "knowledge_id": "COH-004",
+      "title": "一般有序模型与三骨架模型在一、二次互逆",
+      "source": "LowDegreeComparison",
+      "declarations": [
+        "read_write_H1",
+        "write_read_H1",
+        "read_write_H2",
+        "write_read_H2"
+      ]
+    },
+    {
+      "knowledge_id": "COH-004",
+      "title": "两种实际余链模型的杯积在比较下相容",
+      "source": "LowDegreeComparison",
+      "declarations": [
+        "cup_comparison"
+      ]
+    },
+    {
+      "knowledge_id": "COH-006",
+      "title": "无分次符号的微分环在给定条件下的乘法下降",
+      "source": "ProductDescent",
+      "declarations": [
+        "product_representative_independent"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "面表生成复形的三骨架等于已计算的有限模型",
+      "source": "TorusGeneralBridge",
+      "declarations": [
+        "lowSkeleton_eq"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "九点模型一上循环的生成树规范化证书",
+      "source": "TorusCertificates",
+      "declarations": [
+        "normalization_on_edges"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "二上链扣除面迹后有显式余边界原像",
+      "source": "TorusCertificates",
+      "declarations": [
+        "trace_normalization_on_faces"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "九点模型的普通零次上同调与系数环同构",
+      "source": "TorusLinear",
+      "declarations": [
+        "generalH0LinearEquiv"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "九点模型一上同调的两个独立坐标",
+      "source": "TorusCohomology",
+      "declarations": [
+        "h1Equiv",
+        "cocycle_related_basis"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "九点模型二上同调由面迹分类",
+      "source": "TorusCohomology",
+      "declarations": [
+        "h2Equiv",
+        "trace_fundamentalDual"
+      ]
+    },
+    {
+      "knowledge_id": "COH-017",
+      "title": "九点二维复形的三次及以上上同调消失",
+      "source": "TorusLinear",
+      "declarations": [
+        "higher_class_eq_zero"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-010",
+      "title": "一般有序杯积在九点模型的坐标公式",
+      "source": "TorusGeneralBridge",
+      "declarations": [
+        "general_cup_coordinates"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-010",
+      "title": "两条标准一维类的平方与混合乘积",
+      "source": "TorusDuality",
+      "declarations": [
+        "alpha_square_zero",
+        "beta_square_zero",
+        "alpha_cup_beta_generator"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-010",
+      "title": "九点面迹给交替、非退化的模二配对",
+      "source": "TorusDuality",
+      "declarations": [
+        "cupPairing_alternating",
+        "cupPairing_nondegenerate"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-010",
+      "title": "九点模型的一次上同调线性同构于其对偶",
+      "source": "TorusPerfectPairing",
+      "declarations": [
+        "finiteCupDuality",
+        "finiteCupDuality_apply"
+      ]
+    },
+    {
+      "knowledge_id": "HTP-010",
+      "title": "共同单位和互换律推出合成重合且交换",
+      "source": "EckmannHilton",
+      "declarations": [
+        "operations_agree",
+        "horizontal_commutative"
+      ]
+    },
+    {
+      "knowledge_id": "HTP-010",
+      "title": "共同单位和互换律还推出合成结合",
+      "source": "EckmannHilton",
+      "declarations": [
+        "horizontal_associative"
+      ]
+    },
+    {
+      "knowledge_id": "HTP-018",
+      "title": "真实相对立方环路沿异轴拼接满足互换律",
+      "source": "GeometricInterchange",
+      "declarations": [
+        "along_mk",
+        "interchange"
+      ]
+    },
+    {
+      "knowledge_id": "HTP-011",
+      "title": "由几何拼接推出实际高阶同伦群的乘法交换",
+      "source": "GeometricInterchange",
+      "declarations": [
+        "homotopy_mul_comm"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "有限覆盖余循环类相等与平凡的规范判据",
+      "source": "CechOne",
+      "declarations": [
+        "class_eq_iff",
+        "class_trivial_iff"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "规范变换保持三边和且填充面上的和为零",
+      "source": "CechOne",
+      "declarations": [
+        "holonomy_gauge",
+        "holonomy_face"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-006",
+      "title": "非零三边和阻碍有限转移数据平凡化",
+      "source": "CechOne",
+      "declarations": [
+        "nonzero_holonomy_obstructs_triviality"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "有限上循环的拉回与规范变换相容",
+      "source": "CechOne",
+      "declarations": [
+        "pullback_gauge"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "有缺边的三骨架上有限取向类的规范不变性",
+      "source": "OrientationGauge",
+      "declarations": [
+        "class_gauge_invariant"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "加法模二上循环变成乘法符号的转移数据",
+      "source": "OrientationGauge",
+      "declarations": [
+        "transition_cocycle",
+        "transition_gauge"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-005",
+      "title": "有限符号类消失的正标架判据",
+      "source": "OrientationGauge",
+      "declarations": [
+        "class_zero_iff_positive_frames"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-006",
+      "title": "三边未填面的负接缝给出非零有限类",
+      "source": "Examples",
+      "declarations": [
+        "mobius_class_nontrivial",
+        "mobius_holonomy"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-017",
+      "title": "实可逆矩阵的行列式奇偶位是符号同态",
+      "source": "MatrixOrientation",
+      "declarations": [
+        "parity_mul",
+        "parity_inv",
+        "parity_zero_iff"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-017",
+      "title": "单轴反射与恒等阵实现两个取向位",
+      "source": "MatrixOrientation",
+      "declarations": [
+        "parity_frameFor",
+        "parity_reflection"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-017",
+      "title": "有限矩阵余循环可选正转移当且仅当类为零",
+      "source": "MatrixOrientation",
+      "declarations": [
+        "class_zero_iff_positive_matrices"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-018",
+      "title": "连续可逆实矩阵在连通交叠上的符号恒定",
+      "source": "MatrixOrientation",
+      "declarations": [
+        "sign_constant",
+        "overlap_parity_constant"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-018",
+      "title": "从真实开覆盖的交点取样得到神经上循环",
+      "source": "MatrixOrientation",
+      "declarations": [
+        "sampled_at",
+        "coverCycle"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-018",
+      "title": "逐点连续换标架保持覆盖神经取向类",
+      "source": "OrientationCriterion",
+      "declarations": [
+        "coverClass_change"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-018",
+      "title": "类消失当且仅当全部交叠点可取正行列式",
+      "source": "OrientationCriterion",
+      "declarations": [
+        "coverClass_positive_iff"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-006",
+      "title": "一个负行列式的秩一矩阵三边模型非平凡",
+      "source": "OrientationCriterion",
+      "declarations": [
+        "oddGluing_nonzero"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-009",
+      "title": "有限自由辛模的交替与反对称性",
+      "source": "IntersectionForm",
+      "declarations": [
+        "intersection_skew",
+        "intersection_self"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-009",
+      "title": "辛坐标交叉配对的左右非退化性",
+      "source": "IntersectionForm",
+      "declarations": [
+        "intersection_nondegenerate",
+        "intersection_right_nondegenerate"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "周期方格两种半方格恰好枚举同一十八面",
+      "source": "PeriodicSurface",
+      "declarations": [
+        "periodic_iff"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "九点面表的真实边恰有两个邻面",
+      "source": "SurfaceLinks",
+      "declarations": [
+        "edge_iff_incident",
+        "edge_two_faces"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "九个顶点的链接各是组合六边形",
+      "source": "SurfaceLinks",
+      "declarations": [
+        "link_eq_hexagon",
+        "linkOrder_injective"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "九点复形任意两个顶点用至多两边相连",
+      "source": "SurfaceLinks",
+      "declarations": [
+        "connected_in_two"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "二十七条实际边与闭曲面关联条件的核验",
+      "source": "PeriodicSurface",
+      "declarations": [
+        "edgeAt_bijective_on_support",
+        "gridSurface"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-017",
+      "title": "九点周期模型带符号的整数基本链闭合",
+      "source": "PeriodicSurface",
+      "declarations": [
+        "oriented_cycle"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-017",
+      "title": "十八面模二基本链的边界为零",
+      "source": "PeriodicSurface",
+      "declarations": [
+        "modTwo_fundamental_cycle"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "二维重心标志链的边界平方为零",
+      "source": "FlagDuality",
+      "declarations": [
+        "boundary_squared"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "两次几何对偶块边界等于原余边界的像",
+      "source": "FlagDuality",
+      "declarations": [
+        "boundary_dualTwo",
+        "boundary_dualOne"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "三种对偶块坐标与其实际像子模线性等价",
+      "source": "BlockHomology",
+      "declarations": [
+        "verticesEquiv",
+        "edgesEquiv",
+        "facesEquiv"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "一次上同调与一次对偶块同调线性同构",
+      "source": "BlockHomology",
+      "declarations": [
+        "middleDuality"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "对偶块在零次核和二次余核上给出反次线性同构",
+      "source": "EndDegrees",
+      "declarations": [
+        "zeroDuality",
+        "topDuality"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "闭曲面链比较的全部三个次数专门化到九点周期剖分",
+      "source": "EndDegrees",
+      "declarations": [
+        "gridDualities"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-002",
+      "title": "真实向量丛图册在开交叠上产生连续可逆坐标矩阵",
+      "source": "BundleAtlas",
+      "declarations": [
+        "coordinate_comp",
+        "continuous_transition",
+        "transition"
+      ]
+    },
+    {
+      "knowledge_id": "CHR-004",
+      "title": "真实 VectorBundleCore 图册的神经取向类与正标架判据",
+      "source": "BundleAtlas",
+      "declarations": [
+        "vanishes_iff_positive_atlas"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-004",
+      "title": "从十八面基本链的前面和后面计算三个帽积矩阵",
+      "source": "GridCap",
+      "declarations": [
+        "cap_from_faces"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-004",
+      "title": "基本链帽积的带次数反转边界恒等式",
+      "source": "GridCap",
+      "declarations": [
+        "boundaries_from_faces",
+        "boundary_square",
+        "cap_chain"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-018",
+      "title": "有限模二帽积的逆链映射及两侧实际链同伦",
+      "source": "GridCap",
+      "declarations": [
+        "inverse_chain",
+        "source_homotopy",
+        "target_homotopy"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-018",
+      "title": "九点模型的帽积给一次余循环商与原链同调的线性同构",
+      "source": "CapDuality",
+      "declarations": [
+        "capMiddleDuality"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "末顶点投影把真实重心对偶块逐次送到帽积矩阵",
+      "source": "LastVertex",
+      "declarations": [
+        "last_vertex_dual_is_cap",
+        "surviving_flag"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-018",
+      "title": "基本链帽积在零次核与二次余核上给反次同构",
+      "source": "CapEndpoints",
+      "declarations": [
+        "capZeroDuality",
+        "capTopDuality"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-016",
+      "title": "几何末顶点映射在一次同调上把对偶块同构识别为帽积",
+      "source": "CapEndpoints",
+      "declarations": [
+        "block_then_last_is_cap",
+        "lastVertex_on_homology"
+      ]
+    },
+    {
+      "knowledge_id": "COH-020",
+      "title": "有序与正规化模型的比较在所有双次数保持杯积",
+      "source": "NormalizedCup",
+      "declarations": [
+        "comparison_cup",
+        "restriction_cup"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-023",
+      "title": "固定定向曲面整系数帽积的三次同构",
+      "source": "IntegralCap",
+      "declarations": [
+        "cap_from_faces",
+        "cap_chain",
+        "inverse_chain",
+        "source_homotopy",
+        "target_homotopy",
+        "capMiddleDuality",
+        "capZeroDuality",
+        "capTopDuality"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-023",
+      "title": "两条整绕行上循环的有符号杯积矩阵",
+      "source": "IntegralCap",
+      "declarations": [
+        "wind_closed",
+        "winding_pairing"
+      ]
+    },
+    {
+      "knowledge_id": "DUA-021",
+      "title": "带定向旗标的边界消项与末顶点帽积比较",
+      "source": "IntegralFlags",
+      "declarations": [
+        "flag_support",
+        "segment_support",
+        "segment_cancellation",
+        "flag_cancellation",
+        "signed_last_vertex_is_cap"
+      ]
+    }
+  ],
+  "open": [
+    {
+      "knowledge_id": "COH-018",
+      "title": "任意有序复形与几何实现的奇异上同调环比较",
+      "obstacle": "需在可比较的实系数或整数链模型上构造同伦逆，证明乘法与比较同构相容。",
+      "target_statement": "对有序单纯复形 K 及含幺交换环 R，仿射单形包含在几何实现上诱导保单位、分次与杯积的同构 H*sing(|K|;R) → H*ord(K;R)。",
+      "assumptions": "几何实现取 CW 弱拓扑，拉回由实际仿射奇异单形定义。"
+    },
+    {
+      "knowledge_id": "CHR-004",
+      "title": "图册神经的取向类等于底空间奇异 w₁",
+      "obstacle": "需比较细化，建立与奇异上同调的映射，并证明它保持特征类。",
+      "target_statement": "对仿紧 CW 型底上的正秩实向量丛及好平凡化覆盖，转移行列式符号的神经一次类经自然比较等于奇异 w₁(E)，且与细化相容。",
+      "assumptions": "实正秩、好覆盖、F₂ 系数和相容的比较映射。"
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "九顶点几何实现与标准拓扑环面同胚",
+      "obstacle": "需构造到圆周乘积的连续双向映射，核对周期粘合和连续性。",
+      "target_statement": "三乘三周期面表的几何实现与 S¹ × S¹ 同胚，连续映射在每个闭单形上由相应格内半片给出。",
+      "assumptions": "九个按坐标模三编号的顶点、实际十八个面和周期边识别。"
+    },
+    {
+      "knowledge_id": "DUA-005",
+      "title": "一般闭定向拓扑流形的奇异帽积对偶",
+      "obstacle": "仍需形式化一般流形基本类、局部同调、局部到全局的拼接以及帽积比较。",
+      "target_statement": "若 M 为紧、无边界、定向 n 维拓扑流形，与整基本类做帽积对每个 k 给同构 Hᵏ(M;ℤ) → Hₙ₋ₖ(M;ℤ)。",
+      "assumptions": "Hausdorff、第二可数；选取整数定向并使用奇异理论。"
+    },
+    {
+      "knowledge_id": "DUA-007",
+      "title": "任意有向闭三角曲面的整系数对偶块与帽积比较",
+      "obstacle": "九点定向曲面已给出有符号旗标、整数帽积与真实逆。推广到任意闭三角曲面需从抽象定向和链环数据一致定向块，构造随曲面变化的链等价。",
+      "target_statement": "任一有限有向无边组合曲面的有符号对偶块映射，经细分比较在同调上等于与整数基本类做帽积。",
+      "assumptions": "边的两侧定向相消，每个顶点链接为圆；固定关联数和帽积约定。"
+    },
+    {
+      "knowledge_id": "HTP-014",
+      "title": "首个非零同伦群的一般 Hurewicz 同构",
+      "obstacle": "需要相对同伦与同调的实际比较映射及其连通性归纳。",
+      "target_statement": "若 X 为有基点的 (n−1)-连通 CW 复形且 n≥2，则低于 n 的约化整数同调消失，规范 Hurewicz 映射 πₙ(X) → Hₙ(X;ℤ) 为同构。",
+      "assumptions": "道路连通，连通性指各低阶同伦群，映射由球面基本类定义。"
+    },
+    {
+      "knowledge_id": "CHR-011",
+      "title": "一般定向实丛的 Thom 同构",
+      "obstacle": "需要圆盘和球面丛对上的全局 Thom 类，以及相对杯积与胞腔比较。",
+      "target_statement": "定向实秩 r 向量丛的纤维归一 Thom 类与拉回上链相乘，在各 k 诱导 Hᵏ(X;ℤ) → Hᵏ⁺ʳ(D(E),S(E);ℤ) 的同构。",
+      "assumptions": "CW 底、度量盘与球面丛、相容整数定向。"
+    },
+    {
+      "knowledge_id": "COH-012",
+      "title": "一般空间整系数 Künneth 短正合列",
+      "obstacle": "需形式化自由链的 Tor 描述及标准奇异乘积链比较。",
+      "target_statement": "对有限 CW 空间，乘积的整数奇异同调夹在按总次数求和的张量项与低一次 Tor₁ 项之间，得到自然 Künneth 短正合列。",
+      "assumptions": "采用整系数及标准奇异乘积映射；分裂一般依赖选择。"
+    },
+    {
+      "knowledge_id": "HOM-010",
+      "title": "一般空间的奇异切除定理",
+      "obstacle": "需要标准奇异链的小链比较与成对空间的切除。",
+      "target_statement": "若 Z⊂A⊂X 且 Z 的闭包位于 A 的内部，则 (X−Z,A−Z) → (X,A) 在每个次数诱导相对奇异整同调同构。",
+      "assumptions": "真实拓扑空间对，使用同一系数及商链，保留闭包条件。"
+    },
+    {
+      "knowledge_id": "HTP-012",
+      "title": "一般 Serre 纤维化的同伦长正合列",
+      "obstacle": "需带基点的相对提升、连接映射的良定义性和逐项正合。",
+      "target_statement": "对带基点 Serre 纤维化 F→E→B，几何连接映射给同伦长正合列；在一次末端延续为带基点集合及纤维分支的单值作用。",
+      "assumptions": "选择 e₀ 和 p(e₀)，用相对盘提升，允许纤维不连通。"
+    }
+  ]
+}

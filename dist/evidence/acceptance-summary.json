@@ -1,0 +1,30 @@
+{
+  "selection": "以一项数学结果为单位，实质上同一命题的不同方向、公式和辅助声明合并。",
+  "knowledge_entries": 144,
+  "explicit_lean_declarations": 740,
+  "lean_theorems": 392,
+  "lean_definitions": 330,
+  "lean_structures": 17,
+  "lean_inductives": 1,
+  "candidates": 104,
+  "strictly_verified_candidates": 94,
+  "open_candidates": 10,
+  "verified_fraction": {
+    "numerator": 94,
+    "denominator": 104
+  },
+  "prop_theorem_candidates": 82,
+  "checked_construction_only_candidates": 12,
+  "faculty_acceptances_recorded": 0,
+  "faculty_result": "未提供学院签署记录",
+  "cumulative_proof_size": null,
+  "cumulative_proof_size_status": "学院统计口径待确认",
+  "core_guides": 5,
+  "audit_finished_at": "2026-12-11T13:57:04.249938+00:00",
+  "lean_version": "4.26.0",
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "project_authored_declarations": 721,
+  "mathlib_reuse_bridges": 19,
+  "audit_source": "reports/lean-verification.json",
+  "proof_dependency_method": "Lean elaborated declaration type and proof-term constant traversal"
+}

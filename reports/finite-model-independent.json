@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T12:23:22.683364+00:00",
+  "checked_at_utc": "2026-12-11T14:12:45.039703+00:00",
   "method": "Independent standard-library Python finite incidence and GF(2) calculation; not a machine proof",
-  "source": "lean/TopoAtlas/Cohomology/TorusCupExample.lean",
+  "source": "lean\\TopoAtlas\\Cohomology\\TorusCupExample.lean",
   "source_sha256": "49309a638f490598b1e30a541bc181e48d7cb9678c24a94176fc9bcb31ce6e3d",
   "vertices": [
     0,

@@ -1,2724 +1,463 @@
 {
-  "schemaVersion": 1,
-  "checkedAt": "2026-12-10T14:14:22.679409+00:00",
-  "scope": "README, NEXT-ITERATION-PROMPT, CONTENT-CONTRACT, and every docs/*.md file",
   "status": "passed",
-  "validForCurrentDevelopmentSnapshot": true,
-  "allDocumentedReleasePathsExist": true,
-  "documents": [
+  "checked_at_utc": "2026-12-11T14:24:37.402524+00:00",
+  "scope": "Markdown local links, real images and source line references in shipping guides. External URLs indexed separately.",
+  "documents": 18,
+  "local_links": 86,
+  "paths": [
     {
-      "path": "README.md",
-      "sha256": "dfd8d0fecd9721b8e1ed8b240a0b20d69ee8db4f8e23a5eda1c182c962a72d25",
-      "lines": 127
+      "document": "docs/FORMALIZATION-ACCEPTANCE.md",
+      "target": "../content/acceptance-plan.json",
+      "valid": true
     },
     {
-      "path": "NEXT-ITERATION-PROMPT.md",
-      "sha256": "33056e1f16a7a2f7f51cec20b32eff105ac7a185c53046256741c75eba15cbac",
-      "lines": 45
+      "document": "docs/FORMALIZATION-ACCEPTANCE.md",
+      "target": "../reports/acceptance-catalog.json",
+      "valid": true
     },
     {
-      "path": "CONTENT-CONTRACT.md",
-      "sha256": "547df790636f9ef3d97eadc5ba8fa3d1d8c3b0ed0534003c77b7777499157c90",
-      "lines": 20
+      "document": "docs/FORMALIZATION-ACCEPTANCE.md",
+      "target": "../reports/acceptance-summary.json",
+      "valid": true
     },
     {
-      "path": "docs/ARCHITECTURE.md",
-      "sha256": "23c5f5b25343a2af73453ef51d2ea573029e12b20b0ffe11445c885a2ae20bb3",
-      "lines": 76
+      "document": "docs/FORMALIZATION-ACCEPTANCE.md",
+      "target": "../reports/core-dependency-closures.json",
+      "valid": true
     },
     {
-      "path": "docs/CONTRIBUTING.md",
-      "sha256": "9d72281226beb2c2a2cc6f55bb02ddb6dd6e299768b90c4b4ea772682689f7c6",
-      "lines": 85
+      "document": "docs/GRANT-TRACEABILITY.md",
+      "target": "../reports/acceptance-catalog.json",
+      "valid": true
     },
     {
-      "path": "docs/GRANT-TRACEABILITY.md",
-      "sha256": "d84649c1bc62ea659789b8b30cfd8f6c5e5f01cd977c8ff3f1f83e3dd6863de8",
-      "lines": 44
+      "document": "docs/GRANT-TRACEABILITY.md",
+      "target": "FORMALIZATION-ACCEPTANCE.md",
+      "valid": true
     },
     {
-      "path": "docs/LEAN-CORE-STATEMENTS.md",
-      "sha256": "e4757a8ff3811da71293c6b964feb9dac023e16eb75264614be5271dd9c7ce50",
-      "lines": 803
+      "document": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "target": "../reports/bibliography-verification.json",
+      "valid": true
     },
     {
-      "path": "docs/LEAN-QUICKSTART.md",
-      "sha256": "e86afbb8b94a5213f80c9ad3f8b36f4c656a48e510293eb0e29de52874307f4b",
-      "lines": 111
+      "document": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "target": "../reports/iteration-02-mathematical-review.json",
+      "valid": true
     },
     {
-      "path": "docs/LEAN-SCOPE.md",
-      "sha256": "4d1f092a23ab8034f51694f2849a57809a94c2132bb3be2be0aadf4ba258a590",
-      "lines": 276
+      "document": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "target": "MATHEMATICAL-COMPARISONS.md",
+      "valid": true
     },
     {
-      "path": "docs/MATHEMATICAL-CONVENTIONS.md",
-      "sha256": "658f4e02c245a878219f8b3ab6dae2158278f131ceeff6b252ad77ade0ed1fdc",
-      "lines": 89
+      "document": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "target": "FORMALIZATION-ACCEPTANCE.md",
+      "valid": true
     },
     {
-      "path": "docs/QA.md",
-      "sha256": "0d4b3b94021004c3c3dc1de94bcecde1359ae728b34e7027feeafeee0da3782b",
-      "lines": 82
+      "document": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "target": "../NEXT-ITERATION-PROMPT.md",
+      "valid": true
     },
     {
-      "path": "docs/RELEASE-NOTES.md",
-      "sha256": "0e6a1e66b0dff2e50c36929ebeb00b3ee0cff2b3fc99994520b76376682d8327",
-      "lines": 33
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Homology/PrismGeometry.lean#L198",
+      "valid": true
     },
     {
-      "path": "docs/TEACHING-PILOT.md",
-      "sha256": "f58f012a927af8d5788f6326b28412732390adfe23bf701f65bc921f9e8b7108",
-      "lines": 40
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Cohomology/GradedRing.lean#L32",
+      "valid": true
     },
     {
-      "path": "docs/USER-GUIDE.md",
-      "sha256": "1ca0c45e58c376fe8f494ca31b43b45e6b71d44f7808dcea1d5e2b026e0867a2",
-      "lines": 118
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Homotopy/GeometricInterchange.lean#L51",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/CharacteristicClasses/BundleAtlas.lean#L75",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/CapDuality.lean#L72",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L103",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L121",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L139",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralFlags.lean#L38",
+      "valid": true
+    },
+    {
+      "document": "docs/LEAN-CORE-STATEMENTS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L61",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/COH-020.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/HOM-005.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/COH-020.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/HTP-018.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/CHR-018.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-015.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-016.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-021.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-023.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/COH-018.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-023.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Cohomology/NormalizedCup.lean#L59",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Homology/PrismGeometry.lean#L198",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Cohomology/NormalizedPullback.lean#L117",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Homotopy/GeometricInterchange.lean#L51",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/CharacteristicClasses/BundleAtlas.lean#L75",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/PeriodicSurface.lean#L21",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/EndDegrees.lean#L51",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/CapEndpoints.lean#L115",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L54",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L61",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralFlags.lean#L38",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L121",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L103",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../lean/TopoAtlas/Duality/IntegralCap.lean#L139",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../reports/model-comparisons.json",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../content/entries/DUA-023.md",
+      "valid": true
+    },
+    {
+      "document": "docs/MATHEMATICAL-COMPARISONS.md",
+      "target": "../reports/iteration-02-arithmetic.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/iteration-02-baseline.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/iteration-02-mathematical-review.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/model-comparisons.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/proof-review-cases.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/lean-verification.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/lean-axioms.log",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/lean-independent-verification.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/static-release-validation.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/browser-qa.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/node-minimum-version.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/lean-independent-verification.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/lean-core-print.log",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "TEACHING-PILOT.md",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/proof-review-cases.json",
+      "valid": true
+    },
+    {
+      "document": "docs/QA.md",
+      "target": "../reports/static-release-regression.json",
+      "valid": true
+    },
+    {
+      "document": "docs/RELEASE-NOTES.md",
+      "target": "ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "valid": true
+    },
+    {
+      "document": "docs/RELEASE-NOTES.md",
+      "target": "FORMALIZATION-ACCEPTANCE.md",
+      "valid": true
+    },
+    {
+      "document": "docs/RELEASE-NOTES.md",
+      "target": "USER-GUIDE.md",
+      "valid": true
+    },
+    {
+      "document": "docs/RELEASE-NOTES.md",
+      "target": "QA.md",
+      "valid": true
+    },
+    {
+      "document": "docs/USER-GUIDE.md",
+      "target": "../README.md",
+      "valid": true
+    },
+    {
+      "document": "docs/USER-GUIDE.md",
+      "target": "../lean/TopoAtlas/Cohomology",
+      "valid": true
+    },
+    {
+      "document": "docs/USER-GUIDE.md",
+      "target": "LEAN-QUICKSTART.md",
+      "valid": true
+    },
+    {
+      "document": "docs/USER-GUIDE.md",
+      "target": "LEAN-SCOPE.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ITERATION-02-MATHEMATICAL-RESULTS.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/MATHEMATICAL-COMPARISONS.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "reports/browser-screenshots/iteration-02/desktop-overview.webp",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/USER-GUIDE.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/LEAN-QUICKSTART.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/QA.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/LEAN-CORE-STATEMENTS.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/FORMALIZATION-ACCEPTANCE.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "THIRD-PARTY-NOTICES.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "CONTENT-CONTRACT.md",
+      "valid": true
+    },
+    {
+      "document": "README.md",
+      "target": "NEXT-ITERATION-PROMPT.md",
+      "valid": true
+    },
+    {
+      "document": "NEXT-ITERATION-PROMPT.md",
+      "target": "scripts/lean-audit.py",
+      "valid": true
+    },
+    {
+      "document": "NEXT-ITERATION-PROMPT.md",
+      "target": "scripts/lean-clean-verify.py",
+      "valid": true
+    },
+    {
+      "document": "NEXT-ITERATION-PROMPT.md",
+      "target": "content/acceptance-plan.json",
+      "valid": true
     }
   ],
-  "counts": {
-    "documents": 14,
-    "pathOrLinkReferences": 233,
-    "commandOccurrences": 44,
-    "referenceStatuses": {
-      "exists": 201,
-      "external-reference": 8,
-      "wildcard-pattern": 5,
-      "excluded-cache-or-file-format": 8,
-      "example-template": 5,
-      "not-a-file-path": 3,
-      "dependency-source": 1,
-      "archive-generated": 1,
-      "user-generated-download": 1
-    },
-    "commandStatuses": {
-      "not-required-command": 3,
-      "resolved": 39,
-      "exists": 1,
-      "example-environment-setting": 1
-    },
-    "issues": 0,
-    "pendingReleaseOccurrences": 0
-  },
-  "pathChecks": [
-    {
-      "document": "README.md",
-      "line": 5,
-      "text": "reports/RELEASE.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/RELEASE.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 5,
-      "text": "reports/build-report.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/build-report.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 5,
-      "text": "reports/lean-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-verification.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 15,
-      "text": "reports/node-minimum-version.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/node-minimum-version.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 15,
-      "text": "docs/QA.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/QA.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 21,
-      "text": "start.cmd",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "start.cmd",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "START.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "START.html",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "dist/index.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/index.html",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "assets/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/assets",
-      "resolution": "dist subdirectory explicitly named by surrounding sentence"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "data/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/data",
-      "resolution": "dist subdirectory explicitly named by surrounding sentence"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "vendor/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/vendor",
-      "resolution": "dist subdirectory explicitly named by surrounding sentence"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "figures/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/figures",
-      "resolution": "dist subdirectory explicitly named by surrounding sentence"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "sources/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/sources",
-      "resolution": "dist subdirectory explicitly named by surrounding sentence"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "dist/reading.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/reading.html",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 35,
-      "text": "dist/volumes/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/volumes",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 37,
-      "text": "file://",
-      "kind": "code-path",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "README.md",
-      "line": 41,
-      "text": "docs/USER-GUIDE.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/USER-GUIDE.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 60,
-      "text": "docs/LEAN-SCOPE.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-SCOPE.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 72,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 74,
-      "text": "docs/QA.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/QA.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 80,
-      "text": "docs/LEAN-QUICKSTART.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-QUICKSTART.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 80,
-      "text": "lean/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 101,
-      "text": "src/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "src",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 102,
-      "text": "content/entries/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/entries",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 103,
-      "text": "content/catalog/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/catalog",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 104,
-      "text": "content/figures/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/figures",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 105,
-      "text": "content/references/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/references",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 106,
-      "text": "content/*.schema.json",
-      "kind": "code-path",
-      "status": "wildcard-pattern",
-      "matches": [
-        "content/entry.schema.json",
-        "content/graph.schema.json",
-        "content/lean-catalog.schema.json",
-        "content/lean-graph.schema.json"
-      ],
-      "note": "A pattern, not a literal filename; matching current sources shown."
-    },
-    {
-      "document": "README.md",
-      "line": 107,
-      "text": "lean/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 108,
-      "text": "scripts/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "scripts",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 109,
-      "text": "tests/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "tests",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 110,
-      "text": "vendor/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "vendor",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 111,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 112,
-      "text": "reports/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 113,
-      "text": "docs/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 117,
-      "text": "CONTENT-CONTRACT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "CONTENT-CONTRACT.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 117,
-      "text": "docs/CONTRIBUTING.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/CONTRIBUTING.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 121,
-      "text": "docs/RELEASE-NOTES.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/RELEASE-NOTES.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 121,
-      "text": "NEXT-ITERATION-PROMPT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "NEXT-ITERATION-PROMPT.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 125,
-      "text": "LICENSE",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "LICENSE",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 125,
-      "text": "vendor/manifest.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "vendor/manifest.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "README.md",
-      "line": 125,
-      "text": "THIRD-PARTY-NOTICES.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "THIRD-PARTY-NOTICES.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 3,
-      "text": "README.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "README.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 3,
-      "text": "docs/QA.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/QA.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 3,
-      "text": "docs/LEAN-SCOPE.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-SCOPE.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 3,
-      "text": "reports/RELEASE.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/RELEASE.json",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 33,
-      "text": "docs/TEACHING-PILOT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/TEACHING-PILOT.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "NEXT-ITERATION-PROMPT.md",
-      "line": 45,
-      "text": ".lake",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "CONTENT-CONTRACT.md",
-      "line": 6,
-      "text": "content/entries/ID.md",
-      "kind": "code-path",
-      "status": "example-template",
-      "note": "Explicit authoring/path placeholder; not expected to name an existing file."
-    },
-    {
-      "document": "CONTENT-CONTRACT.md",
-      "line": 6,
-      "text": "content/catalog/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/catalog",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "CONTENT-CONTRACT.md",
-      "line": 16,
-      "text": "![descriptive alternative text](figures/<module>/<filename>.svg)",
-      "kind": "code-path",
-      "status": "example-template",
-      "note": "Explicit authoring/path placeholder; not expected to name an existing file."
-    },
-    {
-      "document": "CONTENT-CONTRACT.md",
-      "line": 16,
-      "text": "content/figures/<module>/",
-      "kind": "prose-template",
-      "status": "example-template",
-      "note": "Explicit authoring/path placeholder; not expected to name an existing file."
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 26,
-      "text": "dist/data/atlas.js",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/data/atlas.js",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 26,
-      "text": "file://",
-      "kind": "code-path",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 32,
-      "text": "content/catalog/*.json",
-      "kind": "code-path",
-      "status": "wildcard-pattern",
-      "matches": [
-        "content/catalog/advanced.json",
-        "content/catalog/finite-model.json",
-        "content/catalog/foundational.json"
-      ],
-      "note": "A pattern, not a literal filename; matching current sources shown."
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 32,
-      "text": "content/entries/ID.md",
-      "kind": "code-path",
-      "status": "example-template",
-      "note": "Explicit authoring/path placeholder; not expected to name an existing file."
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 32,
-      "text": "content/figures/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/figures",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 32,
-      "text": "content/entry.schema.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/entry.schema.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 44,
-      "text": "lean/Audit.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/Audit.lean",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 46,
-      "text": "reports/lean-dependencies.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-dependencies.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 56,
-      "text": "scripts/evidence.mjs",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "scripts/evidence.mjs",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 70,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 76,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/ARCHITECTURE.md",
-      "line": 76,
-      "text": ".lake/",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 7,
-      "text": "content/entries/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/entries",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 8,
-      "text": "content/catalog/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/catalog",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 9,
-      "text": "lean/TopoAtlas/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 10,
-      "text": "reports/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 12,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 12,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 16,
-      "text": "CONTENT-CONTRACT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "CONTENT-CONTRACT.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 16,
-      "text": "docs/MATHEMATICAL-CONVENTIONS.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/MATHEMATICAL-CONVENTIONS.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 16,
-      "text": "content/catalog/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/catalog",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 27,
-      "text": "content/figures/<卷名>/",
-      "kind": "code-path",
-      "status": "example-template",
-      "note": "Explicit authoring/path placeholder; not expected to name an existing file."
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 45,
-      "text": "content/references/bibliography.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/references/bibliography.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 55,
-      "text": "scripts/check-finite-model.py",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "scripts/check-finite-model.py",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 59,
-      "text": "docs/LEAN-QUICKSTART.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-QUICKSTART.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 61,
-      "text": "scripts/lean-inventory.py",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "scripts/lean-inventory.py",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 69,
-      "text": "src/app.js",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "src/app.js",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 69,
-      "text": "src/style.css",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "src/style.css",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 69,
-      "text": "src/core.js",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "src/core.js",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 69,
-      "text": "dist/index.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/index.html",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 77,
-      "text": "dist/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 83,
-      "text": "docs/QA.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/QA.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 83,
-      "text": ".lake",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 85,
-      "text": "docs/TEACHING-PILOT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/TEACHING-PILOT.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 11,
-      "text": "content/catalog/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/catalog",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 11,
-      "text": "content/entries/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/entries",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 11,
-      "text": "reports/content-validation.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/content-validation.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 12,
-      "text": "content/figures/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "content/figures",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 12,
-      "text": "dist/data/concept-graph.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/data/concept-graph.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 13,
-      "text": "lean/TopoAtlas/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 13,
-      "text": "reports/lean-catalog.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-catalog.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 14,
-      "text": "reports/lean-core-trails.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-core-trails.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 14,
-      "text": "reports/lean-dependencies.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-dependencies.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 15,
-      "text": "reports/lean-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-verification.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 15,
-      "text": "lean-build.log",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-build.log",
-      "resolution": "abbreviated report basename"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 15,
-      "text": "lean-axioms.log",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-axioms.log",
-      "resolution": "abbreviated report basename"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 16,
-      "text": "content/*.schema.json",
-      "kind": "code-path",
-      "status": "wildcard-pattern",
-      "matches": [
-        "content/entry.schema.json",
-        "content/graph.schema.json",
-        "content/lean-catalog.schema.json",
-        "content/lean-graph.schema.json"
-      ],
-      "note": "A pattern, not a literal filename; matching current sources shown."
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 16,
-      "text": "dist/data/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/data",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 16,
-      "text": "dist/index.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/index.html",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 18,
-      "text": "START.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "START.html",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 18,
-      "text": "start.cmd",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "start.cmd",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 18,
-      "text": "start.sh",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "start.sh",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 18,
-      "text": "dist/reading.html",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "dist/reading.html",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/GRANT-TRACEABILITY.md",
-      "line": 19,
-      "text": "docs/TEACHING-PILOT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/TEACHING-PILOT.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 3,
-      "text": "LEAN-SCOPE.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-SCOPE.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 5,
-      "text": "reports/lean-catalog.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-catalog.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 21,
-      "text": "TopoAtlas/CharacteristicClasses/CechOne.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/CechOne.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 42,
-      "text": "TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 64,
-      "text": "TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 88,
-      "text": "TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 113,
-      "text": "TopoAtlas/Cohomology/CupBilinearity.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupBilinearity.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 136,
-      "text": "TopoAtlas/Cohomology/CupNaturality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupNaturality.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 160,
-      "text": "TopoAtlas/Cohomology/CupOne.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupOne.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 187,
-      "text": "TopoAtlas/Cohomology/GeneralCohomology.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralCohomology.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 213,
-      "text": "TopoAtlas/Cohomology/GeneralCohomology.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralCohomology.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 235,
-      "text": "TopoAtlas/Cohomology/GeneralCup.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralCup.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 260,
-      "text": "TopoAtlas/Cohomology/GeneralModule.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralModule.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 287,
-      "text": "TopoAtlas/Cohomology/GeneralModule.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralModule.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 314,
-      "text": "TopoAtlas/Cohomology/GeneralNaturality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralNaturality.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 339,
-      "text": "TopoAtlas/Cohomology/GeneralOperations.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralOperations.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 364,
-      "text": "TopoAtlas/Cohomology/GradedCommutativity.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GradedCommutativity.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 390,
-      "text": "TopoAtlas/Cohomology/LowDegreeComparison.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/LowDegreeComparison.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 414,
-      "text": "TopoAtlas/Cohomology/LowDegreeCup.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/LowDegreeCup.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 437,
-      "text": "TopoAtlas/Cohomology/LowDegreeCup.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/LowDegreeCup.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 462,
-      "text": "TopoAtlas/Cohomology/TorusCohomology.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusCohomology.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 482,
-      "text": "TopoAtlas/Cohomology/TorusCohomology.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusCohomology.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 502,
-      "text": "TopoAtlas/Cohomology/TorusDuality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusDuality.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 525,
-      "text": "TopoAtlas/Cohomology/TorusDuality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusDuality.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 547,
-      "text": "TopoAtlas/Cohomology/TorusGeneralBridge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusGeneralBridge.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 571,
-      "text": "TopoAtlas/Cohomology/TorusLinear.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusLinear.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 592,
-      "text": "TopoAtlas/Cohomology/TorusLinear.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusLinear.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 613,
-      "text": "TopoAtlas/Cohomology/TorusPerfectPairing.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusPerfectPairing.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 634,
-      "text": "TopoAtlas/Duality/IntersectionForm.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Duality/IntersectionForm.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 655,
-      "text": "TopoAtlas/Examples.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Examples.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 675,
-      "text": "TopoAtlas/Foundations/ChainComplex.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Foundations/ChainComplex.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 698,
-      "text": "TopoAtlas/Homology/InducedMaps.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homology/InducedMaps.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 724,
-      "text": "TopoAtlas/Homology/SingularDiscrete.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homology/SingularDiscrete.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 748,
-      "text": "TopoAtlas/Homology/SingularDiscrete.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homology/SingularDiscrete.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 771,
-      "text": "TopoAtlas/Homotopy/EckmannHilton.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homotopy/EckmannHilton.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-CORE-STATEMENTS.md",
-      "line": 791,
-      "text": "TopoAtlas/Homotopy/EckmannHilton.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homotopy/EckmannHilton.lean",
-      "resolution": "relative to Lean project root"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 7,
-      "text": "leanprover/lean4:v4.26.0",
-      "kind": "code-path",
-      "status": "not-a-file-path",
-      "note": "Path separator, mathematical notation or fixed toolchain coordinate."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 9,
-      "text": "lean/lake-manifest.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/lake-manifest.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 11,
-      "text": ".lake",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 15,
-      "text": "https://lean-lang.org/install/",
-      "kind": "markdown-link",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 26,
-      "text": "lean-toolchain",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/lean-toolchain",
-      "resolution": "Lean project toolchain file"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 50,
-      "text": "lean-last-attempt.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-last-attempt.json",
-      "resolution": "abbreviated report basename"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 56,
-      "text": "/",
-      "kind": "code-path",
-      "status": "not-a-file-path",
-      "note": "Path separator, mathematical notation or fixed toolchain coordinate."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 56,
-      "text": "https://docs.python.org/3.11/library/shutil.html#shutil.which",
-      "kind": "markdown-link",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 71,
-      "text": "https://docs.python.org/3.11/library/os.html#os.symlink",
-      "kind": "markdown-link",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 81,
-      "text": ".olean",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 83,
-      "text": "lean/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 85,
-      "text": "reports/lean-independent-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-independent-verification.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 85,
-      "text": "lean-negative-*.log",
-      "kind": "code-path",
-      "status": "wildcard-pattern",
-      "matches": [
-        "reports/lean-negative-kind-mismatch.log",
-        "reports/lean-negative-lock-mismatch.log",
-        "reports/lean-negative-mid-audit-edit.log",
-        "reports/lean-negative-missing-declaration.log",
-        "reports/lean-negative-new-axiom.log",
-        "reports/lean-negative-opaque.log",
-        "reports/lean-negative-sorry.log"
-      ],
-      "note": "A pattern, not a literal filename; matching current sources shown."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 91,
-      "text": "reports/lean-build.log",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-build.log",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 92,
-      "text": "reports/lean-axioms.log",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-axioms.log",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 93,
-      "text": "reports/lean-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-verification.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 94,
-      "text": "reports/lean-catalog.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-catalog.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 95,
-      "text": "reports/lean-dependencies.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-dependencies.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 96,
-      "text": "reports/lean-core-trails.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-core-trails.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 97,
-      "text": "reports/lean-torus-certificates.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-torus-certificates.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 98,
-      "text": "reports/lean-independent-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-independent-verification.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 99,
-      "text": "docs/LEAN-CORE-STATEMENTS.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-CORE-STATEMENTS.md",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 21,
-      "text": "Foundations/ChainComplex.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Foundations/ChainComplex.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 35,
-      "text": "Homology/InducedMaps.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homology/InducedMaps.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 49,
-      "text": "GeneralCup.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralCup.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 49,
-      "text": "GeneralCohomology.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralCohomology.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 49,
-      "text": "GeneralOperations.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralOperations.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 49,
-      "text": "GeneralNaturality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralNaturality.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 71,
-      "text": "LowDegreeComparison.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/LowDegreeComparison.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 75,
-      "text": "GeneralModule.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GeneralModule.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 81,
-      "text": "CupOne.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupOne.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 81,
-      "text": "GradedCommutativity.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/GradedCommutativity.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 106,
-      "text": "Cohomology/LowDegreeCup.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/LowDegreeCup.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 132,
-      "text": "CupBilinearity.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupBilinearity.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 132,
-      "text": "CupNaturality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/CupNaturality.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 132,
-      "text": "H1/H2",
-      "kind": "code-path",
-      "status": "not-a-file-path",
-      "note": "Path separator, mathematical notation or fixed toolchain coordinate."
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 136,
-      "text": "Cohomology/ProductDescent.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/ProductDescent.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 142,
-      "text": "TorusCupExample.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusCupExample.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 155,
-      "text": "TorusCertificates.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusCertificates.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 177,
-      "text": "TorusDuality.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusDuality.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 197,
-      "text": "Duality/IntersectionForm.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Duality/IntersectionForm.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 201,
-      "text": "TorusGeneralBridge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusGeneralBridge.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 207,
-      "text": "TorusLinear.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusLinear.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 218,
-      "text": "TorusPerfectPairing.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology/TorusPerfectPairing.lean",
-      "resolution": "unique audited Lean basename"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 231,
-      "text": "Homotopy/EckmannHilton.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homotopy/EckmannHilton.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 237,
-      "text": "CharacteristicClasses/CechOne.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/CechOne.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 239,
-      "text": "CharacteristicClasses/OrientationGauge.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/CharacteristicClasses/OrientationGauge.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 260,
-      "text": "Homology/SingularDiscrete.lean",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Homology/SingularDiscrete.lean",
-      "resolution": "relative to Lean module root"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 260,
-      "text": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
-      "kind": "code-path",
-      "status": "dependency-source",
-      "resolved": "lean/.lake/packages/mathlib/Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
-      "existsInCurrentVerificationEnvironment": true,
-      "packaged": false,
-      "note": "Source inside the pinned mathlib dependency; docs explicitly exclude its cache from the ZIP.",
-      "mathlibCommit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 272,
-      "text": "reports/lean-catalog.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-catalog.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 276,
-      "text": "reports/lean-catalog.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-catalog.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 276,
-      "text": "LEAN-QUICKSTART.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-QUICKSTART.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/LEAN-SCOPE.md",
-      "line": 276,
-      "text": "reports/lean-core-trails.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-core-trails.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 20,
-      "text": "reports/content-validation.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/content-validation.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 21,
-      "text": "tests/",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "tests",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 21,
-      "text": "reports/test-results.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/test-results.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 22,
-      "text": "reports/build-report.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/build-report.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 23,
-      "text": "reports/static-release-validation.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/static-release-validation.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 24,
-      "text": "reports/node-minimum-version.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/node-minimum-version.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 24,
-      "text": "reports/node20-*.log",
-      "kind": "code-path",
-      "status": "wildcard-pattern",
-      "matches": [
-        "reports/node20-2048-memory.log",
-        "reports/node20-build-initial.log",
-        "reports/node20-build.log",
-        "reports/node20-default-fine.log",
-        "reports/node20-default-memory.log",
-        "reports/node20-gate-diagnostic-detail.log",
-        "reports/node20-gate-diagnostic.log",
-        "reports/node20-jitless.log",
-        "reports/node20-parser-cohomology-alone.log",
-        "reports/node20-parser-reading-then-cohomology.log",
-        "reports/node20-static-gate.log",
-        "reports/node20-supplemental-build.log",
-        "reports/node20-supplemental-static-gate.log",
-        "reports/node20-supplemental-validate.log",
-        "reports/node20-tests-initial.log",
-        "reports/node20-tests.log",
-        "reports/node20-validate-initial.log",
-        "reports/node20-validate.log"
-      ],
-      "note": "A pattern, not a literal filename; matching current sources shown."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 25,
-      "text": "reports/static-release-regression.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/static-release-regression.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 26,
-      "text": "reports/package-rehearsal.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/package-rehearsal.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 30,
-      "text": "lean/.lake",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/.lake",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 30,
-      "text": "reports/node20-initial-attempt.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/node20-initial-attempt.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 30,
-      "text": "https://nodejs.org/dist/v20.11.1/",
-      "kind": "markdown-link",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 30,
-      "text": "https://nodejs.org/dist/v20.11.1/SHASUMS256.txt",
-      "kind": "markdown-link",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 34,
-      "text": "lean/lakefile.toml",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/lakefile.toml",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 34,
-      "text": "lean/lake-manifest.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "lean/lake-manifest.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 36,
-      "text": "reports/lean-independent-verification.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/lean-independent-verification.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 36,
-      "text": ".olean",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 42,
-      "text": "LEAN-QUICKSTART.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-QUICKSTART.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 42,
-      "text": "LEAN-SCOPE.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-SCOPE.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 42,
-      "text": "LEAN-CORE-STATEMENTS.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/LEAN-CORE-STATEMENTS.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 59,
-      "text": "reports/browser-qa.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/browser-qa.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 65,
-      "text": "file://",
-      "kind": "code-path",
-      "status": "external-reference",
-      "note": "Navigation/protocol or fixed toolchain coordinate, not a local release resource."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 68,
-      "text": "TEACHING-PILOT.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/TEACHING-PILOT.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 80,
-      "text": "scripts/pack-release.py",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "scripts/pack-release.py",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 80,
-      "text": ".lake",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 80,
-      "text": "SHA256SUMS.txt",
-      "kind": "code-path",
-      "status": "archive-generated",
-      "note": "Generated by pack-release.py for the ZIP snapshot; not a prerequisite source file."
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 80,
-      "text": ".sha256",
-      "kind": "code-path",
-      "status": "excluded-cache-or-file-format",
-      "note": "Documented cache exclusion or filename format, not a required source path."
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 3,
-      "text": "reports/RELEASE.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/RELEASE.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 3,
-      "text": "reports/work-session.json",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "reports/work-session.json",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 31,
-      "text": "start.cmd",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "start.cmd",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 33,
-      "text": "QA.md",
-      "kind": "code-path",
-      "status": "exists",
-      "resolved": "docs/QA.md",
-      "resolution": "document-relative"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 7,
-      "text": "start.cmd",
-      "kind": "bold-path",
-      "status": "exists",
-      "resolved": "start.cmd",
-      "resolution": "project-root-relative"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 11,
-      "text": "../README.md",
-      "kind": "markdown-link",
-      "status": "exists",
-      "resolved": "README.md",
-      "resolution": "document-relative Markdown target"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 80,
-      "text": "../lean/TopoAtlas/Cohomology",
-      "kind": "markdown-link",
-      "status": "exists",
-      "resolved": "lean/TopoAtlas/Cohomology",
-      "resolution": "document-relative Markdown target"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 80,
-      "text": "LEAN-QUICKSTART.md",
-      "kind": "markdown-link",
-      "status": "exists",
-      "resolved": "docs/LEAN-QUICKSTART.md",
-      "resolution": "document-relative Markdown target"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 82,
-      "text": "LEAN-SCOPE.md",
-      "kind": "markdown-link",
-      "status": "exists",
-      "resolved": "docs/LEAN-SCOPE.md",
-      "resolution": "document-relative Markdown target"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 94,
-      "text": "TopoAtlas-Reading-Notes.json",
-      "kind": "bold-path",
-      "status": "user-generated-download",
-      "note": "The documented notes export filename is generated by the browser; src/app.js contains the matching downloadJson filename."
-    }
+  "external_links": [
+    "http://127.0.0.1:4173/",
+    "https://docs.python.org/3.11/library/shutil.html#shutil.which",
+    "https://fresent2.github.io/TopoAtlas/",
+    "https://fresent2.github.io/TopoAtlas/#/acceptance",
+    "https://fresent2.github.io/TopoAtlas/#/formal/bundle-atlas",
+    "https://fresent2.github.io/TopoAtlas/#/formal/cube-interchange",
+    "https://fresent2.github.io/TopoAtlas/#/formal/singular-prism",
+    "https://fresent2.github.io/TopoAtlas/#/formal/surface-cap",
+    "https://fresent2.github.io/TopoAtlas/#/formal/total-ring",
+    "https://fresent2.github.io/TopoAtlas/#/graph",
+    "https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.zip",
+    "https://github.com/Fresent2/TopoAtlas/releases/tag/iteration-02",
+    "https://github.com/KaTeX/KaTeX",
+    "https://github.com/cfworker/cfworker",
+    "https://github.com/cytoscape/cytoscape.js",
+    "https://github.com/leanprover-community/mathlib4",
+    "https://github.com/leanprover-community/mathlib4/blob/48f5779f0c61dc046c4ee2132be9ceec2302cabb/Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean",
+    "https://github.com/leanprover-community/mathlib4/blob/48f5779f0c61dc046c4ee2132be9ceec2302cabb/Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
+    "https://github.com/leanprover/lean4",
+    "https://github.com/markedjs/marked",
+    "https://lean-lang.org/install/"
   ],
-  "commandChecks": [
-    {
-      "document": "README.md",
-      "line": 13,
-      "command": "npm install",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "not-required-command",
-      "note": "Document explicitly states npm install is unnecessary; dependencies are vendored."
-    },
-    {
-      "document": "README.md",
-      "line": 18,
-      "command": "npm start",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs"
-    },
-    {
-      "document": "README.md",
-      "line": 21,
-      "command": "npm start -- --open",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs",
-      "optionImplementation": "scripts/serve.mjs reads --open and invokes an OS opener"
-    },
-    {
-      "document": "README.md",
-      "line": 21,
-      "command": "sh start.sh",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "start.sh"
-    },
-    {
-      "document": "README.md",
-      "line": 26,
-      "command": "npm start -- --port 4180",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs",
-      "optionImplementation": "scripts/serve.mjs reads --port and validates its number"
-    },
-    {
-      "document": "README.md",
-      "line": 67,
-      "command": "npm run validate",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "validate",
-      "implementation": "node scripts/validate.mjs"
-    },
-    {
-      "document": "README.md",
-      "line": 68,
-      "command": "npm test",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "test",
-      "implementation": "node scripts/test.mjs"
-    },
-    {
-      "document": "README.md",
-      "line": 69,
-      "command": "npm run build",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "build",
-      "implementation": "node scripts/build.mjs"
-    },
-    {
-      "document": "README.md",
-      "line": 72,
-      "command": "npm run check",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "check",
-      "implementation": "npm run validate && npm test && npm run build"
-    },
-    {
-      "document": "README.md",
-      "line": 74,
-      "command": "node scripts/check-release.mjs",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/check-release.mjs",
-      "requiredVersion": "Node.js 20.11+"
-    },
-    {
-      "document": "README.md",
-      "line": 76,
-      "command": "node scripts/build.mjs --partial",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/build.mjs",
-      "requiredVersion": "Node.js 20.11+",
-      "optionImplementation": "scripts/build.mjs checks --partial; documentation labels this development only"
-    },
-    {
-      "document": "README.md",
-      "line": 83,
-      "command": "lake exe cache get",
-      "language": "bash",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Pinned mathlib cache executable; requires downloaded dependency and network on first use."
-    },
-    {
-      "document": "README.md",
-      "line": 84,
-      "command": "lake build",
-      "language": "bash",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Builds the Lean project; execution evidence is in the separate actual Lean reports."
-    },
-    {
-      "document": "README.md",
-      "line": 90,
-      "command": "python3 scripts/lean-audit.py",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "README.md",
-      "line": 93,
-      "command": "py -3 scripts/lean-audit.py",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 50,
-      "command": "npm run validate",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "validate",
-      "implementation": "node scripts/validate.mjs"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 72,
-      "command": "npm test",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "test",
-      "implementation": "node scripts/test.mjs"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 73,
-      "command": "npm run build",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "build",
-      "implementation": "node scripts/build.mjs"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 74,
-      "command": "npm start",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs"
-    },
-    {
-      "document": "docs/CONTRIBUTING.md",
-      "line": 77,
-      "command": "node scripts/build.mjs --partial",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/build.mjs",
-      "requiredVersion": "Node.js 20.11+",
-      "optionImplementation": "scripts/build.mjs checks --partial; documentation labels this development only"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 18,
-      "command": "cd lean",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "exists",
-      "resolved": "lean"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 19,
-      "command": "lake update",
-      "language": "bash",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Lean package manager command; pinned mathlib revision is declared in lean/lakefile.toml. Network needed initially."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 20,
-      "command": "lake exe cache get",
-      "language": "bash",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Pinned mathlib cache executable; requires downloaded dependency and network on first use."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 21,
-      "command": "lake build",
-      "language": "bash",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Builds the Lean project; execution evidence is in the separate actual Lean reports."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 24,
-      "command": "lake update",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Lean package manager command; pinned mathlib revision is declared in lean/lakefile.toml. Network needed initially."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 24,
-      "command": "lake exe cache get",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Pinned mathlib cache executable; requires downloaded dependency and network on first use."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 24,
-      "command": "lake build",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Builds the Lean project; execution evidence is in the separate actual Lean reports."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 33,
-      "command": "python3 scripts/lean-audit.py",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 39,
-      "command": "LEAN_BIN_DIR=/absolute/path/to/lean/bin python3 scripts/lean-audit.py",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "exampleEnvironmentPath": "/absolute/path/to/lean/bin",
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 46,
-      "command": "lake build",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Builds the Lean project; execution evidence is in the separate actual Lean reports."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 47,
-      "command": "lake env lean Audit.lean",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "resolved": "lean/Audit.lean"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 61,
-      "command": "py -3 scripts/lean-audit.py",
-      "language": "powershell",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 67,
-      "command": "$env:LEAN_BIN_DIR = \"C:\\path\\to\\lean\\bin\"",
-      "language": "powershell",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "example-environment-setting",
-      "note": "PowerShell example path; environment variable is supported by both Lean audit scripts."
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 68,
-      "command": "py -3 scripts/lean-audit.py",
-      "language": "powershell",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-audit.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/LEAN-QUICKSTART.md",
-      "line": 78,
-      "command": "python3 scripts/lean-clean-verify.py",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/lean-clean-verify.py",
-      "requiredVersion": "Python 3.11+"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 10,
-      "command": "npm run validate",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "validate",
-      "implementation": "node scripts/validate.mjs"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 11,
-      "command": "npm test",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "test",
-      "implementation": "node scripts/test.mjs"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 12,
-      "command": "npm run build",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "build",
-      "implementation": "node scripts/build.mjs"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 13,
-      "command": "node scripts/check-release.mjs",
-      "language": "bash",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "resolved": "scripts/check-release.mjs",
-      "requiredVersion": "Node.js 20.11+"
-    },
-    {
-      "document": "docs/QA.md",
-      "line": 34,
-      "command": "lake build",
-      "language": "inline",
-      "workingDirectory": "lean",
-      "executedDuringThisReview": false,
-      "requiredVersion": "leanprover/lean4:v4.26.0",
-      "status": "resolved",
-      "note": "Builds the Lean project; execution evidence is in the separate actual Lean reports."
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 31,
-      "command": "npm start",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs"
-    },
-    {
-      "document": "docs/RELEASE-NOTES.md",
-      "line": 31,
-      "command": "npm install",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "not-required-command",
-      "note": "Document explicitly states npm install is unnecessary; dependencies are vendored."
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 9,
-      "command": "npm start",
-      "language": "indented-shell",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "resolved",
-      "packageScript": "start",
-      "implementation": "node scripts/serve.mjs"
-    },
-    {
-      "document": "docs/USER-GUIDE.md",
-      "line": 11,
-      "command": "npm install",
-      "language": "inline",
-      "workingDirectory": ".",
-      "executedDuringThisReview": false,
-      "status": "not-required-command",
-      "note": "Document explicitly states npm install is unnecessary; dependencies are vendored."
-    }
-  ],
-  "issues": [],
-  "pendingReleaseArtifacts": [],
-  "runtimeVersionReview": {
-    "hostNode": "v24.22.3",
-    "minimumVersionReport": "reports/node-minimum-version.json",
-    "actualRunStatus": "passed",
-    "runtimeTested": "Node.js v20.11.1 Linux x64",
-    "node20DownloadedFromOfficialSource": true,
-    "nativeNode20ExecutionPerformed": true,
-    "node20CompatibilityPassed": true,
-    "note": "Actual CLI test status is taken from the dedicated report; this does not imply Windows/macOS or browser runtime coverage."
-  },
-  "methodNotes": [
-    "Markdown links use the containing document as their base. Inline code paths use the root or an explicitly documented subdirectory; abbreviated Lean basenames resolve through the audited source inventory.",
-    "Wildcard and authoring templates are recorded separately and are not treated as broken literal filenames. Cache exclusions and pinned dependency sources are not required archive contents.",
-    "Command entry points, npm script names, options and documented working directories were checked read-only. Lean compilation and browser execution are not rerun by this review.",
-    "Final release artifacts still being produced by the root agent are identified as pending, never as already verified. Rerun after packaging reports exist."
-  ]
+  "issues": []
 }

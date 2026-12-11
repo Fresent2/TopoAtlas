@@ -2,129 +2,154 @@ TAP version 13
 # Subtest: Display and inline mathematics render to accessible KaTeX and MathML
 ok 1 - Display and inline mathematics render to accessible KaTeX and MathML
   ---
-  duration_ms: 36.921032
+  duration_ms: 49.5266
   ...
 # Subtest: Markdown code fences remain literal even when they contain math delimiters
 ok 2 - Markdown code fences remain literal even when they contain math delimiters
   ---
-  duration_ms: 0.804027
+  duration_ms: 1.2561
   ...
 # Subtest: Bad mathematical source is reported instead of receiving a green status
 ok 3 - Bad mathematical source is reported instead of receiving a green status
   ---
-  duration_ms: 0.468381
+  duration_ms: 0.8934
   ...
 # Subtest: Repeated headings get distinct targets and knowledge links retain IDs
 ok 4 - Repeated headings get distinct targets and knowledge links retain IDs
   ---
-  duration_ms: 5.055468
+  duration_ms: 9.8937
   ...
 # Subtest: Prerequisite validation rejects missing endpoints and actual cycles
 ok 5 - Prerequisite validation rejects missing endpoints and actual cycles
   ---
-  duration_ms: 0.339447
+  duration_ms: 0.7129
   ...
 # Subtest: All configured reading routes refer to real knowledge entries without duplicate steps
 ok 6 - All configured reading routes refer to real knowledge entries without duplicate steps
   ---
-  duration_ms: 1.941572
+  duration_ms: 6.109
   ...
 # Subtest: Bibliography metadata resolves every cited source ID
 ok 7 - Bibliography metadata resolves every cited source ID
   ---
-  duration_ms: 1.776438
+  duration_ms: 5.2703
   ...
 # Subtest: Offline index uses local runtime assets and a complete no-script reading option
 ok 8 - Offline index uses local runtime assets and a complete no-script reading option
   ---
-  duration_ms: 0.335926
+  duration_ms: 0.5832
   ...
 # Subtest: Every lazy SVG reserves its actual ratio without inspecting paths outside authored figures
 ok 9 - Every lazy SVG reserves its actual ratio without inspecting paths outside authored figures
   ---
-  duration_ms: 28.394554
+  duration_ms: 210.2264
   ...
 # Subtest: Chinese mathematical search ranks a title above a body mention
 ok 10 - Chinese mathematical search ranks a title above a body mention
   ---
-  duration_ms: 3.178433
+  duration_ms: 5.4024
   ...
 # Subtest: Search accepts accented names and readable knowledge IDs
 ok 11 - Search accepts accented names and readable knowledge IDs
   ---
-  duration_ms: 0.241345
+  duration_ms: 0.3027
   ...
 # Subtest: Local graph traversal never cascades beyond the requested hop count
 ok 12 - Local graph traversal never cascades beyond the requested hop count
   ---
-  duration_ms: 2.098088
+  duration_ms: 0.4859
   ...
 # Subtest: Local graph supports incoming links and cyclic references safely
 ok 13 - Local graph supports incoming links and cyclic references safely
   ---
-  duration_ms: 0.259791
+  duration_ms: 0.2114
   ...
 # Subtest: Lean dependencies are reversed only for the stated source convention
 ok 14 - Lean dependencies are reversed only for the stated source convention
   ---
-  duration_ms: 0.408788
+  duration_ms: 0.4201
   ...
 # Subtest: Type and proof references remain distinguishable when visual arrows merge
 ok 15 - Type and proof references remain distinguishable when visual arrows merge
   ---
-  duration_ms: 0.55469
+  duration_ms: 0.7496
   ...
 # Subtest: External proof references are opt-in and capped without losing the focus
 ok 16 - External proof references are opt-in and capped without losing the focus
   ---
-  duration_ms: 0.613641
+  duration_ms: 0.7808
   ...
 # Subtest: Module filters eliminate dangling arrows and handle an out-of-scope focus
 ok 17 - Module filters eliminate dangling arrows and handle an out-of-scope focus
   ---
-  duration_ms: 0.281565
+  duration_ms: 0.395
   ...
 # Subtest: Notebook import merges valid records without executing or rewriting note text
 ok 18 - Notebook import merges valid records without executing or rewriting note text
   ---
-  duration_ms: 0.342896
+  duration_ms: 0.6726
   ...
 # Subtest: Invalid notebook import is rejected before the original data changes
 ok 19 - Invalid notebook import is rejected before the original data changes
   ---
-  duration_ms: 0.590288
+  duration_ms: 0.7832
   ...
 # Subtest: A post-verification source edit invalidates published Lean evidence
 ok 20 - A post-verification source edit invalidates published Lean evidence
   ---
-  duration_ms: 13.407177
+  duration_ms: 35.4385
   ...
 # Subtest: A failed build or an unapproved transitive axiom cannot pass release validation
 ok 21 - A failed build or an unapproved transitive axiom cannot pass release validation
   ---
-  duration_ms: 0.835456
+  duration_ms: 5.8289
   ...
 # Subtest: Proof guides and dependency graphs may not reference missing audited declarations
 ok 22 - Proof guides and dependency graphs may not reference missing audited declarations
   ---
-  duration_ms: 0.870489
+  duration_ms: 5.4647
   ...
 # Subtest: A later failed audit or changed audit script cannot reuse a prior successful report
 ok 23 - A later failed audit or changed audit script cannot reuse a prior successful report
   ---
-  duration_ms: 2.0469
+  duration_ms: 43.9597
+  ...
+# Subtest: typed reciprocal comparisons do not introduce a prerequisite cycle
+ok 24 - typed reciprocal comparisons do not introduce a prerequisite cycle
+  ---
+  duration_ms: 3.0659
+  ...
+# Subtest: the torus preserves parallel source evidence and hides unrelated stars on a semantic filter
+ok 25 - the torus preserves parallel source evidence and hides unrelated stars on a semantic filter
+  ---
+  duration_ms: 1.2805
+  ...
+# Subtest: each checked candidate refers to disjoint audited declarations and each open item gives a goal
+ok 26 - each checked candidate refers to disjoint audited declarations and each open item gives a goal
+  ---
+  duration_ms: 35.0762
+  ...
+# Subtest: every core closure is reachable in the exported kernel graph with the designated edge kinds
+ok 27 - every core closure is reachable in the exported kernel graph with the designated edge kinds
+  ---
+  duration_ms: 173.5915
+  ...
+# Subtest: each second-round figure is embedded in its article with a mathematical description
+ok 28 - each second-round figure is embedded in its article with a mathematical description
+  ---
+  duration_ms: 24.048
   ...
 # Subtest: Local server delivers HTML, handles HEAD, and confines requests to its document root
-ok 24 - Local server delivers HTML, handles HEAD, and confines requests to its document root
+ok 29 - Local server delivers HTML, handles HEAD, and confines requests to its document root
   ---
-  duration_ms: 36.495991
+  duration_ms: 73.1364
   ...
-1..24
-# tests 24
+1..29
+# tests 29
 # suites 0
-# pass 24
+# pass 29
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 282.728416
+# duration_ms 496.2344

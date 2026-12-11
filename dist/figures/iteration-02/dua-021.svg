@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">一维帽积为什么保留后边</title><desc id="desc">在有序面 i＜j＜k 内，只有边 ij 的重心到面心这段对偶边在末顶点映射下成为非退化边 jk，另外两段投影为 kk。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">一维帽积为什么保留后边</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="54.00,235.00 273.00,235.00 161.00,91.00" fill="#f0f6f0" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M217.00,163.00 L162.67,187.00" fill="none" stroke="#7d9190" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="217.00" cy="163.00" r="4" fill="#38658b" stroke="none" stroke-width="2"/>
+<path d="M107.50,163.00 L162.67,187.00" fill="none" stroke="#7d9190" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="107.50" cy="163.00" r="4" fill="#38658b" stroke="none" stroke-width="2"/>
+<path d="M163.50,235.00 L162.67,187.00" fill="none" stroke="#ab562c" stroke-width="4" marker-end="url(#tip)"/>
+<circle cx="163.50" cy="235.00" r="5" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="162.67" cy="187.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<circle cx="54.00" cy="235.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="45.00" y="252.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">i</text>
+<circle cx="273.00" cy="235.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="282.00" y="252.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">j</text>
+<circle cx="161.00" cy="91.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="175.00" y="90.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">k</text>
+<polygon points="448.00,235.00 667.00,235.00 555.00,91.00" fill="#f0f6f0" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M667.00,235.00 L555.00,91.00" fill="none" stroke="#ab562c" stroke-width="4" marker-end="url(#tip)"/>
+<circle cx="448.00" cy="235.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="439.00" y="252.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">i</text>
+<circle cx="667.00" cy="235.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="676.00" y="252.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">j</text>
+<circle cx="555.00" cy="91.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="569.00" y="90.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">k</text>
+<path d="M308.00,162.00 L414.00,162.00" fill="none" stroke="#19393e" stroke-width="2" marker-end="url(#tip)"/>
+<text x="359.00" y="141.00" font-size="17" text-anchor="middle" fill="#19393e" font-weight="450">末顶点</text>
+<text x="164.00" y="282.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">重心细分中的三段对偶边</text>
+<text x="557.00" y="282.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">α[i,j] · [j,k]</text></g></svg>

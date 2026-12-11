@@ -1,28 +1,46 @@
 {
-  "started_at_utc": "2026-12-10T13:50:31.133819+00:00",
-  "finished_at_utc": "2026-12-10T13:50:31.586855+00:00",
+  "status": "passed",
+  "version": "v24.16.0",
+  "platform": "win32",
   "command": [
-    "node",
+    "node.EXE",
     "scripts/test.mjs",
     "--test-reporter=tap"
   ],
-  "status": "passed",
+  "log": "test-results.log",
+  "started_at_utc": "2026-12-11T14:17:05.335778+00:00",
+  "finished_at_utc": "2026-12-11T14:17:05.952732+00:00",
   "exit_code": 0,
-  "elapsed_seconds": 0.453,
-  "node_version": "v24.22.3",
-  "runtime_platform": "linux",
-  "tests": {
-    "tests": 24,
-    "pass": 24,
-    "fail": 0,
-    "cancelled": 0,
-    "skipped": 0
-  },
-  "test_sources_sha256": {
+  "sha256": "cddabf4d8ed6bdacb848d9fc40fd45a89dfd43a494d36a9f0da1aaf8a9174c72",
+  "tests": 29,
+  "pass": 29,
+  "fail": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "test_sources": {
     "tests/content.test.mjs": "d5c218fdd0858a6787ca719bd7860d2abe2ce951fe7642a601dfbba903fb3e1a",
     "tests/core.test.mjs": "39c5496b477584a4c80bb893d801826d2cfaa3e790e8d965eb57413f00d577dd",
     "tests/evidence.test.mjs": "df0a0fc187b080ad419d44dacddd3bec87e20148348fdb90372e541ff0ffd6bd",
+    "tests/iteration-02.test.mjs": "6155158a89686405641ef21aee6ce45ba110bc4db0471ab9b397a7a7510a40d7",
     "tests/server.test.mjs": "a405ef026b6dd181e0eb8e8bd41cd03ca566e70fcfb40c5f70bcf77b8d5cb2dc"
   },
-  "scope": "Node automated logic, content, evidence and local HTTP service tests; not browser or human participant tests"
+  "minimum_node": {
+    "command": [
+      "node.exe",
+      "scripts/test.mjs",
+      "--test-reporter=tap"
+    ],
+    "log": "node20-tests.log",
+    "started_at_utc": "2026-12-11T14:16:50.779298+00:00",
+    "finished_at_utc": "2026-12-11T14:16:51.524117+00:00",
+    "exit_code": 0,
+    "sha256": "cdbc0da7169f68d655c7f4d90dac13cbe2ca3e2d25c272bc3fe2a28b27bded81",
+    "summary": {
+      "tests": 29,
+      "pass": 29,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0
+    }
+  }
 }

@@ -1,22 +1,28 @@
 {
-  "checked_at": "2026-12-10T13:23:03.732582+00:00",
   "status": "verified",
-  "lean_proof_snapshot": "2026-12-10T13:19:12.662061+00:00",
-  "independent_finished_at": "2026-12-10T13:22:13.373162+00:00",
-  "explicit_declarations": 436,
-  "source_files": 29,
-  "all_source_and_script_hashes_match": true,
-  "catalog_environment_inventory_match": true,
+  "checked_at": "2026-12-11T14:35:17.349083+00:00",
+  "lean_proof_snapshot": "2026-12-11T13:57:04.249938+00:00",
+  "independent_finished_at": "2026-12-11T14:30:47.866547+00:00",
+  "explicit_declarations": 740,
+  "theorems": 392,
+  "lean_sources": 54,
+  "compiler_and_package_inputs": 57,
+  "modules_reachable_from_default_target": 52,
+  "records_match_compiler_and_inventory": true,
+  "dependency_nodes": 2921,
+  "dependency_edges": 68300,
   "dependency_graph_exactly_matches_environment_exports": true,
-  "knowledge_links_and_trails_resolve": true,
-  "independent_rebuild_matches": true,
-  "generator_reproducible": true,
-  "no_obsolete_working_logs": true,
-  "utf8_and_posix_path_regression_passed": true,
-  "native_windows_runtime_tested": false,
-  "native_macos_runtime_tested": false,
-  "core_handbook_sha256": "e4757a8ff3811da71293c6b964feb9dac023e16eb75264614be5271dd9c7ce50",
-  "scope_document_sha256": "4d1f092a23ab8034f51694f2849a57809a94c2132bb3be2be0aadf4ba258a590",
-  "quickstart_sha256": "e86afbb8b94a5213f80c9ad3f8b36f4c656a48e510293eb0e29de52874307f4b",
-  "note": "Release consistency check; the independent Lean build and axiom audit remain the mathematical verification evidence."
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "all_hashes_and_knowledge_links_match": true,
+  "core_and_legacy_trails": 10,
+  "negative_fixtures_rejected": 7,
+  "documentation_sha256": {
+    "LEAN-CORE-STATEMENTS": "9d115053763562436a934edd44417d54a224fb53c6544e4eaee72d4eb3cfb921",
+    "LEAN-SCOPE": "12f0c34a99376af71d9cdbb2d225d0e9a9f5db0ba5ae8f7bf2c001526fbf4476",
+    "LEAN-QUICKSTART": "159e34d4aa8441cbf40335a51c1f8dce3633bceb84408b739571948f10681c16"
+  }
 }

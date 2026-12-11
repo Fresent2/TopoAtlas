@@ -50,9 +50,11 @@ export function loadEntries() {
   );
 }
 export function knowledgeGraph(entries) {
+  const ids = new Set(entries.map(x => x.id));
+  const semantic = readJson("content/relations.json").filter(r => ids.has(r.source) && ids.has(r.target));
   return {
     schemaVersion: 1,
-    provenance: "editorial-knowledge-prerequisites",
+    provenance: "editorial-mathematical-relations",
     nodes: entries.map(({ id, title, module, kind }) => ({
       id,
       title,
@@ -66,7 +68,7 @@ export function knowledgeGraph(entries) {
         type: "prerequisite",
         evidence: `content/catalog → ${e.id}.prerequisites`,
       })),
-    ),
+    ).concat(semantic),
   };
 }
 export function checkGraph(graph) {
@@ -76,7 +78,7 @@ export function checkGraph(graph) {
   for (const e of graph.edges) {
     if (!ids.has(e.source) || !ids.has(e.target))
       errors.push(`Missing graph endpoint ${e.source} → ${e.target}`);
-    else out.get(e.source).push(e.target);
+    else if ((e.type ?? "prerequisite") === "prerequisite") out.get(e.source).push(e.target);
     if (e.source === e.target) errors.push(`Self dependency ${e.source}`);
   }
   const active = new Set(),
@@ -139,7 +141,12 @@ export function validateCatalog(entries, { partial = false } = {}) {
     gv = new Validator(readJson("content/graph.schema.json")).validate(graph);
   if (!gv.valid)
     errors.push(...gv.errors.map((x) => `Graph schema: ${x.error}`));
-  if (!partial) errors.push(...checkGraph(graph));
+  if (!partial) {
+    errors.push(...checkGraph(graph));
+    for (const r of readJson("content/relations.json")) {
+      if (!ids.has(r.source) || !ids.has(r.target)) errors.push("Unknown semantic endpoint " + r.source + " → " + r.target);
+    }
+  }
   return {
     valid: errors.length === 0,
     entries: entries.length,

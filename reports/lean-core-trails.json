@@ -1,5 +1,365 @@
 [
   {
+    "id": "singular-prism",
+    "title": "T1 · 连续同伦怎样成为奇异链同伦",
+    "module": "homology",
+    "knowledge_ids": [
+      "FND-003",
+      "HOM-004",
+      "HOM-005",
+      "HOM-022",
+      "HOM-023"
+    ],
+    "core_declaration": "TopoAtlas.PrismGeometry.singular_homotopy_invariance",
+    "subtitle": "在标准单形上观察每一个棱柱片",
+    "scope_label": "真实拓扑空间 · 所有自然次数",
+    "goal": "Hₙ(f) = Hₙ(g)",
+    "scope": "在有相应余幂和同调的预加性范畴内，给定系数对象与拓扑空间间的连续同伦。时间从每个标准单形的仿射坐标得到；链级消项来自有署名的 mathlib 移植。",
+    "status": "verified",
+    "steps": [
+      {
+        "title": "沿切点分成两层",
+        "explanation": "切点决定哪些重心坐标进入时间参数。空间方向把一个顶点重复，产生棱柱片。",
+        "declarations": [
+          "TopoAtlas.PrismGeometry.cut",
+          "TopoAtlas.PrismGeometry.time",
+          "TopoAtlas.PrismGeometry.tile"
+        ]
+      },
+      {
+        "title": "比较面与退化",
+        "explanation": "在同一层删顶点或插入重复顶点，空间限制和时间切点满足相同的单调映射恒等式。",
+        "declarations": [
+          "TopoAtlas.PrismGeometry.earlyFace",
+          "TopoAtlas.PrismGeometry.jointFace",
+          "TopoAtlas.PrismGeometry.lateFace",
+          "TopoAtlas.PrismGeometry.earlyDegeneracy"
+        ]
+      },
+      {
+        "title": "拼成单纯同伦",
+        "explanation": "首片和末片在端面给出原连续映射，内部限制由同一套恒等式配对。",
+        "declarations": [
+          "TopoAtlas.PrismGeometry.tile_top",
+          "TopoAtlas.PrismGeometry.tile_bottom",
+          "TopoAtlas.PrismGeometry.simplicialPrism"
+        ]
+      },
+      {
+        "title": "取有符号和并下降",
+        "explanation": "复用抽象单纯对象的交错和消项构造。从真正的链同伦对标准函子取同调。",
+        "declarations": [
+          "CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy",
+          "TopoAtlas.PrismGeometry.chainHomotopy",
+          "TopoAtlas.PrismGeometry.singular_homotopy_invariance"
+        ]
+      },
+      {
+        "title": "把同伦逆送进同调",
+        "explanation": "两组连续同伦给出双侧逆；可缩空间可与点比较正次同调。",
+        "declarations": [
+          "TopoAtlas.PrismGeometry.homotopyEquivIso",
+          "TopoAtlas.PrismGeometry.contractible_higher"
+        ]
+      }
+    ],
+    "gaps": [
+      "改换成其他模型的链等价需要独立的比较。此路线认证标准奇异同调。"
+    ],
+    "additional_declarations": []
+  },
+  {
+    "id": "total-ring",
+    "title": "T2 · 从上链乘法到真正的分次直和环",
+    "module": "cohomology",
+    "knowledge_ids": [
+      "COH-004",
+      "COH-005",
+      "COH-007",
+      "COH-008",
+      "COH-019",
+      "COH-020"
+    ],
+    "core_declaration": "TopoAtlas.Cohomology.Total.gradedCupRing",
+    "subtitle": "跟随一个含不同次数项的乘积",
+    "scope_label": "严格有序模型 · 普通 H⁰ · 交换环系数",
+    "goal": "(a b)ₙ = Σₚ₊q₌ₙ aₚ ⌣ bq",
+    "scope": "在闭于取子列表的有序复形上，先处理实际支持余循环的商，再装配有限支撑环。分次交换的符号只作用于齐次元。",
+    "status": "verified",
+    "steps": [
+      {
+        "title": "检查乘积能否下降",
+        "explanation": "Leibniz 公式使改变循环代表得到余边界。双线性和结合性均在实际商中成立。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.leibniz",
+          "TopoAtlas.Cohomology.General.cup_respects_cohomology",
+          "TopoAtlas.Cohomology.General.cupBilinear"
+        ]
+      },
+      {
+        "title": "找出交换同伦",
+        "explanation": "cup-one 在正第二次数给出两种乘法差的原像；普通零次独立处理。",
+        "declarations": [
+          "TopoAtlas.Cohomology.General.cupOne_homotopy",
+          "TopoAtlas.Cohomology.General.cupClass_graded_commutative"
+        ]
+      },
+      {
+        "title": "装配不同次数",
+        "explanation": "带次数标签的乘法、单位和分配律生成直和环；齐次嵌入保留原杯积。",
+        "declarations": [
+          "TopoAtlas.Cohomology.Total.gradedCupRing",
+          "TopoAtlas.Cohomology.Total.TotalH",
+          "TopoAtlas.Cohomology.Total.pure_mul",
+          "TopoAtlas.Cohomology.Total.pure_graded_comm"
+        ]
+      },
+      {
+        "title": "比较折叠前后",
+        "explanation": "重复顶点的面成对抵消。将严格余链零延拓到退化闭包后，两个商之间有双向逆。",
+        "declarations": [
+          "TopoAtlas.Cohomology.Normalized.FoldMap.cup_naturality",
+          "TopoAtlas.Cohomology.Normalized.comparison",
+          "TopoAtlas.Cohomology.Normalized.comparison_cup"
+        ]
+      },
+      {
+        "title": "识别严格映射的环逆像",
+        "explanation": "逐次逆像相容于乘法与单位，并满足恒等和复合律。",
+        "declarations": [
+          "TopoAtlas.Cohomology.Total.pullbackRing",
+          "TopoAtlas.Cohomology.Total.pullbackRing_comp"
+        ]
+      }
+    ],
+    "gaps": [
+      "退化闭包是从原有序复形生成的。一般拓扑空间上奇异杯积与这一乘法的比较仍需空间层面的证明。"
+    ],
+    "additional_declarations": []
+  },
+  {
+    "id": "cube-interchange",
+    "title": "T3 · 在真实立方环路上交换两种拼接",
+    "module": "homotopy",
+    "knowledge_ids": [
+      "HTP-009",
+      "HTP-010",
+      "HTP-011",
+      "HTP-018"
+    ],
+    "core_declaration": "TopoAtlas.Homotopy.Geometry.homotopy_mul_comm",
+    "subtitle": "从四格图回到高阶同伦群的乘法",
+    "scope_label": "带基点空间 · 次数至少二",
+    "goal": "a b = b a in πₙ₊₂(X)",
+    "scope": "在 mathlib 的相对边界立方映射与同伦商上，沿两个不同的坐标轴实际定义合成。几何重参数化和同伦商复用 mathlib，双运算与群乘法的比较由项目装配。",
+    "status": "verified",
+    "steps": [
+      {
+        "title": "给代表元做两次拼接",
+        "explanation": "两条不同坐标分别提供横纵操作。取商与在代表元上拼接相容。",
+        "declarations": [
+          "TopoAtlas.Homotopy.Geometry.along",
+          "TopoAtlas.Homotopy.Geometry.along_mk"
+        ]
+      },
+      {
+        "title": "比较四个子立方",
+        "explanation": "使用轴不同的几何互换律，把四块的两种组装送入同一个商。",
+        "declarations": [
+          "TopoAtlas.Homotopy.Geometry.interchange"
+        ]
+      },
+      {
+        "title": "利用共同单位",
+        "explanation": "常值环路在两个方向都是单位，将乘法互换归结为抽象两操作引理。",
+        "declarations": [
+          "TopoAtlas.Homotopy.Geometry.cubeCompositions",
+          "TopoAtlas.Homotopy.DoubleComposition.horizontal_commutative"
+        ]
+      },
+      {
+        "title": "识别实际群乘法",
+        "explanation": "把选择的坐标合成识别为 mathlib 同伦群上的乘法。",
+        "declarations": [
+          "TopoAtlas.Homotopy.Geometry.along_comm",
+          "TopoAtlas.Homotopy.Geometry.homotopy_mul_comm"
+        ]
+      }
+    ],
+    "gaps": [
+      "此处证明交换性。具体空间的高阶同伦群的生成元及阶数需要其他方法。"
+    ],
+    "additional_declarations": []
+  },
+  {
+    "id": "bundle-atlas",
+    "title": "T4 · 从真实向量丛图册到取向类",
+    "module": "characteristic",
+    "knowledge_ids": [
+      "CHR-001",
+      "CHR-002",
+      "CHR-004",
+      "CHR-005",
+      "CHR-017",
+      "CHR-018",
+      "CHR-019"
+    ],
+    "core_declaration": "TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas",
+    "subtitle": "在每个交叠点检查行列式",
+    "scope_label": "有限秩实坐标图册 · 连通二重交",
+    "goal": "[ε] = 0 ⇔ 可逐图换帧使交叠处的行列式全正",
+    "scope": "从 VectorBundleCore 的连续线性坐标变换写出可逆矩阵。符号按真实神经的边取值；三角形上的同一点见证余循环等式。",
+    "status": "verified",
+    "steps": [
+      {
+        "title": "从基向量读取矩阵",
+        "explanation": "反向坐标变换给出矩阵逆。逐列取值和坐标连续性给矩阵函数连续。",
+        "declarations": [
+          "TopoAtlas.MatrixOrientation.BundleAtlas.transition",
+          "TopoAtlas.MatrixOrientation.BundleAtlas.coordinate_comp",
+          "TopoAtlas.MatrixOrientation.BundleAtlas.continuous_transition"
+        ]
+      },
+      {
+        "title": "在连通二重交取一个符号",
+        "explanation": "用行列式的连续性和非零性排除变号，故任何采样点都给相同位。",
+        "declarations": [
+          "TopoAtlas.MatrixOrientation.overlap_parity_constant",
+          "TopoAtlas.MatrixOrientation.sampled_at"
+        ]
+      },
+      {
+        "title": "在三重交粘合",
+        "explanation": "三条边都可在同一见证点取值，再由矩阵乘法得到神经上的余循环。",
+        "declarations": [
+          "TopoAtlas.MatrixOrientation.BundleAtlas.coverData",
+          "TopoAtlas.MatrixOrientation.coverCycle",
+          "TopoAtlas.MatrixOrientation.coverClass"
+        ]
+      },
+      {
+        "title": "由余边界选择真实标架",
+        "explanation": "用一根坐标轴的反射实现所需符号，得到逐点正行列式判据。",
+        "declarations": [
+          "TopoAtlas.MatrixOrientation.parity_frameFor",
+          "TopoAtlas.MatrixOrientation.coverClass_positive_iff",
+          "TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas"
+        ]
+      },
+      {
+        "title": "检验不依赖取帧的意义",
+        "explanation": "连通图块上的连续换帧只改一个余边界；三边秩一模型有非零实例。",
+        "declarations": [
+          "TopoAtlas.MatrixOrientation.coverClass_change",
+          "TopoAtlas.MatrixOrientation.oddGluing_nonzero"
+        ]
+      }
+    ],
+    "gaps": [
+      "余类属于给定图册的神经。到一般奇异 w₁ 的识别还要处理细化以及覆盖比较。"
+    ],
+    "additional_declarations": []
+  },
+  {
+    "id": "surface-cap",
+    "title": "T5 · 十八面基本链上的帽积与几何对偶",
+    "module": "duality",
+    "knowledge_ids": [
+      "COH-017",
+      "DUA-004",
+      "DUA-008",
+      "DUA-015",
+      "DUA-016",
+      "DUA-017",
+      "DUA-018",
+      "DUA-021",
+      "DUA-023"
+    ],
+    "core_declaration": "TopoAtlas.GridCap.capMiddleDuality",
+    "subtitle": "从一条重心旗标追到周期方格的同调商",
+    "scope_label": "九点闭曲面 · 模二与整系数",
+    "goal": "Hᵖ(K;R) ≃ H₂₋ₚ(K;R)，R = F₂ 或 ℤ",
+    "scope": "在同一份九点、二十七边、十八面的数据上构造有向面基本循环、几何对偶旗标与帽积。模二和整系数各有到原链的帽积、两侧同伦逆与三个次数的实际同构。",
+    "status": "verified",
+    "steps": [
+      {
+        "title": "核查每个局部邻域",
+        "explanation": "周期半方格恰好给十八面，每条边有两个面，顶点链接是一个连通六边形。",
+        "declarations": [
+          "TopoAtlas.PeriodicSurface.periodic_iff",
+          "TopoAtlas.SurfaceLinks.edge_two_faces",
+          "TopoAtlas.SurfaceLinks.link_eq_hexagon",
+          "TopoAtlas.PeriodicSurface.gridSurface"
+        ]
+      },
+      {
+        "title": "从旗标计算边界",
+        "explanation": "像子模中的对偶块从包含链构造，余边界与重心边界在每个次数相容。",
+        "declarations": [
+          "TopoAtlas.FlagDuality.Surface.boundary_dualTwo",
+          "TopoAtlas.FlagDuality.Surface.boundary_dualOne",
+          "TopoAtlas.FlagDuality.Surface.middleDuality"
+        ]
+      },
+      {
+        "title": "把基本链送进帽积",
+        "explanation": "十八面之和的模二边界为零。对每面在前面取值并保留后面，得帽积的三个矩阵。",
+        "declarations": [
+          "TopoAtlas.PeriodicSurface.modTwo_fundamental_cycle",
+          "TopoAtlas.GridCap.cap_from_faces",
+          "TopoAtlas.GridCap.cap_chain"
+        ]
+      },
+      {
+        "title": "追踪末顶点",
+        "explanation": "原顶点、边、面的重心分别映到该单形的最后顶点；退化像取零。每个剩余旗标恰好贡献对应帽积系数。",
+        "declarations": [
+          "TopoAtlas.GridCap.surviving_flag",
+          "TopoAtlas.GridCap.last_vertex_dual_is_cap"
+        ]
+      },
+      {
+        "title": "在真正的同调商上求逆",
+        "explanation": "两侧复合与恒等链同伦，所以诱导映射互逆。",
+        "declarations": [
+          "TopoAtlas.GridCap.source_homotopy",
+          "TopoAtlas.GridCap.target_homotopy",
+          "TopoAtlas.GridCap.capMiddleDuality",
+          "TopoAtlas.GridCap.capZeroDuality",
+          "TopoAtlas.GridCap.capTopDuality",
+          "TopoAtlas.GridCap.block_then_last_is_cap"
+        ]
+      },
+      {
+        "title": "恢复每个真实面与旗标的定向",
+        "explanation": "对偶边段的系数是面定向乘边在面中的关联数。对偶三角再乘带负号的顶点关联数。两类内部面分别由边界复合为零和基本链闭性消失。",
+        "declarations": [
+          "TopoAtlas.IntegralCap.boundaries_from_faces",
+          "TopoAtlas.IntegralCap.cap_from_faces",
+          "TopoAtlas.IntegralCap.flag_cancellation",
+          "TopoAtlas.IntegralCap.signed_last_vertex_is_cap"
+        ]
+      },
+      {
+        "title": "在整数上核验逆与正负号",
+        "explanation": "反次数余链的第一个微分取负。整数映射锥中的单位主元给出逆和两侧链同伦，核验后限制到核并下降到商。两条绕行余链的杯积评价分别为正一和负一。",
+        "declarations": [
+          "TopoAtlas.IntegralCap.cap_chain",
+          "TopoAtlas.IntegralCap.source_homotopy",
+          "TopoAtlas.IntegralCap.target_homotopy",
+          "TopoAtlas.IntegralCap.capZeroDuality",
+          "TopoAtlas.IntegralCap.capMiddleDuality",
+          "TopoAtlas.IntegralCap.capTopDuality",
+          "TopoAtlas.IntegralCap.winding_pairing"
+        ]
+      }
+    ],
+    "gaps": [
+      "本轮两组系数证书限于这个定向的有限面表。任意闭组合曲面的整系数对偶构造、与圆周乘积的几何实现同胚和与奇异帽积的比较仍需独立证明。"
+    ],
+    "additional_declarations": []
+  },
+  {
     "id": "chain-homotopy",
     "title": "从链同伦到同调映射相等",
     "subtitle": "真正构造商空间上的诱导映射",
@@ -61,8 +421,7 @@
       }
     ],
     "gaps": [
-      "尚未在所锁定的 mathlib 版本中构造连续同伦到奇异链同伦的棱柱算子桥梁。",
-      "这里是任意中间次数的三项代数命题；不是声称整个奇异同调同伦不变性已经在本项目重新完成。"
+      "三项模链复形只涉及中间次数。连续同伦进入标准奇异链的独立构造见 T1 棱柱导学。"
     ],
     "additional_declarations": [
       "TopoAtlas.SingularDiscrete.higher_isZero",
@@ -168,9 +527,7 @@
       "TopoAtlas.Cohomology.Comparison.h2Equiv"
     ],
     "gaps": [
-      "一般列表模型与任意连续空间奇异上同调之间的比较同构仍未构造。",
-      "自然性当前要求顶点映射保实际严格有序单形；不能直接声称所有连续映射或折叠单形的映射已覆盖。",
-      "全次数运算与分次交换律已证明，但尚未打包为单个分次直和环类型类。"
+      "有序复形与一般奇异上同调的乘法比较仍待证明。退化闭包的商比较、允许折叠的自然性及有限支撑直和环见 T2。"
     ]
   },
   {
@@ -219,8 +576,7 @@
       }
     ],
     "gaps": [
-      "抽象双运算的证明与高阶同伦群桥梁分开呈现。",
-      "立方环路、同伦商及交换群实例来自锁定版本的 mathlib；本项目没有声称原创这些已有成果。"
+      "带基点空间的立方环路和同伦商来自锁定的 mathlib。T3 导学解释怎样在其上实现两个合成并再次推出交换性。"
     ]
   },
   {
@@ -285,9 +641,7 @@
       }
     ],
     "gaps": [
-      "尚未把一般实向量丛的连续转移矩阵及其行列式符号构造成该有限模型。",
-      "覆盖神经、良覆盖条件及Čech—奇异上同调比较仍需拓扑桥梁。",
-      "本有限取向符号定理不等同于一般Stiefel–Whitney类体系的存在性、自然性和分类理论。"
+      "T4 已将行列式符号接到真实向量丛图册的神经。图册细化以及神经到奇异上同调的比较仍是开放任务。"
     ],
     "additional_declarations": [
       "TopoAtlas.CechOne.class_gauge_invariant",
@@ -372,9 +726,7 @@
       }
     ],
     "gaps": [
-      "有限复形的几何实现与标准拓扑环面之间的同胚尚未在Lean中构造。",
-      "尚未构造该单纯上同调与一般奇异上同调的比较同构。",
-      "任意闭曲面的对偶胞腔、帽积及一般Poincaré对偶仍是后续目标；另有独立的任意有限秩辛形式代数模块。"
+      "有限面表几何实现与标准拓扑环面的同胚、到奇异上同调的乘法比较仍待证明。T5 导学比较该模型的实际对偶块和帽积。"
     ],
     "additional_declarations": [
       "TopoAtlas.Duality.intersection_nondegenerate",

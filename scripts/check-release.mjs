@@ -96,7 +96,8 @@ guard("assets", () => {
   for (const [source, dest] of [
     ["src/index.html", "index.html"], ["src/app.js", "assets/app.js"],
     ["src/core.js", "assets/core.js"], ["src/style.css", "assets/style.css"],
-    ["src/torus.js", "assets/torus.js"],
+    ["src/torus.js", "assets/torus.js"], ["src/torus-webgl.js","assets/torus-webgl.js"],
+    ["src/acceptance.js","assets/acceptance.js"], ["vendor/three/three.min.js","vendor/three/three.min.js"],
     ["public/favicon.svg", "assets/favicon.svg"],
     ["vendor/katex/dist/katex.min.css", "vendor/katex/katex.min.css"],
     ["vendor/cytoscape/dist/cytoscape.min.js", "vendor/cytoscape/cytoscape.min.js"],
@@ -105,7 +106,7 @@ guard("assets", () => {
   for (const name of ["entry", "graph", "lean-graph", "lean-catalog"])
     equalFiles(`content/${name}.schema.json`, `data/${name}.schema.json`, "catalog");
   for (const file of ["LICENSE", "THIRD-PARTY-NOTICES.md", "vendor/manifest.json",
-    ...["katex", "marked", "cytoscape", "json-schema"].map((name) => `vendor/${name}/LICENSE`)])
+    ...["katex", "marked", "cytoscape", "json-schema", "three"].map((name) => `vendor/${name}/LICENSE`)])
     equalFiles(file, file, "licenses");
   const figures = compareTree("content/figures", "figures", "figures");
   counters.originalFigures = figures.filter((f) => f.endsWith(".svg")).length;
@@ -194,7 +195,8 @@ guard("catalog", () => {
     same("rendering", compiled.searchText, plain, `dist/data/atlas.js:${source.id}`, "Search text differs from source.");
   }
   const hashInput = { entries: atlas.entries.map(({ html, searchText, ...entry }) => entry),
-    modules: atlas.modules, pathways: atlas.pathways, references: atlas.references };
+    modules: atlas.modules, pathways: atlas.pathways, references: atlas.references, graph: atlas.graph,
+    candidatePlan: json(path.join(ROOT,"content/acceptance-plan.json"),"catalog") };
   same("catalog", atlas.build.contentHash, digest(JSON.stringify(hashInput)), "dist/data/atlas.js", "Content hash is inconsistent with the published payload.");
 });
 
@@ -217,6 +219,37 @@ guard("lean", () => {
     "dist/data/lean-catalog.json", "Exported Lean catalog differs from the current audit.");
   same("lean", json(path.join(DIST, "data/proof-dependencies.json"), "lean"), graph,
     "dist/data/proof-dependencies.json", "Exported proof dependencies differ from the current audit.");
+  const register = json(path.join(ROOT,"reports/acceptance-catalog.json"),"lean");
+  const summary = json(path.join(ROOT,"reports/acceptance-summary.json"),"lean");
+  same("lean", atlas.acceptance?.summary, summary, "reports/acceptance-summary.json", "Embedded acceptance summary differs from audit.");
+  same("lean", atlas.acceptance?.candidates, register.map(({statements, compilation, sources, ...row}) =>
+    ({...row, declarations:statements.map(s => s.declaration)})), "reports/acceptance-catalog.json", "Published register differs from full register.");
+  same("lean", atlas.acceptance?.closures, json(path.join(ROOT,"reports/core-dependency-closures.json"),"lean"),
+    "reports/core-dependency-closures.json", "Published transitive closures differ from report.");
+  const plan = json(path.join(ROOT,"content/acceptance-plan.json"),"lean");
+  const planned = [...plan.verified, ...plan.open];
+  same("lean", [register.length, summary.candidates, summary.strictly_verified_candidates, summary.open_candidates, summary.knowledge_entries],
+    [planned.length, planned.length, plan.verified.length, plan.open.length, sourceEntries.length],
+    "reports/acceptance-summary.json", "Candidate counts or knowledge scope disagree with the plan.");
+  const byDeclaration = new Map(catalog.map(d => [d.declaration,d]));
+  for (const [i, row] of register.entries()) {
+    const item = planned[i];
+    check("lean", item?.title === row.title && item?.knowledge_id === row.knowledge_id &&
+      (row.status === "open" ? (row.target_statement?.length > 0 && row.target_statement === item.target_statement &&
+        row.scope === item.assumptions && row.obstacle === item.obstacle && !row.statements.length)
+        : item.declarations?.length === row.statements.length),
+      "CANDIDATE_PLAN_MISMATCH", row.candidate_id, "Candidate diverges from its mathematical target or open conditions.");
+  }
+  for (const row of register) {
+    check("lean", row.faculty_accepted === null && (row.status !== "verified" || row.statements.length > 0),
+      "UNSUPPORTED_ACCEPTANCE", row.candidate_id, "Invalid candidate or unsupported faculty claim.");
+    for (const statement of row.statements) {
+      const verified = byDeclaration.get(statement.declaration);
+      check("lean", verified?.statement === statement.statement && statement.source_sha256 === verified?.source_sha256 &&
+        statement.line === verified?.line && row.compilation?.finished_at === audit.finished_at,
+        "STALE_ACCEPTANCE", row.candidate_id, "Candidate statement differs from latest kernel export.");
+    }
+  }
   const knowledgeIds = new Set(sourceEntries.map((entry) => entry.id));
   for (const item of [...catalog, ...trails]) for (const id of item.knowledge_ids || [])
     check("lean", knowledgeIds.has(id), "DANGLING_LEAN_KNOWLEDGE_LINK", item.declaration || item.id,
@@ -242,7 +275,10 @@ guard("lean", () => {
   // and comparing it to an older dist copy would create a self-reference cycle.
   for (const report of ["lean-catalog.json", "lean-dependencies.json", path.basename(auditPath),
     "lean-core-trails.json", "lean-last-attempt.json", "lean-environment.json", "lean-selected.json",
-    "lean-independent-verification.json", "lean-release-check.json", "lean-platform-regression.json"])
+    "lean-independent-verification.json", "lean-release-check.json", "lean-platform-regression.json",
+    "acceptance-catalog.json", "acceptance-summary.json", "core-dependency-closures.json",
+    "model-comparisons.json", "iteration-02-mathematical-review.json", "proof-review-cases.json",
+    "iteration-02-arithmetic.json", "knowledge-release-summary.json", "RELEASE.json", "work-session.json"])
     equalFiles(`reports/${report}`, `evidence/${report}`, "lean");
   const byId = new Map(atlas.entries.map((entry) => [entry.id, entry]));
   for (const entry of sourceEntries) {

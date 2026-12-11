@@ -1,61 +1,143 @@
 {
-  "started_at_utc": "2026-12-10T11:29:30Z",
-  "minimum_end_at_utc": "2026-12-10T14:29:30Z",
+  "started_at_utc": "2026-12-11T11:35:27.6067943Z",
+  "minimum_end_at_utc": "2026-12-11T14:35:27.606794+00:00",
   "requested_duration_minutes": 180,
   "status": "completed",
-  "scope": [
-    "knowledge-library",
-    "lean-code-library",
-    "local-readable-app"
-  ],
-  "excluded": [
-    "geometry-laboratory",
-    "interactive-invariant-calculator"
-  ],
-  "finished_at_utc": "2026-12-10T14:29:30.987416+00:00",
-  "elapsed_seconds": 10800.987,
-  "elapsed_minutes": 180.016,
-  "minimum_duration_satisfied": true,
-  "duration_definition": "Actual wall-clock span of this development and verification session, not CPU time, a single compiler invocation, or the sum of parallel agent durations.",
+  "duration_definition": "首个输入检查至最终发布冻结之间的实际墙钟时间。数学推导、编辑、独立复核及部署均在本轮进行。",
   "milestones": [
     {
-      "at_utc": "2026-12-10T11:29:30Z",
-      "activity": "Began independent TopoAtlas implementation, content writing, Lean development and interface construction."
+      "at_utc": "2026-12-11T11:35:27.6067943Z",
+      "activity": "读取用户需求、核对输入 ZIP 与在用部署。"
     },
     {
-      "at_utc": "2026-12-10T13:19:12.662061+00:00",
-      "activity": "Completed the final Lean source compilation and declaration/type/dependency/axiom audit.",
+      "at_utc": "2026-12-11T11:50:20.791972+00:00",
+      "activity": "第一轮在本机的完整构建和内核审计通过。",
+      "evidence": "iteration-02-baseline.json"
+    },
+    {
+      "at_utc": "2026-12-11T12:23:58.435925+00:00",
+      "activity": "奇异棱柱、分次环和重心块等中间版本通过 634 条声明审计。"
+    },
+    {
+      "at_utc": "2026-12-11T13:05:00.120665+00:00",
+      "activity": "本轮全部 Lean 模块通过构建，导出 702 条声明及编译辅助常量的依赖。",
       "evidence": "lean-verification.json"
     },
     {
-      "at_utc": "2026-12-10T13:22:13.373162+00:00",
-      "activity": "Completed an independent project rebuild with empty project cache, reused pinned mathlib cache, and seven rejected negative cases.",
-      "evidence": "lean-independent-verification.json"
+      "at_utc": "2026-12-11T13:16:54.513Z",
+      "activity": "六卷数学内容构建通过，144 篇、87 篇完整证明、89 幅图。",
+      "evidence": "build-report.json"
     },
     {
-      "at_utc": "2026-12-10T13:55:01.575028+00:00",
-      "activity": "Completed candidate ZIP extraction, website rebuild and HTTP resource verification in a directory containing Chinese characters and a space.",
+      "at_utc": "2026-12-11T13:17:59.725585+00:00",
+      "activity": "702 条声明从空项目编译目录独立重建；七项不受信任夹具全部被拒绝。"
+    },
+    {
+      "at_utc": "2026-12-11T13:41:40.881301+00:00",
+      "activity": "在独立 Chromium 中通过 file:// 载入环面、真实选择、缩放和数学条目。"
+    },
+    {
+      "at_utc": "2026-12-11T13:42:22.926823+00:00",
+      "activity": "通过真实笔记导入导出、Lean 文件下载、术语返回原段落、全文及六卷静态阅读回归。"
+    },
+    {
+      "at_utc": "2026-12-11T13:45:31.075093+00:00",
+      "activity": "首个候选包在带中文和空格的路径完成 Node 20.11.1 网站与 702 条声明独立复验。"
+    },
+    {
+      "at_utc": "2026-12-11T13:52:21.338574+00:00",
+      "activity": "固定九点曲面的有符号重心块、整系数帽积、三次商同构及整数单位主元证书在 Lean 编译通过。"
+    },
+    {
+      "at_utc": "2026-12-11T13:57:04.249938+00:00",
+      "activity": "全库对 740 条显式声明完成构建、类型与公理核验并提取依赖。",
+      "evidence": "lean-verification.json"
+    },
+    {
+      "at_utc": "2026-12-11T13:59:48.431000+00:00",
+      "activity": "从独立目录重新生成并逐字节核对证书与新图。",
+      "evidence": "lean-generator-reproducibility.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:01:11.040681+00:00",
+      "activity": "通过星图拖动、实体滚轮、键盘、上下文丢失降级和有状态阅读的五组 Chromium 回归。",
+      "evidence": "browser-qa.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:05:53.834223+00:00",
+      "activity": "通过星图拖动、实体滚轮、键盘、上下文丢失降级和有状态阅读的五组 Chromium 回归。",
+      "evidence": "browser-qa.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:07:29.454787+00:00",
+      "activity": "在 Edge 中复核星图、阅读、打印及真实整系数 Lean 下载散列。",
+      "evidence": "browser-qa.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:08:13.130782+00:00",
+      "activity": "固定整系数候选版本在带中文与空格的新目录解压核对、网站重建、29 项功能测试及 HTTP 资源校验通过。",
       "evidence": "package-rehearsal.json"
     },
     {
-      "at_utc": "2026-12-10T14:04:42.267714+00:00",
-      "activity": "Completed the full isolated Node 20.11.1 validation, 24 tests, strict build and static release gate.",
-      "evidence": "node20-full-baseline.json"
+      "at_utc": "2026-12-11T14:09:43.083989+00:00",
+      "activity": "在隔离候选副本中，网站门禁逐一拒绝七种损坏或失实的发布数据，恢复原字节后再次通过。",
+      "evidence": "static-release-regression.json"
     },
     {
-      "at_utc": "2026-12-10T14:13:53.081065+00:00",
-      "activity": "Validated and rebuilt the corrected COH-013 content on Node 20.11.1; no additional functional-test run is claimed for this content-only supplement.",
-      "evidence": "node20-content-supplement.json"
+      "at_utc": "2026-12-11T14:17:43.491013+00:00",
+      "activity": "补上原图和对偶图生成树的整格论证、图册换帧的精确假设，更新六卷并在新目录复验终稿。",
+      "evidence": "package-rehearsal.json"
     },
     {
-      "at_utc": "2026-12-10T14:25:53.285881+00:00",
-      "activity": "Completed the recorded targeted mathematical and cross-author explanation review.",
-      "evidence": "targeted-mathematical-review.json"
+      "at_utc": "2026-12-11T14:19:10.052579+00:00",
+      "activity": "由实际文件协议打开含中文与空格的候选解压路径，验证动态星图、笔记、打印、六卷及两份 Lean 原始下载。",
+      "evidence": "browser-qa.json"
     },
     {
-      "at_utc": "2026-12-10T14:29:30.987416+00:00",
-      "activity": "Froze release records after the requested minimum work period; final strict website build and exact-archive verification follow this checkpoint."
+      "at_utc": "2026-12-11T14:19:57.900224+00:00",
+      "activity": "为历史专题逐项核对九篇原始论文在 Crossref 的题录和年份。",
+      "evidence": "bibliography-verification.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:21:07.016687+00:00",
+      "activity": "终稿发布门禁在新目录内拒绝七个损坏样本，恢复原始字节后通过。",
+      "evidence": "static-release-regression.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:23:54.542623+00:00",
+      "activity": "从带中文和空格的路径运行固定 Lean，核对九个关键结论的真实公理输出和有符号旗标源文件。",
+      "evidence": "lean-core-print.log"
+    },
+    {
+      "at_utc": "2026-12-11T14:28:21.982356+00:00",
+      "activity": "禁用 JavaScript 后直接打开离线整书和六卷，读取 144 篇文章、7,028 个 MathML 公式与图像替代文本。",
+      "evidence": "browser-qa.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:30:47.866547+00:00",
+      "activity": "从空项目编译目录完成全库重编译，七种破坏信任的夹具均被拒绝。",
+      "evidence": "lean-independent-verification.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:32:29.083314+00:00",
+      "activity": "使用 D 盘本地安装的 Lean 与迁移后的固定依赖，核对九个核心声明的实际类型、公理及完整输出散列。",
+      "evidence": "lean-platform-regression.json"
+    },
+    {
+      "at_utc": "2026-12-11T14:33:27.946489+00:00",
+      "activity": "对同时包含完整七项拒绝记录、核心公理输出和数学终稿的候选归档核对全部文件，确认无项目编译缓存。"
+    },
+    {
+      "at_utc": "2026-12-11T14:33:54.722745+00:00",
+      "activity": "在隔离副本中调用正式打包命令，确认未达冻结条件的候选被拒绝且未生成正式 ZIP。"
+    },
+    {
+      "at_utc": "2026-12-11T14:35:36.487870+00:00",
+      "activity": "冻结数学源码、审计记录、阅读界面和网站内容以生成正式包。正式 ZIP 的独立复验与 GitHub Pages 部署在冻结后进行。",
+      "evidence": "RELEASE.json"
     }
   ],
-  "final_archive_verification": "Recorded separately after archive creation in TopoAtlas-Iteration-01.verification.json."
+  "finished_at_utc": "2026-12-11T14:35:36.487870+00:00",
+  "elapsed_seconds": 10808.881,
+  "elapsed_minutes": 180.148
 }

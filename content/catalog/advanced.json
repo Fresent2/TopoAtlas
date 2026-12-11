@@ -23,6 +23,11 @@
         "id": "hatcher-vb",
         "locator": "Section 1.1: Basic definitions and sections",
         "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+      },
+      {
+        "id": "steenrod-bundles",
+        "url": "https://doi.org/10.1515/9781400883875",
+        "locator": "Part I, the foundations of fibre bundles"
       }
     ],
     "related": [
@@ -226,12 +231,17 @@
       "模2",
       "障碍"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
         "locator": "Sections 3.1 and 3.3: Stiefel–Whitney classes",
         "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§§7–8，Thom 恒等式与 Whitney 公式"
       }
     ],
     "related": [
@@ -261,7 +271,7 @@
       "分割单位",
       "万有丛"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -295,7 +305,7 @@
       "粘合绕数",
       "CP¹"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -329,7 +339,7 @@
       "Whitney公式",
       "旗标丛"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -363,7 +373,7 @@
       "局部系数",
       "定向"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -513,7 +523,7 @@
       "非零截面",
       "四元数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -555,7 +565,7 @@
       "复定向",
       "Thom归一化"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -656,12 +666,17 @@
       "定向符号",
       "最高同调"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 3.3: Fundamental classes",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/AT3.27rev.pdf",
+        "locator": "§3.3, revised proof of Lemma 3.27, pp. 236–237"
       }
     ],
     "related": [
@@ -708,7 +723,7 @@
   {
     "id": "DUA-005",
     "module": "duality",
-    "title": "Poincaré 对偶：完整陈述与证明路线",
+    "title": "Poincaré 对偶：从局部定向到全局帽积",
     "titleEn": "Poincaré duality",
     "kind": "theorem",
     "level": 3,
@@ -726,12 +741,22 @@
       "Mayer–Vietoris",
       "局部到整体"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§3.3, compact supports, Lemma 3.36 and proof of Poincaré duality",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "bredon",
+        "url": "https://link.springer.com/book/10.1007/978-1-4757-6848-0",
+        "locator": "Chapter VI, products and duality"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATcapprod.pdf",
+        "locator": "§3.3, compact supports and Lemma 3.36, pp. 246–248"
       }
     ],
     "related": [
@@ -768,6 +793,11 @@
         "id": "hatcher-at",
         "locator": "Section 3.3: Dual cell structures",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "munkres",
+        "url": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549",
+        "locator": "Dual blocks of a triangulation"
       }
     ],
     "related": [
@@ -870,6 +900,11 @@
         "id": "hatcher-at",
         "locator": "Sections 3.2–3.3: Surface cup products and intersections",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "lefschetz",
+        "url": "https://www.jstor.org/stable/1989171",
+        "locator": "Intersections and Transformations, 1926"
       }
     ],
     "related": [
@@ -968,7 +1003,7 @@
       "边界方向",
       "圆环帽积"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1003,12 +1038,22 @@
       "局部有限同调",
       "proper映射"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 3.3: Compactly supported cohomology",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "bredon-sheaf",
+        "url": "https://doi.org/10.1007/978-1-4612-0647-7",
+        "locator": "第二版第五章，局部链与支撑"
+      },
+      {
+        "id": "goresky-sheaves",
+        "url": "https://arxiv.org/abs/2105.12045",
+        "locator": "§2.5，局部链层与同调流形"
       }
     ],
     "related": [
@@ -1037,7 +1082,7 @@
       "非定向流形",
       "整数系数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1234,7 +1279,7 @@
       "自由积",
       "群推送"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1299,7 +1344,7 @@
       "同伦提升",
       "离散纤维"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1430,12 +1475,17 @@
       "连接映射",
       "相对提升"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§4.2, Theorem 4.41 and relative homotopy lifting",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "may",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html",
+        "locator": "Fibrations and the long exact sequence"
       }
     ],
     "related": [
@@ -1497,12 +1547,17 @@
       "阿贝尔化",
       "球面同调"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 4.2: The Hurewicz theorem",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "miller-serre",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+        "locator": "Chapter 4，相对谱序列"
       }
     ],
     "related": [
@@ -1532,7 +1587,7 @@
       "CW复形",
       "胞腔逼近"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",

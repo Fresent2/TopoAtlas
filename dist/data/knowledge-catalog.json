@@ -510,6 +510,268 @@
     "formalMappings": []
   },
   {
+    "id": "FND-017",
+    "module": "foundations",
+    "title": "重心细分、锥算子与网格大小",
+    "titleEn": "Barycentric subdivision and the mesh lemma",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 2,
+    "order": 17,
+    "summary": "一个奇异单形可以反复细分到任意细。锥算子使这个几何过程同时成为保持同调的链映射。",
+    "prerequisites": [
+      "FND-005",
+      "FND-008",
+      "FND-003"
+    ],
+    "related": [],
+    "tags": [
+      "重心细分",
+      "链同伦",
+      "切除"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, Excision Theorem and barycentric subdivision"
+      },
+      {
+        "id": "munkres",
+        "url": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549",
+        "locator": "Simplicial chains and barycentric subdivision"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-018",
+    "module": "foundations",
+    "title": "张量链的翻转为什么带符号",
+    "titleEn": "The chain twist and the Koszul sign",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 2,
+    "order": 18,
+    "summary": "从两边的微分逐项推出齐次张量翻转的符号，再检验翻转两次回到原链。",
+    "prerequisites": [
+      "FND-012",
+      "FND-002"
+    ],
+    "related": [],
+    "tags": [
+      "Koszul符号",
+      "张量积",
+      "链映射"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.B, tensor products of chain complexes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-019",
+    "module": "foundations",
+    "title": "零同调的自由商表示",
+    "titleEn": "A free presentation of zeroth homology",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 2,
+    "order": 19,
+    "summary": "把奇异一点链的边界写成端点差，可直接给出零次同调与道路分支自由阿贝尔群的一对逆映射。",
+    "prerequisites": [
+      "FND-015",
+      "HOM-004"
+    ],
+    "related": [],
+    "tags": [
+      "自由阿贝尔群",
+      "有限支撑",
+      "道路分支"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, ordinary H₀ and path components"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-020",
+    "module": "foundations",
+    "title": "五引理中两次追图的作用",
+    "titleEn": "Two diagram chases for the five lemma",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 2,
+    "order": 20,
+    "summary": "逐项给出正合交换图中间映射的原像和核，解释模型比较怎样从局部同构传递到全局。",
+    "prerequisites": [
+      "FND-004",
+      "FND-010"
+    ],
+    "related": [],
+    "tags": [
+      "五引理",
+      "交换图",
+      "正合"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, Five-Lemma and exact sequences"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-021",
+    "module": "foundations",
+    "title": "同一个区间的三种链模型",
+    "titleEn": "Three chain models for one interval",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 2,
+    "order": 21,
+    "summary": "对区间的最小胞腔结构、一次细分和任意奇异单形逐层写出映射，检验模型比较保持端点和相对生成元。",
+    "prerequisites": [
+      "FND-001",
+      "HOM-021",
+      "HOM-022"
+    ],
+    "related": [],
+    "tags": [
+      "区间",
+      "模型比较",
+      "教学实验"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1–2.2, simplicial, singular and cellular chains"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-022",
+    "module": "foundations",
+    "title": "从同调关系到同调公理",
+    "titleEn": "From homology relations to homology axioms",
+    "kind": "guide",
+    "proofLevel": "overview",
+    "level": 2,
+    "order": 22,
+    "summary": "为什么 Betti 数不能识别一切？从整数关系的挠元出发，再看正合、切除和维数公理如何决定胞腔计算。",
+    "prerequisites": [
+      "FND-001",
+      "HOM-009",
+      "HOM-010"
+    ],
+    "related": [],
+    "tags": [
+      "数学史",
+      "同调公理",
+      "Betti 数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§§2.1, 2.3, axioms for homology"
+      },
+      {
+        "id": "poincare",
+        "url": "https://henripoincarepapers.univ-nantes.fr/en/bibliohp/ajax.php?bibkey=hp1895ep",
+        "locator": "Analysis Situs, 1895"
+      },
+      {
+        "id": "eilenberg-steenrod",
+        "url": "https://press.princeton.edu/books/hardcover/9780691653297/foundations-of-algebraic-topology",
+        "locator": "Chapter I, axioms of a homology theory"
+      },
+      {
+        "id": "weibel",
+        "url": "https://www.cambridge.org/core/books/an-introduction-to-homological-algebra/AAA3F16482097015CD12D4376D505282",
+        "locator": "Chapter 1, chain complexes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-023",
+    "module": "foundations",
+    "title": "从圆盘的一条收缩读出三种零次群",
+    "titleEn": "A disk, its boundary, and three degree-zero groups",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 2,
+    "order": 23,
+    "summary": "同一个闭圆盘同时出现一个整数群和两个零群。显式收缩、增广与相对商说明它们各自测量什么。",
+    "prerequisites": [
+      "FND-019",
+      "HOM-020",
+      "HOM-023"
+    ],
+    "related": [],
+    "tags": [
+      "圆盘",
+      "约化同调",
+      "相对群"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1，约化同调与空间对；§2.2，球面计算"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "FND-024",
+    "module": "foundations",
+    "title": "从一张证明草稿到 Lean 的内核证据",
+    "titleEn": "Reading an elaborated mathematical proof",
+    "kind": "guide",
+    "proofLevel": "overview",
+    "level": 2,
+    "order": 24,
+    "summary": "沿一条实际帽积等式，比较纸面证明、机器中的对象、有限证书和库定理，解释怎样自己判断一条形式化证明的边界。",
+    "prerequisites": [
+      "FND-003",
+      "COH-020",
+      "DUA-016"
+    ],
+    "related": [],
+    "tags": [
+      "形式化数学",
+      "证明依赖",
+      "验证"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1 与 §3.3，链比较和对偶所处的数学层级"
+      },
+      {
+        "id": "lean-proof-validation",
+        "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+        "locator": "内核检查与依赖的公理"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
     "id": "HOM-001",
     "module": "homology",
     "title": "循环、边界与同调群",
@@ -836,12 +1098,17 @@
       "重心细分",
       "局部化"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§2.1, Theorem 2.20 and Proposition 2.21 (excision and small chains)",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "eilenberg-steenrod",
+        "url": "https://press.princeton.edu/books/hardcover/9780691653297/foundations-of-algebraic-topology",
+        "locator": "Excision axiom and its consequences"
       }
     ],
     "related": [
@@ -902,7 +1169,7 @@
       "骨架",
       "关联数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1060,7 +1327,7 @@
     "module": "homology",
     "title": "单纯、胞腔与奇异同调如何比较",
     "titleEn": "Comparing homology models",
-    "kind": "guide",
+    "kind": "theorem",
     "level": 2,
     "order": 17,
     "summary": "区分标准不变量与计算模型，避免把相同符号误当作相同定义。",
@@ -1074,12 +1341,17 @@
       "自然同构",
       "形式化对应"
     ],
-    "proofLevel": "overview",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§2.1, Theorem 2.27 (Δ-complex comparison); §2.2, Theorem 2.35 (cellular comparison)",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "spanier",
+        "url": "https://link.springer.com/book/10.1007/978-1-4684-9322-1",
+        "locator": "Singular homology and homology of polyhedra"
       }
     ],
     "related": [
@@ -1120,6 +1392,184 @@
     "related": [
       "HTP-005",
       "CHR-013"
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-019",
+    "module": "homology",
+    "title": "小链定理与切除的商复形",
+    "titleEn": "Small chains and the excision quotient",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 19,
+    "summary": "在开覆盖下用小单形生成子复形，分别构造循环的细分代表与小边界的原像，再在商复形中实施切除。",
+    "prerequisites": [
+      "FND-017",
+      "HOM-007"
+    ],
+    "related": [],
+    "tags": [
+      "切除",
+      "重心细分",
+      "商复形"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, Excision Theorem and small chains"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-020",
+    "module": "homology",
+    "title": "球面与圆盘对的整数相对生成元",
+    "titleEn": "The relative generator of a disk",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 20,
+    "summary": "从两个锥覆盖算出球面的约化同调，再追踪圆盘对连接映射中的生成元，包括零维球面。",
+    "prerequisites": [
+      "HOM-008",
+      "HOM-011",
+      "FND-014"
+    ],
+    "related": [],
+    "tags": [
+      "球面",
+      "定向",
+      "相对同调"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, homology of spheres and the long exact sequence of a pair"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-021",
+    "module": "homology",
+    "title": "胞腔边界从骨架正合列读出",
+    "titleEn": "Reading cellular boundaries from the skeletal filtration",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 21,
+    "summary": "逐个比较骨架对的相对群，把胞腔循环与奇异循环的像识别，并精确指出附着映射的度数在哪里出现。",
+    "prerequisites": [
+      "HOM-020",
+      "HOM-009",
+      "FND-011"
+    ],
+    "related": [],
+    "tags": [
+      "胞腔链",
+      "骨架",
+      "附着度数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.2, Cellular Homology"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-022",
+    "module": "homology",
+    "title": "道路端点与同伦映射在零同调上的作用",
+    "titleEn": "Endpoints, homotopies and H zero",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 22,
+    "summary": "用每个点扫出的道路写出端点差，从生成元得到任意空间上同伦映射诱导同一零次同调映射。",
+    "prerequisites": [
+      "FND-019",
+      "HOM-002"
+    ],
+    "related": [],
+    "tags": [
+      "奇异零同调",
+      "同伦",
+      "自然性"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, induced maps and homotopy invariance"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-023",
+    "module": "homology",
+    "title": "可缩空间在正次数的奇异同调",
+    "titleEn": "Positive singular homology of a contractible space",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 23,
+    "summary": "把收缩同伦变成一对互逆的奇异同调映射，再从一点的完整奇异链微分读出任意次数的结果。",
+    "prerequisites": [
+      "HOM-005",
+      "HOM-006",
+      "FND-013"
+    ],
+    "related": [],
+    "tags": [
+      "可缩空间",
+      "链同伦",
+      "点"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, homotopy invariance and contractible spaces"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HOM-024",
+    "module": "homology",
+    "title": "属二闭曲面的胞腔、杯积与交叉数",
+    "titleEn": "Cells and intersection on a genus-two surface",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 24,
+    "summary": "同一八边形给出一个非交换基本群、四个自由的一次同调生成元和两个相互独立的辛交叉块。",
+    "prerequisites": [
+      "HOM-012",
+      "HTP-006",
+      "DUA-007"
+    ],
+    "related": [],
+    "tags": [
+      "闭可定向曲面",
+      "交叉数",
+      "基本群"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.2，曲面胞腔同调；§3.2，闭可定向曲面的杯积；§3.3，交叉配对"
+      }
     ],
     "formalMappings": []
   },
@@ -1378,7 +1828,7 @@
       "符号",
       "2阶挠元"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1497,6 +1947,11 @@
         "id": "bott-tu",
         "locator": "Chapter II: The Čech-de Rham Complex",
         "url": "https://link.springer.com/book/10.1007/978-1-4757-3951-0"
+      },
+      {
+        "id": "cech",
+        "url": "https://doi.org/10.4064/fm-19-1-149-183",
+        "locator": "1932 paper on general homology via covers"
       }
     ],
     "related": [
@@ -1524,7 +1979,7 @@
       "Tor",
       "乘积空间"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1686,6 +2141,11 @@
         "id": "guillemin-forms",
         "locator": "Course text: differential forms, Stokes theorem, de Rham theory",
         "url": "https://math.mit.edu/classes/18.952/2014SP/index.html"
+      },
+      {
+        "id": "derham",
+        "url": "https://www.numdam.org/item/THESE_1931__129__1_0/",
+        "locator": "Thèse, 1931"
       }
     ],
     "related": [
@@ -1731,6 +2191,331 @@
       "HOM-017",
       "DUA-010",
       "FND-016"
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-018",
+    "module": "cohomology",
+    "title": "有序单形怎样映入真实奇异上链理论",
+    "titleEn": "From affine simplices to singular cochains",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 18,
+    "summary": "由几何实现中的仿射参数单形构造链映射和反向上链映射，直接验证它逐代表元保持杯积。",
+    "prerequisites": [
+      "HOM-017",
+      "COH-004",
+      "FND-006"
+    ],
+    "related": [],
+    "tags": [
+      "仿射单形",
+      "比较",
+      "杯积"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, simplicial and singular homology"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2, cup product"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-019",
+    "module": "cohomology",
+    "title": "有限支撑的分次直和上同调环",
+    "titleEn": "The finite-support total cohomology ring",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 19,
+    "summary": "把各次上同调中的杯积延拓到有限支撑直和，证明环公理，写清齐次交换律、单位与拉回的定义域。",
+    "prerequisites": [
+      "COH-006",
+      "COH-007",
+      "COH-008",
+      "FND-018"
+    ],
+    "related": [],
+    "tags": [
+      "分次直和",
+      "双线性",
+      "逆变"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2, the cohomology ring"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-020",
+    "module": "cohomology",
+    "title": "折叠顶点时标准化链映射的证明",
+    "titleEn": "Normalized chains under vertex collapse",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 20,
+    "summary": "对弱保序顶点映射把重复像单形送到零，通过邻位抵消证明所得映射与边界及杯积相容。",
+    "prerequisites": [
+      "FND-008",
+      "COH-004"
+    ],
+    "related": [],
+    "tags": [
+      "退化",
+      "单纯映射",
+      "自然性"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, simplicial chain maps"
+      },
+      {
+        "id": "miller-at",
+        "url": "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/",
+        "locator": "lectures on simplicial chains"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-021",
+    "module": "cohomology",
+    "title": "两份二挠如何产生额外的乘积空间同调",
+    "titleEn": "A Tor class in a tensor product",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 21,
+    "summary": "在两个 Moore 空间的张量胞腔链中直接求核与像，展示次数移动和二挠项的实际生成元。",
+    "prerequisites": [
+      "FND-012",
+      "COH-012",
+      "HOM-012"
+    ],
+    "related": [],
+    "tags": [
+      "Tor",
+      "Künneth",
+      "挠元"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.B, algebraic Künneth formula"
+      },
+      {
+        "id": "weibel",
+        "url": "https://www.cambridge.org/core/books/an-introduction-to-homological-algebra/AAA3F16482097015CD12D4376D505282",
+        "locator": "Chapter 3, Tor and Ext"
+      },
+      {
+        "id": "kunneth",
+        "url": "https://doi.org/10.1007/BF01456242",
+        "locator": "Betti numbers of products, 1923"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-022",
+    "module": "cohomology",
+    "title": "Klein 瓶的 Bockstein 和两种系数",
+    "titleEn": "The Bockstein of the Klein bottle",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 22,
+    "summary": "从一张二胞腔的附着词得到上边界矩阵，并把一个模二一次生成元提升到整数链上计算其 Bockstein。",
+    "prerequisites": [
+      "COH-015",
+      "HOM-015",
+      "FND-004"
+    ],
+    "related": [],
+    "tags": [
+      "Klein瓶",
+      "连接同态",
+      "二挠"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.E, Bockstein homomorphisms"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.2, closed surfaces"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-023",
+    "module": "cohomology",
+    "title": "复射影平面中超平面类的平方",
+    "titleEn": "Squaring the hyperplane class on CP two",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 23,
+    "summary": "以两个不同复射影直线相交一次，确定四维顶次杯积的整数系数，并沿 Hopf 线丛追踪生成元符号。",
+    "prerequisites": [
+      "COH-014",
+      "CHR-020",
+      "DUA-004"
+    ],
+    "related": [],
+    "tags": [
+      "复射影空间",
+      "第一Chern类",
+      "交数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2–3.3, projective spaces and intersections"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§14, Chern classes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-024",
+    "module": "cohomology",
+    "title": "为什么上同调要记住乘法",
+    "titleEn": "Why the cohomology product carries information",
+    "kind": "guide",
+    "proofLevel": "overview",
+    "level": 3,
+    "order": 24,
+    "summary": "从两个加法群相同的空间开始，追踪能区分它们的第一个乘法，以及杯积交换所需要的链同伦。",
+    "prerequisites": [
+      "COH-008",
+      "COH-009"
+    ],
+    "related": [],
+    "tags": [
+      "数学史",
+      "杯积",
+      "上同调运算"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2, cup products and examples"
+      },
+      {
+        "id": "steenrod",
+        "url": "https://doi.org/10.2307/1969172",
+        "locator": "Products of Cocycles and Extensions of Mappings, 1947"
+      },
+      {
+        "id": "eilenberg-zilber",
+        "url": "https://www.maths.ed.ac.uk/~v1ranick/papers/eilenzilb2.pdf",
+        "locator": "On Products of Complexes, 1953"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-025",
+    "module": "cohomology",
+    "title": "乘积空间的奇异链为何等价于张量积",
+    "titleEn": "Acyclic models for the product comparison",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 25,
+    "summary": "在标准单形以及两个标准单形的乘积上逐维解边界方程，构造乘积链比较并证明复合链同伦于恒等。",
+    "prerequisites": [
+      "FND-018",
+      "FND-003",
+      "HOM-005"
+    ],
+    "related": [],
+    "tags": [
+      "模型比较",
+      "链同伦",
+      "Eilenberg–Zilber"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.B, the cross product"
+      },
+      {
+        "id": "miller-at",
+        "url": "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/",
+        "locator": "lectures on the Eilenberg–Zilber theorem"
+      },
+      {
+        "id": "eilenberg-zilber",
+        "url": "https://www.maths.ed.ac.uk/~v1ranick/papers/eilenzilb2.pdf",
+        "locator": "On Products of Complexes, 1953, comparison by acyclic models"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "COH-026",
+    "module": "cohomology",
+    "title": "同一个实射影空间的三种系数读法",
+    "titleEn": "Three coefficient systems on real projective space",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 26,
+    "summary": "在实射影四维空间上同时计算整数上同调、模二上同调环与扭系数同调，逐个追踪二挠和不可定向性的来源。",
+    "prerequisites": [
+      "HOM-015",
+      "COH-013",
+      "DUA-014",
+      "CHR-007"
+    ],
+    "related": [],
+    "tags": [
+      "实射影空间",
+      "局部系数",
+      "Bockstein"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.2，实射影空间胞腔；§3.2，射影空间上同调环；§3.3，定向局部系统"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§3，射影空间切丛"
+      }
     ],
     "formalMappings": []
   },
@@ -1918,7 +2703,7 @@
       "自由积",
       "群推送"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1983,7 +2768,7 @@
       "同伦提升",
       "离散纤维"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -2114,12 +2899,17 @@
       "连接映射",
       "相对提升"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§4.2, Theorem 4.41 and relative homotopy lifting",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "may",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html",
+        "locator": "Fibrations and the long exact sequence"
       }
     ],
     "related": [
@@ -2181,12 +2971,17 @@
       "阿贝尔化",
       "球面同调"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 4.2: The Hurewicz theorem",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "miller-serre",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+        "locator": "Chapter 4，相对谱序列"
       }
     ],
     "related": [
@@ -2216,7 +3011,7 @@
       "CW复形",
       "胞腔逼近"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -2262,6 +3057,210 @@
     "formalMappings": []
   },
   {
+    "id": "HTP-017",
+    "module": "homotopy",
+    "title": "一次 Hurewicz 映射的显式逆",
+    "titleEn": "The explicit inverse to the first Hurewicz isomorphism",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 17,
+    "summary": "为每个点选通向它的道路，把单形改写成有基闭路，在三角形边界和任意一次循环上分别检验两次复合。",
+    "prerequisites": [
+      "HTP-003",
+      "HOM-001",
+      "HOM-004"
+    ],
+    "related": [],
+    "tags": [
+      "基本群",
+      "阿贝尔化",
+      "道路"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.A, the Hurewicz map in degree one"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HTP-018",
+    "module": "homotopy",
+    "title": "用方块的两个方向实现互换律",
+    "titleEn": "Interchange on based cubical maps",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 18,
+    "summary": "把立方体切成四块，逐分支验证两种拼接顺序给出同一代表，再在相对边界同伦类上推得交换性。",
+    "prerequisites": [
+      "HTP-009",
+      "HTP-010"
+    ],
+    "related": [],
+    "tags": [
+      "高阶同伦群",
+      "拼接",
+      "互换律"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§4.1, higher homotopy groups and cube concatenations"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HTP-019",
+    "module": "homotopy",
+    "title": "覆盖为什么保持二次及以上同伦群",
+    "titleEn": "Lifting higher homotopy groups along a covering",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 19,
+    "summary": "利用球面和带参数球面的单连通性分别提升代表与同伦，证明带基覆盖在所有高阶同伦群上诱导同构。",
+    "prerequisites": [
+      "HTP-008",
+      "HTP-009",
+      "HTP-005"
+    ],
+    "related": [],
+    "tags": [
+      "覆盖",
+      "提升",
+      "基点"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§1.3 and §4.1, lifting criterion and covering spaces"
+      },
+      {
+        "id": "tom-dieck",
+        "url": "https://ems.press/books/etb/57/contents",
+        "locator": "Chapters 3 and 6, covering spaces and homotopy groups"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HTP-020",
+    "module": "homotopy",
+    "title": "Hopf 纤维化中的边界映射",
+    "titleEn": "The boundary map for the Hopf fibration",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 20,
+    "summary": "沿两个半球选择 Hopf 丛的单位截面，在赤道直接算出它们的相位差，并用长正合列解释两个同伦群。",
+    "prerequisites": [
+      "HTP-012",
+      "HTP-013",
+      "CHR-002"
+    ],
+    "related": [],
+    "tags": [
+      "Hopf纤维化",
+      "绕数",
+      "复线丛"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§4.2, fiber bundles and the long exact sequence"
+      },
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.1, the canonical complex line bundle"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HTP-021",
+    "module": "homotopy",
+    "title": "Hurewicz 与 Whitehead 如何比较两种不变量",
+    "titleEn": "The Hurewicz and Whitehead comparisons",
+    "kind": "guide",
+    "proofLevel": "overview",
+    "level": 3,
+    "order": 21,
+    "summary": "一条是把球面映射送到同调类，另一条从映射对所有同伦群的作用判定同伦等价。圆周楔和说明了两者的边界。",
+    "prerequisites": [
+      "HTP-014",
+      "HTP-015",
+      "HTP-017"
+    ],
+    "related": [],
+    "tags": [
+      "数学史",
+      "同伦群",
+      "同调群"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§§4.1–4.2, Whitehead and Hurewicz theorems"
+      },
+      {
+        "id": "hurewicz",
+        "url": "https://ncatlab.org/nlab/files/Hurewicz-BeitraegeI.pdf",
+        "locator": "Part I, higher homotopy groups"
+      },
+      {
+        "id": "hurewicz-ii",
+        "url": "https://ncatlab.org/nlab/files/Hurewicz-BeitraegeII.pdf",
+        "locator": "Part II, homotopy and homology groups"
+      },
+      {
+        "id": "whitehead",
+        "url": "https://doi.org/10.1090/S0002-9904-1949-09175-9",
+        "locator": "Combinatorial Homotopy I, 1949"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "HTP-022",
+    "module": "homotopy",
+    "title": "Klein 瓶的覆盖、群扩张与一次同调",
+    "titleEn": "The Klein bottle as an explicit covering quotient",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 22,
+    "summary": "从平面上的一对等距变换得到无限非交换的基本群，取交换化时才出现二挠。用双覆盖可直接看到取向如何丢失。",
+    "prerequisites": [
+      "HTP-008",
+      "HTP-017",
+      "COH-022"
+    ],
+    "related": [],
+    "tags": [
+      "Klein 瓶",
+      "普遍覆盖",
+      "交换化"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§1.2，曲面的表示；§1.3，覆盖与群作用；§2.2，胞腔边界"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
     "id": "CHR-001",
     "module": "characteristic",
     "title": "向量丛的局部与整体",
@@ -2285,6 +3284,11 @@
         "id": "hatcher-vb",
         "locator": "Section 1.1: Basic definitions and sections",
         "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+      },
+      {
+        "id": "steenrod-bundles",
+        "url": "https://doi.org/10.1515/9781400883875",
+        "locator": "Part I, the foundations of fibre bundles"
       }
     ],
     "related": [
@@ -2488,12 +3492,17 @@
       "模2",
       "障碍"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
         "locator": "Sections 3.1 and 3.3: Stiefel–Whitney classes",
         "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§§7–8，Thom 恒等式与 Whitney 公式"
       }
     ],
     "related": [
@@ -2523,7 +3532,7 @@
       "分割单位",
       "万有丛"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2557,7 +3566,7 @@
       "粘合绕数",
       "CP¹"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2591,7 +3600,7 @@
       "Whitney公式",
       "旗标丛"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2625,7 +3634,7 @@
       "局部系数",
       "定向"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2775,7 +3784,7 @@
       "非零截面",
       "四元数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2817,7 +3826,7 @@
       "复定向",
       "Thom归一化"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-vb",
@@ -2827,6 +3836,340 @@
     ],
     "related": [
       "CHR-014"
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-017",
+    "module": "characteristic",
+    "title": "从真实矩阵到定向障碍",
+    "titleEn": "An orientation cocycle from real transition matrices",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 17,
+    "summary": "从可逆实矩阵的行列式提取一位符号，证明在覆盖神经上闭合、换帧不改类，并构造能实现每种符号的实际矩阵。",
+    "prerequisites": [
+      "CHR-002",
+      "CHR-005",
+      "COH-011"
+    ],
+    "related": [],
+    "tags": [
+      "行列式",
+      "规范变换",
+      "定向"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.1, transition functions"
+      },
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§3.1, Stiefel–Whitney classes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-018",
+    "module": "characteristic",
+    "title": "从连续转移函数到覆盖神经",
+    "titleEn": "Sampling continuous transition data on the nerve",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 18,
+    "summary": "从开覆盖的真实交集建立神经，用介值定理消去采样点的选择，再在同一个三重交点证明上循环条件。",
+    "prerequisites": [
+      "CHR-017",
+      "CHR-001"
+    ],
+    "related": [],
+    "tags": [
+      "开覆盖",
+      "连通重叠",
+      "Čech上同调"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.1, local trivializations and gluing"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§4, Stiefel–Whitney classes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-019",
+    "module": "characteristic",
+    "title": "实线丛的张量积与第一示性类",
+    "titleEn": "Tensoring real line bundles adds first classes",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 19,
+    "summary": "在同一个覆盖上将线丛张量积的转移标量逐项相乘，推出第一定向类的可加性，并给出 Möbius 平方的显式截面。",
+    "prerequisites": [
+      "CHR-018",
+      "CHR-003"
+    ],
+    "related": [],
+    "tags": [
+      "实线丛",
+      "张量积",
+      "第一示性类"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.1, tensor product and transition functions"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§4, orientation character"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-020",
+    "module": "characteristic",
+    "title": "球面上线丛的接合度数",
+    "titleEn": "Clutching complex lines over the two-sphere",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 20,
+    "summary": "把线丛在两个圆盘上的平凡化粘合，证明同构类由赤道映射的绕数决定，并用零点障碍确定第一 Chern 数。",
+    "prerequisites": [
+      "CHR-009",
+      "HTP-005",
+      "HTP-020"
+    ],
+    "related": [],
+    "tags": [
+      "接合",
+      "Chern类",
+      "绕数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.2, clutching construction"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§14, complex line bundles"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-021",
+    "module": "characteristic",
+    "title": "复线实化的第一 Pontryagin 类",
+    "titleEn": "The first Pontryagin class of a realified line",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 21,
+    "summary": "把复结构的复线性延拓分解成正负两个特征空间，通过这个实际分裂计算第一 Pontryagin 类。",
+    "prerequisites": [
+      "CHR-014",
+      "CHR-010",
+      "CHR-020"
+    ],
+    "related": [],
+    "tags": [
+      "实化",
+      "复化",
+      "Pontryagin类"
+    ],
+    "sources": [
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§15, Pontrjagin classes"
+      },
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§3.2, Chern classes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-022",
+    "module": "characteristic",
+    "title": "平凡丛上的 Thom 同构与零截面",
+    "titleEn": "The Thom class of a product bundle",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 22,
+    "summary": "在乘积丛中以相对纤维生成元构造 Thom 类，利用自由纤维上链计算同构与零截面的拉回。",
+    "prerequisites": [
+      "CHR-011",
+      "COH-012",
+      "HOM-020"
+    ],
+    "related": [],
+    "tags": [
+      "Thom类",
+      "相对杯积",
+      "Euler类"
+    ],
+    "sources": [
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§9, the Thom isomorphism"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2, relative cross products"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-023",
+    "module": "characteristic",
+    "title": "实射影平面的三份符号信息",
+    "titleEn": "Three different invariants of the real projective plane",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 23,
+    "summary": "在同一个实射影平面上比较沿环的行列式、二胞腔附着的度数与模二生成元的平方，逐一核对其所在的群。",
+    "prerequisites": [
+      "CHR-007",
+      "COH-013",
+      "DUA-014"
+    ],
+    "related": [],
+    "tags": [
+      "实射影平面",
+      "定向",
+      "胞腔"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.2 and §3.2, real projective spaces"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§4, tangent bundles of projective spaces"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-024",
+    "module": "characteristic",
+    "title": "从方向场到 Thom 类",
+    "titleEn": "From tangent frames to Thom classes",
+    "kind": "guide",
+    "proofLevel": "overview",
+    "level": 3,
+    "order": 24,
+    "summary": "方向场问局部标架能否拼合，Thom 类把同一问题搬到纤维圆盘与边界球面的相对上同调中。",
+    "prerequisites": [
+      "CHR-007",
+      "CHR-011",
+      "CHR-016"
+    ],
+    "related": [],
+    "tags": [
+      "数学史",
+      "向量丛",
+      "示性类"
+    ],
+    "sources": [
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§§4, 9, 11, 14, characteristic and Thom classes"
+      },
+      {
+        "id": "stiefel",
+        "url": "https://www.e-periodica.ch/cntmng?pid=com-001%3A1935%3A8%3A%3A19",
+        "locator": "Original paper on independent tangent directions"
+      },
+      {
+        "id": "whitney",
+        "url": "https://doi.org/10.1073/pnas.21.7.464",
+        "locator": "Sphere-Spaces, 1935"
+      },
+      {
+        "id": "chern",
+        "url": "https://doi.org/10.2307/1969037",
+        "locator": "Characteristic Classes of Hermitian Manifolds, 1946"
+      },
+      {
+        "id": "thom",
+        "url": "https://www.numdam.org/articles/10.24033/asens.998/",
+        "locator": "Original paper, 1952"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "CHR-025",
+    "module": "characteristic",
+    "title": "从 Hopf 圆丛算出复射影平面的切丛类",
+    "titleEn": "From the Hopf bundle to the tangent classes of the projective plane",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 25,
+    "summary": "将一条直线作微小变化给出切丛的具体线性模型，由此算出两个 Chern 数和一个 Pontryagin 数，并以正向超平面交点核查归一化。",
+    "prerequisites": [
+      "HTP-020",
+      "COH-023",
+      "CHR-010",
+      "CHR-016"
+    ],
+    "related": [],
+    "tags": [
+      "复射影平面",
+      "切丛",
+      "Chern 数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§3.1，复示性类与分裂原理"
+      },
+      {
+        "id": "milnor-stasheff",
+        "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+        "locator": "§§14–15，Chern 类与 Pontryagin 类"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2，复射影空间上同调环"
+      }
     ],
     "formalMappings": []
   },
@@ -2918,12 +4261,17 @@
       "定向符号",
       "最高同调"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 3.3: Fundamental classes",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/AT3.27rev.pdf",
+        "locator": "§3.3, revised proof of Lemma 3.27, pp. 236–237"
       }
     ],
     "related": [
@@ -2970,7 +4318,7 @@
   {
     "id": "DUA-005",
     "module": "duality",
-    "title": "Poincaré 对偶：完整陈述与证明路线",
+    "title": "Poincaré 对偶：从局部定向到全局帽积",
     "titleEn": "Poincaré duality",
     "kind": "theorem",
     "level": 3,
@@ -2988,12 +4336,22 @@
       "Mayer–Vietoris",
       "局部到整体"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§3.3, compact supports, Lemma 3.36 and proof of Poincaré duality",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "bredon",
+        "url": "https://link.springer.com/book/10.1007/978-1-4757-6848-0",
+        "locator": "Chapter VI, products and duality"
+      },
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATcapprod.pdf",
+        "locator": "§3.3, compact supports and Lemma 3.36, pp. 246–248"
       }
     ],
     "related": [
@@ -3030,6 +4388,11 @@
         "id": "hatcher-at",
         "locator": "Section 3.3: Dual cell structures",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "munkres",
+        "url": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549",
+        "locator": "Dual blocks of a triangulation"
       }
     ],
     "related": [
@@ -3132,6 +4495,11 @@
         "id": "hatcher-at",
         "locator": "Sections 3.2–3.3: Surface cup products and intersections",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "lefschetz",
+        "url": "https://www.jstor.org/stable/1989171",
+        "locator": "Intersections and Transformations, 1926"
       }
     ],
     "related": [
@@ -3230,7 +4598,7 @@
       "边界方向",
       "圆环帽积"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -3265,12 +4633,22 @@
       "局部有限同调",
       "proper映射"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "Section 3.3: Compactly supported cohomology",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "bredon-sheaf",
+        "url": "https://doi.org/10.1007/978-1-4612-0647-7",
+        "locator": "第二版第五章，局部链与支撑"
+      },
+      {
+        "id": "goresky-sheaves",
+        "url": "https://arxiv.org/abs/2105.12045",
+        "locator": "§2.5，局部链层与同调流形"
       }
     ],
     "related": [
@@ -3299,7 +4677,7 @@
       "非定向流形",
       "整数系数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -3309,6 +4687,283 @@
     ],
     "related": [
       "CHR-004"
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-015",
+    "module": "duality",
+    "title": "从十八个三角面重建九个顶点的链接",
+    "titleEn": "Reconstructing nine vertex links from eighteen facets",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 15,
+    "summary": "把每个顶点周围的相对边按实际顶点编号排成六边形，逐项解释局部曲面条件以及周期方格的全局识别。",
+    "prerequisites": [
+      "FND-006",
+      "COH-017",
+      "DUA-006"
+    ],
+    "related": [],
+    "tags": [
+      "顶点链接",
+      "组合曲面",
+      "周期方格"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§2.1, simplicial complexes and triangulated surfaces"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-016",
+    "module": "duality",
+    "title": "重心旗标上的对偶边界",
+    "titleEn": "Dual boundaries on barycentric flags",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 16,
+    "summary": "从顶点、边、面的真实包含关系构造重心旗标，逐类抵消内边，证明两个反向次数的链恒等式。",
+    "prerequisites": [
+      "DUA-006",
+      "DUA-007",
+      "FND-008"
+    ],
+    "related": [],
+    "tags": [
+      "旗标",
+      "重心细分",
+      "对偶胞腔"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.3, dual cell structures on manifolds"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-017",
+    "module": "duality",
+    "title": "闭三角曲面的模二基本循环",
+    "titleEn": "The mod-two fundamental cycle of a triangulated surface",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 17,
+    "summary": "用每条边的两个邻面证明所有顶维面之和为循环，再以邻面的系数传播证明闭连通曲面的唯一模二基本类。",
+    "prerequisites": [
+      "DUA-015",
+      "HOM-001",
+      "DUA-001"
+    ],
+    "related": [],
+    "tags": [
+      "基本类",
+      "局部同调",
+      "无定向系数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.3, fundamental classes"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-018",
+    "module": "duality",
+    "title": "环面的帽积矩阵与杯积迹",
+    "titleEn": "Capping the torus fundamental class",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 18,
+    "summary": "通过对偶基的逐项评价识别两个一次类经帽积后的循环，并对比整系数与模二的配对矩阵。",
+    "prerequisites": [
+      "DUA-004",
+      "DUA-017",
+      "COH-017"
+    ],
+    "related": [],
+    "tags": [
+      "环面",
+      "帽积",
+      "交叉配对"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2–3.3, cup and cap products"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-019",
+    "module": "duality",
+    "title": "Möbius 带的相对类与定向局部系统",
+    "titleEn": "Relative classes of the Möbius band",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 19,
+    "summary": "从边界绕核心圆两周算出整系数相对群，再用模二与定向局部系统辨别基本类所需的系数。",
+    "prerequisites": [
+      "DUA-012",
+      "DUA-014",
+      "CHR-006"
+    ],
+    "related": [],
+    "tags": [
+      "Möbius带",
+      "边界",
+      "扭系数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.3, manifolds with boundary and local coefficients"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-020",
+    "module": "duality",
+    "title": "穿孔欧氏空间的紧支撑上同调",
+    "titleEn": "Compact supports on punctured Euclidean space",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 20,
+    "summary": "用共尾紧环带的相对长正合列，直接算出非紧空间的紧支撑群，并用几何循环检验次数反转。",
+    "prerequisites": [
+      "DUA-013",
+      "HOM-020"
+    ],
+    "related": [],
+    "tags": [
+      "非紧流形",
+      "紧支撑",
+      "一点紧化"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.3, compact supports and duality"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-021",
+    "module": "duality",
+    "title": "同一个帽积，三种次数的线性同构",
+    "titleEn": "Cap on the nine-vertex surface in all degrees",
+    "kind": "theorem",
+    "proofLevel": "complete",
+    "level": 3,
+    "order": 21,
+    "summary": "在九点周期面表上分别计算帽积与对偶块的末顶点投影，逐面比较两者，并用可重算的逆链映射证明全部三个次数上的同构。",
+    "prerequisites": [
+      "DUA-015",
+      "DUA-016",
+      "DUA-017",
+      "DUA-018"
+    ],
+    "related": [],
+    "tags": [
+      "帽积",
+      "末顶点映射",
+      "曲面对偶"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.3, simplicial cap product and dual cells"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-022",
+    "module": "duality",
+    "title": "边界圆绕两周：Möbius 带的两套对偶",
+    "titleEn": "A boundary circle of degree two and duality on the Möbius band",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 22,
+    "summary": "边界圆绕核心圆两周。这一个整数同时解释普通相对同调中的二挠、扭系数基本类以及模二下的变化。",
+    "prerequisites": [
+      "DUA-012",
+      "DUA-014",
+      "CHR-019",
+      "HTP-017"
+    ],
+    "related": [],
+    "tags": [
+      "Möbius 带",
+      "边界",
+      "扭系数"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§§2.1、3.3，空间对、定向与边界对偶"
+      },
+      {
+        "id": "hatcher-vb",
+        "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+        "locator": "§1.1，Möbius 实线丛"
+      }
+    ],
+    "formalMappings": []
+  },
+  {
+    "id": "DUA-023",
+    "module": "duality",
+    "title": "九顶点环面的整系数绕行上链",
+    "titleEn": "Integral winding cochains on the nine-vertex torus",
+    "kind": "example",
+    "proofLevel": "worked-example",
+    "level": 3,
+    "order": 23,
+    "summary": "在与模二模型相同的十八个面上用整数做一次计算。两个有向绕行上链的杯积在基本类上分别取正一与负一。",
+    "prerequisites": [
+      "DUA-015",
+      "DUA-017",
+      "COH-008",
+      "DUA-018"
+    ],
+    "related": [],
+    "tags": [
+      "整数符号",
+      "周期方格",
+      "杯积"
+    ],
+    "sources": [
+      {
+        "id": "hatcher-at",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+        "locator": "§3.2，单纯杯积与环面；§3.3，有向曲面交叉形式"
+      }
     ],
     "formalMappings": []
   }

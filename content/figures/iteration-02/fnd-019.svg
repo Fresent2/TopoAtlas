@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">端点差只在同一条道路分支中消失</title><desc id="desc">两条不相连的路径分支各给一个零次基元，同一分支内两端点之差是路径的边界。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">端点差只在同一条道路分支中消失</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M75 181 Q132 84 230 182 T329 170" stroke="#26766e" stroke-width="5" fill="none"/>
+<path d="M410 180 Q473 113 543 168 T672 137" stroke="#ab562c" stroke-width="5" fill="none"/>
+<circle cx="75.00" cy="181.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="75.00" y="208.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">x</text>
+<circle cx="230.00" cy="182.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="230.00" y="209.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">y</text>
+<circle cx="410.00" cy="180.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="410.00" y="207.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">z</text>
+<circle cx="672.00" cy="137.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="672.00" y="164.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">w</text>
+<text x="201.00" y="251.00" font-size="19" text-anchor="middle" fill="#19393e" font-weight="450">[x] = [y]</text>
+<text x="535.00" y="251.00" font-size="19" text-anchor="middle" fill="#19393e" font-weight="450">[z] = [w]</text></g></svg>

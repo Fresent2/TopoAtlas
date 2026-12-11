@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">区间细分及其链同伦逆</title><desc id="desc">区间上方的一条边在下方分成两边，折叠左半段时中点扫出路径 e₀。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">区间细分及其链同伦逆</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M110.00,105.00 L619.00,105.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="110.00" cy="105.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="110.00" y="92.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">u</text>
+<circle cx="625.00" cy="105.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="625.00" y="92.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">v</text>
+<path d="M110.00,215.00 L361.00,215.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M367.00,215.00 L619.00,215.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="110.00" cy="215.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="110.00" y="202.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">u</text>
+<circle cx="367.00" cy="215.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="367.00" y="202.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">m</text>
+<circle cx="625.00" cy="215.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="625.00" y="202.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">v</text>
+<path d="M367.00,205.00 L116.00,115.00" fill="none" stroke="#ab562c" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="5 6"/>
+<text x="256.00" y="179.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">r(m) = u</text>
+<text x="367.00" y="265.00" font-size="20" text-anchor="middle" fill="#19393e" font-weight="450">S(e) = e₀ + e₁</text></g></svg>

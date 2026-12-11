@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">两条射影直线的横截交点</title><desc id="desc">在复射影平面中，方程 z₀=0 与 z₁=0 定义的两条超平面相交于 [0:0:1]；复坐标的局部交数为正一。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">两条射影直线的横截交点</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="69.00,228.00 239.00,112.00 320.00,144.00 147.00,258.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<polygon points="104.00,129.00 182.00,102.00 303.00,223.00 221.00,251.00" fill="#fae9d9" fill-opacity="0.85" stroke="#ab562c" stroke-width="2"/>
+<circle cx="197.00" cy="181.00" r="7" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="374.00" y="135.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">z₀ = z₁ = 0</text>
+<text x="374.00" y="161.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">在仿射图 z₂ ≠ 0 内横截相交。</text>
+<text x="374.00" y="187.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">⟨h², [ℂP²]⟩ = +1</text></g></svg>

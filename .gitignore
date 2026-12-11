@@ -1,0 +1,6 @@
+.lake/
+__pycache__/
+node_modules/
+.local/
+.build-stage/
+.dist-previous/

@@ -4,19 +4,43 @@
     {
       "path": "index.html",
       "status": 200,
-      "bytes": 1391,
+      "bytes": 1556,
       "type": "text/html; charset=utf-8"
     },
     {
       "path": "assets/app.js",
       "status": 200,
-      "bytes": 82433,
+      "bytes": 95582,
       "type": "text/javascript; charset=utf-8"
     },
     {
       "path": "assets/core.js",
       "status": 200,
-      "bytes": 7055,
+      "bytes": 7558,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/torus.js",
+      "status": 200,
+      "bytes": 26393,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/torus-webgl.js",
+      "status": 200,
+      "bytes": 12665,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "vendor/three/three.min.js",
+      "status": 200,
+      "bytes": 487681,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/acceptance.js",
+      "status": 200,
+      "bytes": 6099,
       "type": "text/javascript; charset=utf-8"
     },
     {
@@ -28,25 +52,55 @@
     {
       "path": "data/atlas.js",
       "status": 200,
-      "bytes": 15552755,
+      "bytes": 26499392,
       "type": "text/javascript; charset=utf-8"
     },
     {
       "path": "reading.html",
       "status": 200,
-      "bytes": 7903348,
+      "bytes": 10778570,
       "type": "text/html; charset=utf-8"
     },
     {
-      "path": "figures/cohomology/nine-vertex-torus.svg",
+      "path": "evidence/acceptance-catalog.json",
       "status": 200,
-      "bytes": 43019,
+      "bytes": 327160,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "path": "figures/iteration-02/dua-023.svg",
+      "status": 200,
+      "bytes": 2988,
       "type": "image/svg+xml"
     },
     {
-      "path": "sources/lean/TopoAtlas/Cohomology/TorusCohomology.lean",
+      "path": "sources/DUA-021.md",
       "status": 200,
-      "bytes": 7549,
+      "bytes": 6678,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "sources/lean/TopoAtlas/Homology/PrismGeometry.lean",
+      "status": 200,
+      "bytes": 10603,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "sources/lean/TopoAtlas/Duality/CapEndpoints.lean",
+      "status": 200,
+      "bytes": 5989,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "sources/lean/TopoAtlas/Duality/IntegralCap.lean",
+      "status": 200,
+      "bytes": 7355,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "sources/lean/TopoAtlas/Duality/IntegralFlags.lean",
+      "status": 200,
+      "bytes": 2270,
       "type": "text/plain; charset=utf-8"
     }
   ]

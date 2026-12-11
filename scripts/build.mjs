@@ -64,7 +64,8 @@ if (mathErrors.length && !partial) {
     `${mathErrors.length} invalid formulas; see reports/math-errors.json`,
   );
 }
-if (fs.existsSync(out)) fs.rmSync(out, { recursive: true });
+const cleanupOptions = { recursive: true, maxRetries: 8, retryDelay: 150 };
+if (fs.existsSync(out)) fs.rmSync(out, cleanupOptions);
 for (const p of [
   "assets",
   "data",
@@ -85,6 +86,9 @@ cp("src/index.html", "index.html");
 cp("src/app.js", "assets/app.js");
 cp("src/core.js", "assets/core.js");
 cp("src/torus.js", "assets/torus.js");
+cp("src/torus-webgl.js", "assets/torus-webgl.js");
+cp("vendor/three", "vendor/three");
+cp("src/acceptance.js", "assets/acceptance.js");
 cp("src/style.css", "assets/style.css");
 cp("public/favicon.svg", "assets/favicon.svg");
 cp("vendor/katex/dist/katex.min.css", "vendor/katex/katex.min.css");
@@ -114,6 +118,16 @@ const leanAudit = readOptional(
   readOptional("reports/lean-verification.json", {}),
 );
 const leanTrails = readOptional("reports/lean-core-trails.json", []);
+const acceptanceRows = readJson("reports/acceptance-catalog.json");
+const acceptance = {
+  summary: readJson("reports/acceptance-summary.json"),
+  candidates: acceptanceRows.map(({statements, compilation, sources, ...row}) => ({
+    ...row, declarations: statements.map(d => d.declaration),
+  })),
+  closures: readJson("reports/core-dependency-closures.json"),
+};
+if (acceptance.summary.audit_finished_at !== leanAudit.finished_at || acceptance.summary.knowledge_entries !== compiled.length)
+  throw Error("Acceptance register is stale. Run python scripts/acceptance.py after auditing Lean.");
 const evidence = inspectLeanEvidence(
   ROOT,
   leanCatalog,
@@ -197,11 +211,13 @@ const contentHash = hash(
     modules,
     pathways,
     references: refs,
+    graph,
+    candidatePlan: readJson("content/acceptance-plan.json"),
   }),
 );
 const build = {
-  version: "0.1.0",
-  iteration: "01",
+  version: "0.2.0",
+  iteration: "02",
   generatedAt: new Date().toISOString(),
   contentHash,
   partial,
@@ -221,6 +237,7 @@ const data = {
   entries: compiled,
   graph,
   references: refs,
+  acceptance,
   lean: {
     catalog: leanCatalog,
     graph: leanGraph,
@@ -308,23 +325,33 @@ fs.writeFileSync(path.join(out, "guide.html"), guide.html);
 fs.mkdirSync(path.join(out, "docs"), { recursive: true });
 for (const [source, target] of GUIDE_DOCUMENTS) cp(source, target);
 fs.writeFileSync(
-  path.join(ROOT, "reports/build-report.json"),
-  JSON.stringify(report, null, 2),
-);
-fs.writeFileSync(
   path.join(out, "evidence/build-report.json"),
   JSON.stringify(report, null, 2),
 );
+// Windows can briefly hold a directory while the running site serves a file.
+async function renameOutput(source, destination) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await fs.promises.rename(source, destination);
+      return;
+    } catch (error) {
+      if (process.platform !== "win32" || !["EPERM", "EBUSY", "EACCES"].includes(error.code) || attempt >= 9)
+        throw error;
+      await new Promise(resolve => setTimeout(resolve, 100 * (attempt + 1)));
+    }
+  }
+}
 const previous = path.join(ROOT, ".dist-previous");
-if (fs.existsSync(previous)) fs.rmSync(previous, { recursive: true });
-if (fs.existsSync(finalOut)) fs.renameSync(finalOut, previous);
+if (fs.existsSync(previous)) fs.rmSync(previous, cleanupOptions);
+if (fs.existsSync(finalOut)) await renameOutput(finalOut, previous);
 try {
-  fs.renameSync(out, finalOut);
+  await renameOutput(out, finalOut);
 } catch (error) {
-  if (fs.existsSync(previous)) fs.renameSync(previous, finalOut);
+  if (fs.existsSync(previous)) await renameOutput(previous, finalOut);
   throw error;
 }
-if (fs.existsSync(previous)) fs.rmSync(previous, { recursive: true });
+fs.writeFileSync(path.join(ROOT, "reports/build-report.json"), JSON.stringify(report, null, 2));
+if (fs.existsSync(previous)) fs.rmSync(previous, cleanupOptions);
 console.log(
   `TopoAtlas ${build.version} built in ${report.buildMilliseconds} ms.`,
 );

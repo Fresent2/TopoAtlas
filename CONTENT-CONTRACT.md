@@ -1,4 +1,4 @@
-# TopoAtlas content contract (iteration 01)
+# TopoAtlas content contract
 
 This is a Chinese mathematical reference work and Lean proof repository. No experimental geometry laboratory or numerical calculator.
 
@@ -18,3 +18,7 @@ Use `##` section titles (page title comes from metadata). Each article should ha
 
 ## Quality
 Never invent machine verification, citations, source declaration names, or completed research. Mark Lean status unformalized by default. All primary sources must be looked up via available web search. Distinguish pedagogy from actual Lean dependency extraction. No verbatim textbook copying; original explanations and self-contained proofs. No counting paragraphs as separate formal lemmas.
+
+## Iteration 02 evidence
+
+The prerequisite subgraph is acyclic. Other mathematical relationships carry a named type and evidence. Core articles may refer to a formal special case with its stated coefficient ring or geometric model. The register in `content/acceptance-plan.json` groups mathematical results; verified status, source statements and axiom sets are generated from the latest audited Lean environment. Record an open statement, its assumptions and the missing proof when the broader result is pending.

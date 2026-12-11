@@ -1,10 +1,10 @@
 {
   "valid": true,
-  "entries": 97,
+  "entries": 144,
   "errors": [],
   "warnings": [],
   "mathErrors": [],
-  "formulas": 4752,
-  "checked_at_utc": "2026-12-10T14:26:26.417Z",
+  "formulas": 7028,
+  "checked_at_utc": "2026-12-11T14:34:57.076Z",
   "partial": false
 }

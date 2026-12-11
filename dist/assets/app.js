@@ -46,6 +46,11 @@
     unformalized: "尚未形式化",
     "algebraic-model": "代数模型",
   };
+  const relationNames = {
+    prerequisite: "定理前置", subtype: "概念从属", definition: "定义依赖", generalization: "数学推广",
+    specialization: "特殊情形", equivalence: "等价构造", duality: "对偶", application: "应用",
+    counterexample: "反例", "model-comparison": "模型比较", history: "历史发展",
+  };
   const originNames = {
     "project-new": "项目实现",
     project_new: "项目实现",
@@ -133,6 +138,8 @@
     file: '<path d="M5 2h9l5 5v15H5V2Z"/><path d="M14 2v6h5M8 12h8M8 16h8"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
     minus: '<path d="M5 12h14"/>',
+    play: '<path d="m7 4 13 8-13 8Z"/>',
+    pause: '<path d="M8 5v14M16 5v14" stroke-width="3"/>',
     reset: '<path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7"/>',
     fit: '<path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5"/>',
     leaf: '<path d="M20 3C3 2 2 10 5 16s15 5 15-13ZM4 21 15 9"/>',
@@ -179,9 +186,10 @@
       ["library", "book", "知识目录"],
       ["graph", "graph", "知识图谱"],
       ["lean", "code", "Lean 定理库"],
+      ["acceptance", "shield", "形式化验收"],
       ["paths", "route", "研读路线"],
     ];
-    return `<aside class="app-sidebar" id="sidebar" aria-label="主导航"><a href="#/" class="brand"><svg class="brand-mark" viewBox="0 0 36 42" aria-hidden="true"><path d="M4 36 18 6l14 30M10 24h16" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="3" fill="currentColor"/><circle cx="4" cy="36" r="3" fill="currentColor"/><circle cx="32" cy="36" r="3" fill="currentColor"/></svg><div><div class="brand-name">Topo<span>Atlas</span></div><div class="brand-sub">代数拓扑知识图志</div></div></a><div class="sidebar-scroll"><nav class="nav-list">${nav.map(([id, i, t]) => `<a class="nav-link ${active === id ? "active" : ""}" href="#/${id}" ${active === id ? 'aria-current="page"' : ""}>${icon(i)}<span>${t}</span></a>`).join("")}</nav><div class="nav-title">六卷知识</div><nav class="nav-list">${D.modules.map((m) => `<a class="nav-link ${active === m.id ? "active" : ""}" href="#/volume/${m.id}"><span class="nav-number" style="color:${m.color}">${m.number}</span><span>${m.title}</span><span class="mini-count">${D.entries.filter((x) => x.module === m.id).length}</span></a>`).join("")}</nav><div class="nav-title">资料与记录</div><nav class="nav-list"><a class="nav-link ${active === "references" ? "active" : ""}" href="#/references">${icon("library")}<span>参考文献</span></a><a class="nav-link ${active === "notebook" ? "active" : ""}" href="#/notebook">${icon("bookmark")}<span>我的阅读</span><span class="mini-count">${bookmarkCount()}</span></a><a class="nav-link ${active === "quality" ? "active" : ""}" href="#/quality">${icon("shield")}<span>版本与核验</span></a></nav></div><div class="sidebar-foot"><a href="guide.html" target="_blank">${icon("info")}使用指南</a><a href="reading.html" target="_blank">${icon("file")}完整阅读版</a><div class="edition">EDITION 01 · v${D.build.version}</div></div></aside>`;
+    return `<aside class="app-sidebar" id="sidebar" aria-label="主导航"><a href="#/" class="brand"><svg class="brand-mark" viewBox="0 0 36 42" aria-hidden="true"><path d="M4 36 18 6l14 30M10 24h16" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="3" fill="currentColor"/><circle cx="4" cy="36" r="3" fill="currentColor"/><circle cx="32" cy="36" r="3" fill="currentColor"/></svg><div><div class="brand-name">Topo<span>Atlas</span></div><div class="brand-sub">代数拓扑知识图志</div></div></a><div class="sidebar-scroll"><nav class="nav-list">${nav.map(([id, i, t]) => `<a class="nav-link ${active === id ? "active" : ""}" href="#/${id}" ${active === id ? 'aria-current="page"' : ""}>${icon(i)}<span>${t}</span></a>`).join("")}</nav><div class="nav-title">六卷知识</div><nav class="nav-list">${D.modules.map((m) => `<a class="nav-link ${active === m.id ? "active" : ""}" href="#/volume/${m.id}"><span class="nav-number" style="color:${m.color}">${m.number}</span><span>${m.title}</span><span class="mini-count">${D.entries.filter((x) => x.module === m.id).length}</span></a>`).join("")}</nav><div class="nav-title">资料与记录</div><nav class="nav-list"><a class="nav-link ${active === "references" ? "active" : ""}" href="#/references">${icon("library")}<span>参考文献</span></a><a class="nav-link ${active === "notebook" ? "active" : ""}" href="#/notebook">${icon("bookmark")}<span>我的阅读</span><span class="mini-count">${bookmarkCount()}</span></a><a class="nav-link ${active === "quality" ? "active" : ""}" href="#/quality">${icon("shield")}<span>版本与核验</span></a></nav></div><div class="sidebar-foot"><a href="guide.html" target="_blank">${icon("info")}使用指南</a><a href="reading.html" target="_blank">${icon("file")}完整阅读版</a><div class="edition">EDITION ${e(D.build.iteration)} · v${D.build.version}</div></div></aside>`;
   }
   function shell(content, { active = "", crumb = "总览", wide = false } = {}) {
     $("#app").innerHTML =
@@ -300,8 +308,12 @@
       )}</nav><div class="aside-section"><h3>前置知识</h3>${x.prerequisites.length ? x.prerequisites.map((p) => `<a class="aside-prereq" href="#/entry/${p}"><div class="aside-label">${p}</div>${e(byId.get(p)?.title || p)}</a>`).join("") : '<p class="muted">本卷入口条目</p>'}</div><div class="aside-section"><h3>机器证明范围</h3><p class="muted">${verifiedMappings(x).length ? `本条目关联 ${verifiedMappings(x).length} 条已核验声明。精确覆盖范围见 Lean 对应。` : "本条目的数学正文不等同于已完成 Lean 形式化。"}</p><a class="button ghost small" href="#/graph?focus=${id}">查看局部知识图</a></div><div class="aside-section"><h3>参考来源</h3>${x.sources.map((s) => `<a class="aside-prereq" href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.label || s.id)}<br><small>${e(s.locator || "")}</small></a>`).join("")}</div></aside></div>`;
   }
   function articleTab(x) {
-    if (state.tab === "text")
-      return `<article class="prose" aria-label="数学正文">${x.html}</article>`;
+    if (state.tab === "text") {
+      const sections = x.proofLevel === "complete" && x.toc.filter(h => h.level === 2).length > 1;
+      const bySection = sections && state.route.query.get("reading") === "steps";
+      const control = sections ? `<div class="reading-mode"><button class="button small" data-action="section-reading" aria-pressed="${bySection}" aria-controls="article-prose">${bySection ? "展开全文" : "逐节研读"}</button></div>` : "";
+      return `${control}<article class="prose" id="article-prose" aria-label="数学正文" data-by-section="${bySection}">${x.html}</article>`;
+    }
     if (state.tab === "notes")
       return `<div class="callout"><h3>保留你的推导与问题</h3><p>笔记保存在此浏览器中，可从“我的阅读”导出备份。不会发送到服务器。</p></div><label for="entry-note" class="scope-label">${e(x.title)} · 阅读笔记</label><textarea class="note-area" id="entry-note" data-id="${x.id}" placeholder="记录尚未理解的证明步骤、自己的例子或待核对的条件…" maxlength="30000">${e(notebook.notes[x.id]?.text || "")}</textarea><div class="note-toolbar"><span id="note-status">自动保存</span><button class="button small" data-action="export-notebook">${icon("download")}导出全部笔记</button></div>`;
     if (state.tab === "relations") {
@@ -340,6 +352,7 @@
     theorem: "定理",
     definition: "定义",
     structure: "结构",
+    inductive: "归纳类型",
   };
   function filteredLean() {
     return (D.lean.catalog || []).filter(
@@ -361,6 +374,11 @@
       cat.find((d) => (d.declaration || d.name) === state.lean.selected) ||
       filtered[0];
     const trails = D.lean.trails || [];
+    const kindCounts = new Map();
+    for (const {kind} of cat) kindCounts.set(kind, (kindCounts.get(kind) || 0) + 1);
+    const kindSummary = Object.entries(leanKindNames)
+      .filter(([kind]) => kindCounts.has(kind))
+      .map(([kind, label]) => `${kindCounts.get(kind)} 个${label}`).join(" · ");
     return `<header class="page-heading"><div><p class="eyebrow">FORMAL MATHEMATICS</p><h1>Lean 形式化定理库</h1><p>沿着数学论证阅读代码，核对每条声明的假设、公理和实际证明范围。复用的 mathlib 结果与项目证明分别记录。</p></div><div class="heading-actions"><a class="button small" href="#/graph?mode=proof">${icon("graph")}机器依赖</a><a class="button small" href="#/quality">${icon("shield")}核验记录</a></div></header>${trails.length ? `<section class="formal-trails"><div class="section-head"><h2>从一条完整论证读起</h2><p>${trails.length} 条核心形式化路径</p></div><div class="formal-trail-grid">${trails.map((t) => `<a class="formal-trail-card" href="#/formal/${e(t.id)}"><span class="eyebrow">${e(t.id.toUpperCase())}</span><h3>${e(t.title)}</h3><p>${e(t.summary || t.scope || "数学正文、关键步骤与实际核验声明。")}</p><span>阅读证明路径 →</span></a>`).join("")}</div></section>` : ""}<div class="filter-box"><div class="filter-row"><label class="field-search">${icon("search")}<input id="lean-search" type="search" placeholder="搜索声明、中文知识名称或知识编号" value="${e(state.lean.q)}" aria-label="搜索 Lean 声明"></label><select id="lean-module" aria-label="筛选 Lean 理论模块"><option value="all">全部模块</option>${D.modules.map((m) => `<option value="${m.id}" ${state.lean.module === m.id ? "selected" : ""}>${e(m.title)}</option>`).join("")}</select><select id="lean-kind" aria-label="筛选 Lean 声明类型"><option value="all">所有声明类型</option>${Object.entries(
       leanKindNames,
     )
@@ -370,7 +388,7 @@
       )
       .join(
         "",
-      )}</select></div><div class="result-bar"><span id="lean-match-count">${filtered.length} 条匹配声明</span><span>${cat.filter((d) => d.kind === "theorem").length} 个定理 · ${cat.filter((d) => d.kind === "definition").length} 个定义 · ${cat.filter((d) => d.kind === "structure").length} 个结构</span></div></div>${cat.length ? `<div class="lean-layout"><div class="lean-list" id="lean-list" aria-label="Lean 声明列表">${leanList(filtered)}</div><section class="lean-details" id="lean-details">${selected ? leanDetail(selected) : '<p class="muted">没有符合条件的声明。</p>'}</section></div>` : `<div class="empty-state">${icon("code")}<h2>当前构建尚未载入 Lean 证明报告</h2><p>网站内容构建与 Lean 核验分开进行；验证报告生成后会随版本加入。</p></div>`}<div class="section-head"><h2>源文件</h2><p>${D.lean.files.length} 个 Lean 文件</p></div><div class="source-list">${D.lean.files.map((f) => `<a href="#/source?file=${encodeURIComponent(f.path)}">${e(f.path)}</a>`).join("")}</div>`;
+      )}</select></div><div class="result-bar"><span id="lean-match-count">${filtered.length} 条匹配声明</span><span>${kindSummary}</span></div></div>${cat.length ? `<div class="lean-layout"><div class="lean-list" id="lean-list" aria-label="Lean 声明列表">${leanList(filtered)}</div><section class="lean-details" id="lean-details">${selected ? leanDetail(selected) : '<p class="muted">没有符合条件的声明。</p>'}</section></div>` : `<div class="empty-state">${icon("code")}<h2>当前构建尚未载入 Lean 证明报告</h2><p>网站内容构建与 Lean 核验分开进行；验证报告生成后会随版本加入。</p></div>`}<div class="section-head"><h2>源文件</h2><p>${D.lean.files.length} 个 Lean 文件</p></div><div class="source-list">${D.lean.files.map((f) => `<a href="#/source?file=${encodeURIComponent(f.path)}">${e(f.path)}</a>`).join("")}</div>`;
   }
   function updateLean() {
     const list = filteredLean();
@@ -448,7 +466,7 @@
       d.summary ||
       "精确类型与假设见 Lean 源代码及审计记录。"
     ).replace(/\*\*/g, "");
-    return `<p class="eyebrow">${e(leanKindNames[d.kind] || "DECLARATION")} / ${e(byModule.get(d.module)?.title || "基础支持")}</p><h2 class="mono">${e(name)}</h2><div class="lean-detail-meta"><span class="badge ${d.status === "verified" ? "green" : "gold"}">${d.status === "verified" ? "已通过核验" : "尚未核验"}</span><span class="badge">${e(coverageNames[d.coverage] || d.coverage || "范围见说明")}</span><span class="badge">${e(originNames[d.origin] || d.origin || "来源见记录")}</span></div><div class="callout"><h3>数学说明与适用范围</h3><p>${e(description)}</p>${d.scope ? `<p>${e(d.scope)}</p>` : ""}${d.limitations ? `<p>${e(Array.isArray(d.limitations) ? d.limitations.join("；") : d.limitations)}</p>` : ""}</div>${d.statement ? `<details class="type-details"><summary>查看 Lean 输出的类型与参数</summary><pre><code>${e(d.statement)}</code></pre><p class="scope-label">类型中的 ⋯ 是 Lean 打印时省略的已验证证明参数；实际证明体与依赖请在源码和审计记录中核对。</p></details>` : ""}<dl class="facts-grid"><dt>源文件</dt><dd class="mono">${file ? `<a href="#/source?file=${encodeURIComponent(file.path)}">${e(file.path)}</a>` : e(d.source || d.file || "见构建记录")}</dd><dt>公理依赖</dt><dd class="mono">${axioms.length ? axioms.map(e).join(", ") : d.status === "verified" ? "无公理依赖（以审计输出为准）" : "待生成审计"}</dd><dt>关联知识</dt><dd>${ids.map((id) => `<a href="#/entry/${id}" style="color:var(--accent)">${e(byId.get(id)?.title || id)}</a>`).join("、") || "基础支持声明"}</dd></dl><div class="hero-actions" style="margin:16px 0"><a class="button small" href="#/graph?mode=proof&focus=${encodeURIComponent(name)}">${icon("graph")}这条声明的真实依赖</a></div>${file ? `<div class="code-toolbar"><span>源码节选 · 第 ${excerpt.start}–${excerpt.end} 行</span><div><button class="button small" data-action="copy-source" data-file="${e(file.path)}">${icon("copy")}复制整份源码</button> <button class="button small" data-action="download-source" data-file="${e(file.path)}">${icon("download")}下载</button></div></div><pre class="code-view" style="max-height:560px"><code>${codeHTML(excerpt.code, name.split(".").at(-1), excerpt.start)}</code></pre><p class="scope-label">节选保留真实行号；命名空间、变量与导入请在<a href="#/source?file=${encodeURIComponent(file.path)}">完整源文件</a>中阅读。复现命令见项目 README。</p>` : '<p class="muted">此声明的源码位置详见关联的 mathlib 固定版本。</p>'}`;
+    return `<p class="eyebrow">${e(leanKindNames[d.kind] || "DECLARATION")} / ${e(byModule.get(d.module)?.title || "基础支持")}</p><h2 class="mono">${e(name)}</h2><div class="lean-detail-meta"><span class="badge ${d.status === "verified" ? "green" : "gold"}">${d.status === "verified" ? "已通过核验" : "尚未核验"}</span><span class="badge">${e(coverageNames[d.coverage] || d.coverage || "范围见说明")}</span><span class="badge">${e(originNames[d.origin] || d.origin || "来源见记录")}</span></div><div class="callout"><h3>数学说明与适用范围</h3><p>${e(description)}</p>${d.scope ? `<p>${e(d.scope)}</p>` : ""}${d.limitations ? `<p>${e(Array.isArray(d.limitations) ? d.limitations.join("；") : d.limitations)}</p>` : ""}</div>${d.statement ? `<details class="type-details"><summary>查看 Lean 输出的类型与参数</summary><pre><code>${e(d.statement)}</code></pre><p class="scope-label">类型中的 ⋯ 是 Lean 打印时省略的已验证证明参数；实际证明体与依赖请在源码和审计记录中核对。</p></details>` : ""}<dl class="facts-grid"><dt>源文件</dt><dd class="mono">${file ? `<a href="#/source?file=${encodeURIComponent(file.path)}">${e(file.path)}</a>` : e(d.source || d.file || "见构建记录")}</dd><dt>公理依赖</dt><dd class="mono">${axioms.length ? axioms.map(e).join(", ") : d.status === "verified" ? "无公理依赖（以审计输出为准）" : "待生成审计"}</dd><dt>关联知识</dt><dd>${ids.map((id) => `<a href="#/entry/${id}" style="color:var(--accent)">${e(byId.get(id)?.title || id)}</a>`).join("、") || "基础支持声明"}</dd></dl><div class="hero-actions" style="margin:16px 0"><a class="button small" href="#/graph?mode=proof&focus=${encodeURIComponent(name)}">${icon("graph")}这条声明的真实依赖</a></div>${window.TopoAtlasAcceptance.dependencyClosure(D, name)}${file ? `<div class="code-toolbar"><span>源码节选 · 第 ${excerpt.start}–${excerpt.end} 行</span><div><button class="button small" data-action="copy-source" data-file="${e(file.path)}">${icon("copy")}复制整份源码</button> <button class="button small" data-action="download-source" data-file="${e(file.path)}">${icon("download")}下载</button></div></div><pre class="code-view" style="max-height:560px"><code>${codeHTML(excerpt.code, name.split(".").at(-1), excerpt.start)}</code></pre><p class="scope-label">节选保留真实行号；命名空间、变量与导入请在<a href="#/source?file=${encodeURIComponent(file.path)}">完整源文件</a>中阅读。复现命令见项目 README。</p>` : '<p class="muted">此声明的源码位置详见关联的 mathlib 固定版本。</p>'}`;
   }
   function sourcePage(file) {
     const f = D.lean.files.find((x) => x.path === file);
@@ -484,7 +502,7 @@
     <section id="graph-workspace" class="graph-workspace" data-mode="${mode}" aria-label="交互图谱">
       <div class="graph-toolbar">
         <div class="graph-mode" role="group" aria-label="图谱类型">
-          <button data-action="graph-mode" data-value="concept" class="${mode === "concept" ? "active" : ""}" aria-pressed="${mode === "concept"}">知识先修图</button>
+          <button data-action="graph-mode" data-value="concept" class="${mode === "concept" ? "active" : ""}" aria-pressed="${mode === "concept"}">数学知识星图</button>
           <button data-action="graph-mode" data-value="proof" class="${mode === "proof" ? "active" : ""}" aria-pressed="${mode === "proof"}">Lean 机器依赖</button>
         </div>
         <select id="graph-module" aria-label="图谱理论筛选"><option value="all">全部六卷</option>
@@ -501,7 +519,7 @@
         <label>展开范围 <select id="graph-hops" aria-label="展开相邻层数">
           <option value="1" ${state.graphHops === 1 ? "selected" : ""}>一层相邻</option>
           <option value="2" ${state.graphHops === 2 ? "selected" : ""}>两层相邻</option></select></label>
-        <label id="graph-kind-label">引用来源 <select id="graph-edge-kind" aria-label="筛选机器引用类型"><option value="all">类型与证明</option><option value="proof">证明项引用</option><option value="type">声明类型引用</option></select></label>
+        <label id="graph-kind-label"><span id="graph-kind-name">关系类型</span> <select id="graph-edge-kind" aria-label="筛选机器引用类型"><option value="all">类型与证明</option><option value="proof">证明项引用</option><option value="type">声明类型引用</option></select></label>
         <label id="graph-external-label" class="checkbox-label"><input id="graph-external" type="checkbox" ${state.graphExternal ? "checked" : ""}> 包含基础库</label>
       </div>
       <div class="graph-body"><div id="graph-canvas" role="region" aria-label="数学知识关系图"></div><aside class="graph-detail" id="graph-detail" aria-label="图谱详情"></aside></div>
@@ -511,10 +529,11 @@
     <details class="graph-accessible"><summary>以文字浏览当前关系（键盘可用）</summary><ul id="graph-edge-list"></ul></details>`;
   }
   function torusCanvas() {
-    return `<div class="torus-scene" tabindex="0" role="group" aria-label="三维环面。方向键旋转，加减键缩放，Home 复位，也可使用上方定位节点。"><canvas aria-hidden="true"></canvas><div class="torus-stars"></div></div>
+    return `<div class="torus-scene" tabindex="0" role="group" aria-label="三维环面。方向键旋转，加减键缩放，空格切换动态，Home 复位。也可使用上方定位节点。"><canvas class="torus-gpu" aria-hidden="true"></canvas><canvas class="torus-overlay" aria-hidden="true"></canvas><div class="torus-stars"></div></div>
       <div class="torus-caption"><strong>环面星图</strong><span aria-label="环面是两个圆的乘积">T² = S¹ × S¹</span></div>
       <div class="torus-gestures"><span class="mouse-gesture">拖动旋转 · 滚轮缩放</span><span class="touch-gesture">单指旋转 · 双指缩放</span></div>
       <div class="torus-dock" role="group" aria-label="星图视角控制">
+        <button class="motion-button" data-action="graph-motion" title="播放或暂停星图动态" aria-label="播放星图动态" aria-pressed="false"><span class="motion-icon"></span><span class="motion-text">动态</span></button>
         <button data-action="graph-out" aria-label="缩小星图" title="缩小">${icon("minus")}</button><output id="torus-zoom" aria-label="缩放比例" aria-live="off">100%</output>
         <button data-action="graph-in" aria-label="放大星图" title="放大">${icon("plus")}</button>
         <button class="dock-separator" data-action="graph-fit" aria-label="复位星图视角" title="复位视角">${icon("reset")}</button>
@@ -523,11 +542,11 @@
   }
   function starDirectory(view) {
     const counts = new Map();
-    for (const n of D.graph.nodes) counts.set(n.module, (counts.get(n.module) || 0) + 1);
-    return `<h3>六卷星区</h3><p class="star-stats">${view.nodes.length} 个星点 · ${view.edges.length} 条先修关系</p>
+    for (const n of (["all","prerequisite"].includes(state.graphRelation) ? D.graph.nodes : view.nodes)) counts.set(n.module, (counts.get(n.module) || 0) + 1);
+    return `<h3>六卷星区</h3><p class="star-stats">${view.nodes.length} 个星点 · ${view.edges.length} 条${state.graphRelation === "prerequisite" ? "先修关系" : "数学关系"}</p>
       <div class="star-volumes">${D.modules.map(m => `<button data-action="graph-volume" data-id="${e(m.id)}" aria-pressed="${state.graphModule === m.id}">
         <i style="--volume:${m.color}"></i><span>${e(m.title)}</span><small>${counts.get(m.id) || 0}</small></button>`).join("")}</div>
-      <p>点选星点查看完整标题。沿亮起的箭头，可从先修知识走到后续条目。</p>`;
+      <p>点选星点可停住视角、打开条目。光点沿当前关系的箭头前进。</p>`;
   }
   function showStar(id, center = false) {
     const x = byId.get(id);
@@ -545,7 +564,7 @@
       <a class="button primary" href="#/entry/${e(id)}">${icon("book")}阅读知识条目</a>
       <button class="button small" data-action="graph-focus" data-id="${e(id)}">只看附近关系</button>
       ${connections("先修知识", x.prerequisites.map(k => byId.get(k)).filter(Boolean), "prior")}
-      ${connections("后续条目", follows, "next")}`;
+      ${connections("后续条目", follows, "next")}${semanticConnections(id)}`;
     $("#graph-detail").scrollTop = 0;
   }
   function updateExpandControl() {
@@ -557,6 +576,14 @@
     button.setAttribute("aria-label", button.title);
   }
   document.addEventListener("fullscreenchange", updateExpandControl);
+  function semanticConnections(id) {
+    const rows = D.graph.edges.filter(r => r.type !== "prerequisite" && (r.target === id || r.source === id));
+    if (!rows.length) return "";
+    return '<section class="star-relations"><h4>数学联系</h4>' + rows.map(r => {
+      const other = r.source === id ? r.target : r.source;
+      return `<article><small>${e(relationNames[r.type])}</small><a href="#/entry/${e(other)}">${e(byId.get(other)?.title)}</a><p>${e(r.evidence)}</p></article>`;
+    }).join("") + "</section>";
+  }
   function normalizedProofGraph() {
     return Core.proofGraph(D.lean.graph || {});
   }
@@ -570,7 +597,8 @@
     if (state.graphFocus) q.set("focus", state.graphFocus);
     if (state.graphExternal) q.set("external", "1");
     if (state.graphHops !== 1) q.set("hops", state.graphHops);
-    if (state.graphEdgeKind !== "all") q.set("kind", state.graphEdgeKind);
+    if (state.graphMode === "proof" && state.graphEdgeKind !== "all") q.set("kind", state.graphEdgeKind);
+    if (state.graphMode === "concept" && state.graphRelation !== "prerequisite") q.set("relation", state.graphRelation);
     history.replaceState(null, "", `#/graph${q.size ? "?" + q : ""}`);
   }
   function initGraph() {
@@ -589,14 +617,20 @@
       focus: state.graphFocus,
       hops: state.graphHops,
       includeExternal: proof && state.graphExternal,
-      edgeKind: proof ? state.graphEdgeKind : "all",
+      edgeKind: proof ? state.graphEdgeKind : state.graphRelation,
       maxNodes: proof ? 160 : Infinity,
+      onlyWithEdges: !proof && !["all","prerequisite"].includes(state.graphRelation),
     });
     const { nodes, edges, focus } = view;
     state.graphFocus = focus;
-    $("#graph-kind-label").hidden = !proof;
+    $("#graph-kind-name").textContent = proof ? "引用来源" : "关系类型";
+    const selector = $("#graph-edge-kind");
+    const choicesByType = proof ? {all:"类型与证明",proof:"证明项引用",type:"声明类型引用"} : {all:"全部数学联系",...relationNames};
+    selector.innerHTML = Object.entries(choicesByType).map(([k,v]) => '<option value="'+e(k)+'">'+e(v)+'</option>').join("");
+    selector.setAttribute("aria-label", proof ? "筛选机器引用类型" : "筛选数学关系类型");
     $("#graph-external-label").hidden = !proof;
-    $("#graph-edge-kind").value = state.graphEdgeKind;
+    $("#graph-edge-kind").value = proof ? state.graphEdgeKind : state.graphRelation;
+    $("#graph-edge-kind").setAttribute("aria-label", proof ? "筛选机器引用类型" : "筛选数学关系类型");
     const choices = raw.nodes.filter(
       (n) =>
         (state.graphModule === "all" || n.module === state.graphModule) &&
@@ -611,7 +645,7 @@
         )
         .join("");
     $("#graph-summary").textContent =
-      `当前展示 ${nodes.length} 个节点、${edges.length} 条关系。${proof ? "箭头：被引用声明 → 引用者。类型和证明中的重复引用合并显示；原始 JSON 保留导出方向与两类边。" : "箭头：先修知识 → 后续条目。来源为编辑整理的先修关系。"}${focus ? " 已限制为所选节点的 " + state.graphHops + " 层邻域。" : ""}${view.truncated ? " 当前范围节点较多，画布展示前 160 个；完整信息见 JSON。" : ""}`;
+      `当前展示 ${nodes.length} 个节点、${edges.length} 条关系。${proof ? "箭头：被引用声明 → 引用者。类型和证明中的重复引用合并显示；原始 JSON 保留导出方向与两类边。" : (state.graphRelation === "prerequisite" ? "箭头从前置知识指向后续条目。" : "箭头由关系起点指向目标。每条关系的类型与依据见下方清单。")}${focus ? " 已限制为所选节点的 " + state.graphHops + " 层邻域。" : ""}${view.truncated ? " 当前范围节点较多，画布展示前 160 个；完整信息见 JSON。" : ""}`;
     const nodeLink = (id) =>
       proof
         ? D.lean.catalog.some((d) => d.declaration === id)
@@ -622,7 +656,7 @@
       edges
         .map(
           (ed) =>
-            `<li>${nodeLink(ed.source)} <span aria-label="指向">→</span> ${nodeLink(ed.target)}${proof ? ` <span class="muted">（${ed.kinds.map((k) => (k === "type" ? "类型" : "证明")).join("、")}）</span>` : ""}</li>`,
+            `<li>${nodeLink(ed.source)} <span aria-label="指向">→</span> ${nodeLink(ed.target)}${proof ? ` <span class="muted">（${ed.kinds.map((k) => (k === "type" ? "类型" : "证明")).join("、")}）</span>` : " · " + (ed.evidenceItems || []).map(item => e(relationNames[item.kind] || item.kind) + " · " + e(item.text)).join(" / ")}</li>`,
         )
         .join("") || "<li>当前范围没有关系。</li>";
     $("#graph-detail").innerHTML = proof
@@ -637,6 +671,16 @@
       target.innerHTML = torusCanvas();
       state.graph = new window.TopoAtlasTorus($(".torus-scene", target), {
         graph: D.graph, modules: D.modules, view, moduleId: state.graphModule, onSelect: showStar,
+        motionPreference: storage.get("starMotion", null),
+        onMotion: (playing, preference) => {
+          const button = target.querySelector('[data-action="graph-motion"]');
+          button.setAttribute("aria-pressed", String(playing));
+          button.setAttribute("aria-label", playing ? "暂停星图动态" : "播放星图动态");
+          button.title = playing ? "暂停自转与关系光流" : "播放自转与关系光流";
+          button.querySelector(".motion-icon").innerHTML = icon(playing ? "pause" : "play");
+          button.querySelector(".motion-text").textContent = playing ? "暂停" : "播放";
+          if (preference != null) storage.set("starMotion", preference);
+        },
         onZoom: value => { $("#torus-zoom").textContent = Math.round(value * 100) + "%"; },
       });
       if (focus) showStar(focus);
@@ -794,7 +838,7 @@
     const bad = cat.filter((d) =>
       (d.axioms || []).some((x) => !allow.includes(x)),
     );
-    return `<header class="page-heading"><div><p class="eyebrow">EDITION 01 / BUILD EVIDENCE</p><h1>让完成度与证据对应</h1><p>这里分别记录知识内容、Lean 验证和一般理论的覆盖范围。条目数不等同于学院验收的“累计证明规模”。</p></div><a class="button small" href="evidence/build-report.json" download>${icon("download")}构建报告</a></header><div class="quality-grid"><section class="quality-card"><h3>数学知识条目</h3><span class="stat-value">${D.stats.entries}</span><p>${D.stats.completeProofs} 篇完整文字证明；${D.stats.workedExamples} 篇完整算例；其他条目按定义、纲要或综述标注。</p></section><section class="quality-card"><h3>Lean 核验目录</h3><span class="stat-value">${safe}</span><p>以实际 Lean 构建、公理依赖和声明目录为依据。数学一般命题与代数模型的对应单独记录。</p></section><section class="quality-card"><h3>数学配图与公式</h3><span class="stat-value">${D.stats.figures}</span><p>${D.stats.formulas} 个公式片段在构建时排版；配图源文件与每篇 Markdown 一并交付。</p></section></div><h2 style="margin-top:34px;font-size:21px">当前版本的可复现信息</h2><dl class="facts-grid"><dt>版本</dt><dd>TopoAtlas ${e(D.build.version)} · Iteration ${e(D.build.iteration)}</dd><dt>内容构建时间</dt><dd class="mono">${e(D.build.generatedAt)}</dd><dt>内容校验摘要</dt><dd class="mono">${e(D.build.contentHash)}</dd><dt>内容校验</dt><dd>${D.quality.valid === true ? "已通过 JSON Schema、引用关系与数学公式检查" : D.build.partial ? "开发构建：仍可能有未收齐内容" : "详见随附 content-validation.json"}</dd><dt>Lean 工具链</dt><dd class="mono">${e(a.leanVersion || a.lean_version || a.toolchain || "见 lean/lean-toolchain 与审计日志")}</dd><dt>mathlib 版本</dt><dd class="mono">${e(a.mathlibCommit || a.mathlib_commit || "见 lean/lake-manifest.json")}</dd><dt>允许的基础公理</dt><dd class="mono">propext · Classical.choice · Quot.sound</dd><dt>目录中的越界公理</dt><dd>${bad.length ? `${bad.length} 条待处理声明` : "未在核验目录中发现"}${safe ? "" : "（尚无核验声明时不代表已通过审计）"}</dd></dl><h2 style="font-size:21px;margin-top:33px">核心数学主线的当前覆盖范围</h2><div class="table-scroll"><table class="audit-table"><thead><tr><th>证明主线</th><th>本轮实际核验</th><th>仍需发展的部分</th></tr></thead><tbody>${(D.lean.trails || []).map((t) => `<tr><td><a href="#/formal/${e(t.id)}">${e(t.title)}</a><p class="muted">${e(t.scope_label)}</p></td><td>${e(t.scope)}</td><td><ul>${(t.gaps || []).map((g) => `<li>${e(g)}</li>`).join("")}</ul></td></tr>`).join("")}</tbody></table></div><p class="muted">声明目录中包含 ${cat.filter((d) => d.kind === "theorem").length} 条定理、${cat.filter((d) => d.kind === "definition").length} 条定义和 ${cat.filter((d) => d.kind === "structure").length} 个结构；其中 ${cat.filter((d) => d.origin === "mathlib-reuse").length} 条为明确标注的 mathlib 复用桥接。辅助声明数、知识条目数与正式验收中的数学成果数采用不同口径。</p><div class="callout gold"><h3>尚未完成的验收事项</h3><p>此版本是项目首轮工程与数学内容交付，尚未组织真实的至少 5 人教学试用。全体高级定理的完整形式化、累计证明规模的学院口径和形式化条目的正式核定，仍需后续工作。自动化测试不会冒充真实用户试用。</p></div><div class="hero-actions"><a class="button" href="data/concept-graph.json" download>${icon("download")}概念图谱 JSON</a><a class="button" href="data/proof-dependencies.json" download>${icon("download")}Lean 依赖 JSON</a><a class="button" href="data/lean-catalog.json" download>${icon("download")}Lean 声明目录</a></div>`;
+    return `<header class="page-heading"><div><p class="eyebrow">EDITION 02 / BUILD EVIDENCE</p><h1>让完成度与证据对应</h1><p>这里分别记录知识内容、Lean 验证和一般理论的覆盖范围。条目数不等同于学院验收的“累计证明规模”。</p></div><a class="button small" href="evidence/build-report.json" download>${icon("download")}构建报告</a></header><div class="quality-grid"><section class="quality-card"><h3>数学知识条目</h3><span class="stat-value">${D.stats.entries}</span><p>${D.stats.completeProofs} 篇完整文字证明；${D.stats.workedExamples} 篇完整算例；其他条目按定义、纲要或综述标注。</p></section><section class="quality-card"><h3>Lean 核验目录</h3><span class="stat-value">${safe}</span><p>以实际 Lean 构建、公理依赖和声明目录为依据。数学一般命题与代数模型的对应单独记录。</p></section><section class="quality-card"><h3>数学配图与公式</h3><span class="stat-value">${D.stats.figures}</span><p>${D.stats.formulas} 个公式片段在构建时排版；配图源文件与每篇 Markdown 一并交付。</p></section></div><h2 style="margin-top:34px;font-size:21px">当前版本的可复现信息</h2><dl class="facts-grid"><dt>版本</dt><dd>TopoAtlas ${e(D.build.version)} · Iteration ${e(D.build.iteration)}</dd><dt>内容构建时间</dt><dd class="mono">${e(D.build.generatedAt)}</dd><dt>内容校验摘要</dt><dd class="mono">${e(D.build.contentHash)}</dd><dt>内容校验</dt><dd>${D.quality.valid === true ? "已通过 JSON Schema、引用关系与数学公式检查" : D.build.partial ? "开发构建：仍可能有未收齐内容" : "详见随附 content-validation.json"}</dd><dt>Lean 工具链</dt><dd class="mono">${e(a.leanVersion || a.lean_version || a.toolchain || "见 lean/lean-toolchain 与审计日志")}</dd><dt>mathlib 版本</dt><dd class="mono">${e(a.mathlibCommit || a.mathlib_commit || "见 lean/lake-manifest.json")}</dd><dt>允许的基础公理</dt><dd class="mono">propext · Classical.choice · Quot.sound</dd><dt>目录中的越界公理</dt><dd>${bad.length ? `${bad.length} 条待处理声明` : "未在核验目录中发现"}${safe ? "" : "（尚无核验声明时不代表已通过审计）"}</dd></dl><h2 style="font-size:21px;margin-top:33px">核心数学主线的当前覆盖范围</h2><div class="table-scroll"><table class="audit-table"><thead><tr><th>证明主线</th><th>本轮实际核验</th><th>仍需发展的部分</th></tr></thead><tbody>${(D.lean.trails || []).map((t) => `<tr><td><a href="#/formal/${e(t.id)}">${e(t.title)}</a><p class="muted">${e(t.scope_label)}</p></td><td>${e(t.scope)}</td><td><ul>${(t.gaps || []).map((g) => `<li>${e(g)}</li>`).join("")}</ul></td></tr>`).join("")}</tbody></table></div><p class="muted">声明目录中包含 ${cat.filter((d) => d.kind === "theorem").length} 条定理、${cat.filter((d) => d.kind === "definition").length} 条定义和 ${cat.filter((d) => d.kind === "structure").length} 个结构、${cat.filter((d) => d.kind === "inductive").length} 个归纳类型。其中 ${cat.filter((d) => d.origin === "mathlib-reuse").length} 条为明确标注的 mathlib 复用桥接。辅助声明数、知识条目数与正式验收中的数学成果数采用不同口径。</p><div class="callout gold"><h3>尚未完成的验收事项</h3><p>本轮有可复查的候选清单和独立编译记录，真实参与者教学试用仍待组织。全体高级定理的完整形式化、累计证明规模的学院口径和形式化条目的正式核定，仍需后续工作。自动化测试不会冒充真实用户试用。</p></div><div class="hero-actions"><a class="button" href="data/concept-graph.json" download>${icon("download")}概念图谱 JSON</a><a class="button" href="data/proof-dependencies.json" download>${icon("download")}Lean 依赖 JSON</a><a class="button" href="data/lean-catalog.json" download>${icon("download")}Lean 声明目录</a></div>`;
   }
   function notebookPage() {
     const saved = notebook.bookmarks.map((id) => byId.get(id)).filter(Boolean),
@@ -890,11 +934,15 @@
           : null);
       state.graphExternal = r.query.get("external") === "1";
       state.graphHops = r.query.get("hops") === "2" ? 2 : 1;
+      state.graphRelation = ["all",...Object.keys(relationNames)].includes(r.query.get("relation")) ? r.query.get("relation") : "prerequisite";
       state.graphEdgeKind = ["proof", "type"].includes(r.query.get("kind"))
         ? r.query.get("kind")
         : "all";
       content = graphPage();
       crumb = "知识图谱";
+    } else if (page === "acceptance") {
+      content = window.TopoAtlasAcceptance.page(D, r.query);
+      crumb = "形式化验收";
     } else if (page === "quality") {
       content = qualityPage();
       crumb = "版本与核验";
@@ -911,11 +959,28 @@
     shell(content, { active, crumb, wide: page === "graph" });
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     if (page === "graph") requestAnimationFrame(initGraph);
-    if (page === "entry") {
-      bindReading();
-      const target = r.query.get("section");
-      if (target)
-        setTimeout(() => document.getElementById(target)?.scrollIntoView(), 80);
+    if (page === "entry") bindReading();
+    if (page === "entry" || page === "formal") {
+      const currentHash = location.hash;
+      const position = history.state?.topoReading;
+      const saved = position?.hash === currentHash ? position : null;
+      if (saved) {
+        const details = $$("#main .reading-fold, #main details.step-code");
+        details.forEach((element,i) => { element.open = saved.open.includes(i); });
+      }
+      const target = saved?.anchor || r.query.get("section");
+      if (target || saved) requestAnimationFrame(() => {
+        if (location.hash !== currentHash) return;
+        const element = target && document.getElementById(target);
+        if (element && !saved) {
+          const fold = element.closest(".reading-fold");
+          if (fold) fold.open = true;
+          element.scrollIntoView({behavior:"instant"});
+        } else if (saved) {
+          const top = element ? scrollY + element.getBoundingClientRect().top - saved.offset : saved.y;
+          window.scrollTo({top, behavior:"instant"});
+        }
+      });
     }
   }
   function readingScrollBehavior() {
@@ -951,6 +1016,19 @@
     bindReading();
   }
   function bindReading() {
+    const article = $('#article-prose[data-by-section="true"]');
+    if (article && !article.querySelector(".reading-fold")) {
+      const headings = Array.from(article.querySelectorAll(":scope > h2"));
+      for (const [index, heading] of headings.entries()) {
+        const fold = document.createElement("details"), summary = document.createElement("summary");
+        fold.className = "reading-fold";
+        fold.open = index === 0;
+        heading.before(fold);
+        fold.append(summary);
+        summary.append(heading);
+        while (fold.nextSibling && fold.nextSibling.nodeName !== "H2") fold.append(fold.nextSibling);
+      }
+    }
     state.readerObserver?.disconnect();
     state.readerObserver = null;
     if (!("IntersectionObserver" in window) || state.tab !== "text") return;
@@ -1031,6 +1109,19 @@
     const box = $("#library-results");
     if (box) box.innerHTML = libraryResults();
   }
+  // Save this specific history entry before following a term or declaration.
+  // A fresh visit to the same article still starts at its heading.
+  document.addEventListener("click", event => {
+    if (!["entry","formal"].includes(state.route?.path[0]) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href^="#/"]');
+    if (!link || link.target === "_blank" || link.hasAttribute("data-action") || link.hash === location.hash) return;
+    const headings = $$("#main .prose h2[id], #main .prose h3[id], #main .proof-step[id]");
+    const heading = headings.filter(h => h.getClientRects().length && h.getBoundingClientRect().top <= 140).at(-1);
+    const open = $$("#main .reading-fold, #main details.step-code").flatMap((d,i) => d.open ? [i] : []);
+    history.replaceState({...history.state, topoReading:{hash:location.hash, y:scrollY, anchor:heading?.id,
+      offset:heading?.getBoundingClientRect().top, open}}, "");
+  }, true);
+
   document.addEventListener("click", async (event) => {
     if (event.target.closest(".skip-link")) {
       event.preventDefault();
@@ -1125,15 +1216,26 @@
       );
       return;
     }
+    if (a === "section-reading") {
+      const query = new URLSearchParams(state.route.query);
+      if (query.get("reading") === "steps") query.delete("reading");
+      else query.set("reading","steps");
+      replaceRouteQuery(query);
+      $("#article-tab-content").innerHTML = articleTab(byId.get(state.route.path[1]));
+      bindReading();
+      $('[data-action="section-reading"]').focus({preventScroll:true});
+      return;
+    }
     if (a === "toc") {
       event.preventDefault();
       if (state.tab !== "text") selectArticleTab(state.route.path[1], "text");
       const query = new URLSearchParams(state.route.query);
       query.set("section", button.dataset.target);
       replaceRouteQuery(query);
-      document
-        .getElementById(button.dataset.target)
-        ?.scrollIntoView({ behavior: readingScrollBehavior(), block: "start" });
+      const heading = document.getElementById(button.dataset.target);
+      const fold = heading?.closest(".reading-fold");
+      if (fold) fold.open = true;
+      heading?.scrollIntoView({ behavior: readingScrollBehavior(), block: "start" });
       return;
     }
     if (a === "jump") {
@@ -1253,6 +1355,10 @@
       } else showStar(id, true);
       return;
     }
+    if (a === "graph-motion" && state.graphMode === "concept") {
+      state.graph?.setMotion(!state.graph.playing);
+      return;
+    }
     if (a === "graph-expand") {
       const workspace = $("#graph-workspace");
       if (document.fullscreenElement === workspace) await document.exitFullscreen();
@@ -1361,7 +1467,8 @@
       initGraph();
     }
     if (event.target.id === "graph-edge-kind") {
-      state.graphEdgeKind = event.target.value;
+      if (state.graphMode === "proof") state.graphEdgeKind = event.target.value;
+      else state.graphRelation = event.target.value;
       initGraph();
     }
     if (event.target.id === "graph-module") {
@@ -1432,6 +1539,16 @@
         first.focus();
       }
     }
+  });
+  let printFolds;
+  window.addEventListener("beforeprint", () => {
+    if (printFolds) return;
+    printFolds = $$("#article-prose .reading-fold:not([open])");
+    for (const fold of printFolds) fold.open = true;
+  });
+  window.addEventListener("afterprint", () => {
+    for (const fold of printFolds || []) fold.open = false;
+    printFolds = undefined;
   });
   window.addEventListener("hashchange", render);
   render();

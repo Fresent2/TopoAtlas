@@ -27,6 +27,8 @@ elab "#atlas_export" inventory:str output:str : command => do
   let env ← getEnv
   let mut result : Array Json := #[]
   let mut bad : Array String := #[]
+  let mut inspected : Std.HashSet Name := {}
+  let mut pending : Array Name := #[]
   for row in rows do
     let decl ← match row.getObjValAs? String "declaration" with
       | .ok s => pure s
@@ -41,7 +43,7 @@ elab "#atlas_export" inventory:str output:str : command => do
     let kind := match info with
       | .thmInfo _ => "theorem"
       | .defnInfo _ => "definition"
-      | .inductInfo _ => "structure"
+      | .inductInfo _ => if isStructure env name then "structure" else "inductive"
       | .opaqueInfo _ => "opaque"
       | .axiomInfo _ => "axiom"
       | _ => "other"
@@ -51,6 +53,8 @@ elab "#atlas_export" inventory:str output:str : command => do
     let proofRefs := match info.value? with
       | some value => value.getUsedConstants
       | none => #[]
+    inspected := inspected.insert name
+    pending := pending ++ info.type.getUsedConstants ++ proofRefs
     result := result.push <| Json.mkObj [
       ("declaration", toJson decl),
       ("kind", toJson kind),
@@ -61,6 +65,24 @@ elab "#atlas_export" inventory:str output:str : command => do
       ("axiom_whitelist_passed", toJson unexpected.isEmpty),
       ("has_proof_body", toJson info.value?.isSome)
     ]
+  -- Include generated helper definitions owned by the project. Stop at imported-library
+  -- leaves, which the full transitive axiom audit has already traversed.
+  let mut helpers : Array Json := #[]
+  repeat
+    let some name := pending.back? | break
+    pending := pending.pop
+    if inspected.contains name then continue
+    inspected := inspected.insert name
+    let some idx := env.getModuleIdxFor? name | continue
+    let modName := env.header.moduleNames[idx]!
+    unless (`TopoAtlas).isPrefixOf modName do continue
+    let some info := env.find? name | continue
+    let typeRefs := info.type.getUsedConstants
+    let valueRefs := (info.value?.map (·.getUsedConstants)).getD #[]
+    helpers := helpers.push <| Json.mkObj [
+      ("declaration", toJson name.toString), ("source_module", toJson modName.toString),
+      ("type_dependencies", jsonNames typeRefs), ("proof_dependencies", jsonNames valueRefs)]
+    pending := pending ++ typeRefs ++ valueRefs
   let artifact := Json.mkObj [
     ("schema_version", toJson "1.0"),
     ("method", toJson "Lean elaborated declaration type and proof-term constant traversal"),
@@ -68,6 +90,7 @@ elab "#atlas_export" inventory:str output:str : command => do
     ("lean_version", toJson Lean.versionString),
     ("module", toJson "TopoAtlas"),
     ("declarations", Json.arr result),
+    ("supporting_constants", Json.arr helpers),
     ("all_passed", toJson bad.isEmpty)
   ]
   IO.FS.writeFile output.getString artifact.pretty
@@ -118,3 +141,54 @@ elab "#atlas_export" inventory:str output:str : command => do
 #print axioms TopoAtlas.Cohomology.TorusBridge.generalH2LinearEquiv
 #print axioms TopoAtlas.Cohomology.TorusBridge.higher_class_eq_zero
 #print axioms TopoAtlas.Cohomology.TorusBridge.finiteCupDuality
+
+#print axioms TopoAtlas.PrismGeometry.simplicialPrism
+#print axioms TopoAtlas.PrismGeometry.chainHomotopy
+#print axioms TopoAtlas.PrismGeometry.singular_homotopy_invariance
+#print axioms TopoAtlas.PrismGeometry.homotopyEquivIso
+#print axioms TopoAtlas.PrismGeometry.contractible_higher
+#print axioms TopoAtlas.SingularPrism.homotopy_eq_H0
+#print axioms TopoAtlas.Cohomology.Total.gradedCupRing
+#print axioms TopoAtlas.Cohomology.Total.pure_graded_comm
+#print axioms TopoAtlas.Cohomology.Total.pullbackRing
+#print axioms TopoAtlas.Cohomology.Normalized.FoldMap.cup_naturality
+#print axioms TopoAtlas.Cohomology.Normalized.comparison
+#print axioms TopoAtlas.Homotopy.Geometry.interchange
+#print axioms TopoAtlas.Homotopy.Geometry.homotopy_mul_comm
+#print axioms TopoAtlas.MatrixOrientation.coverClass_positive_iff
+#print axioms TopoAtlas.MatrixOrientation.coverClass_change
+#print axioms TopoAtlas.MatrixOrientation.oddGluing_nonzero
+#print axioms TopoAtlas.SurfaceLinks.link_eq_hexagon
+#print axioms TopoAtlas.PeriodicSurface.periodic_iff
+#print axioms TopoAtlas.PeriodicSurface.oriented_cycle
+#print axioms TopoAtlas.PeriodicSurface.modTwo_fundamental_cycle
+#print axioms TopoAtlas.FlagDuality.Surface.boundary_dualTwo
+#print axioms TopoAtlas.FlagDuality.Surface.boundary_dualOne
+#print axioms TopoAtlas.FlagDuality.Surface.middleDuality
+
+#print axioms TopoAtlas.FlagDuality.Surface.zeroDuality
+#print axioms TopoAtlas.FlagDuality.Surface.topDuality
+#print axioms TopoAtlas.PeriodicSurface.gridDualities
+
+#print axioms TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas
+
+#print axioms TopoAtlas.GridCap.cap_from_faces
+#print axioms TopoAtlas.GridCap.cap_chain
+#print axioms TopoAtlas.GridCap.source_homotopy
+#print axioms TopoAtlas.GridCap.target_homotopy
+#print axioms TopoAtlas.GridCap.capMiddleDuality
+#print axioms TopoAtlas.GridCap.last_vertex_dual_is_cap
+
+#print axioms TopoAtlas.GridCap.capZeroDuality
+#print axioms TopoAtlas.GridCap.capTopDuality
+#print axioms TopoAtlas.GridCap.block_then_last_is_cap
+#print axioms TopoAtlas.Cohomology.Normalized.comparison_cup
+
+#print axioms TopoAtlas.IntegralCap.cap_from_faces
+#print axioms TopoAtlas.IntegralCap.cap_chain
+#print axioms TopoAtlas.IntegralCap.capMiddleDuality
+#print axioms TopoAtlas.IntegralCap.capZeroDuality
+#print axioms TopoAtlas.IntegralCap.capTopDuality
+#print axioms TopoAtlas.IntegralCap.winding_pairing
+#print axioms TopoAtlas.IntegralCap.flag_cancellation
+#print axioms TopoAtlas.IntegralCap.signed_last_vertex_is_cap

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">两份乘二复形的张量积</title><desc id="desc">五次链有两个生成元，其边界都是同一基元的二倍。两者之差是循环，六次边界只给它的二倍。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">两份乘二复形的张量积</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<text x="114.00" y="165.00" font-size="29" text-anchor="middle" fill="#19393e" font-weight="450">ℤ</text>
+<text x="382.00" y="165.00" font-size="29" text-anchor="middle" fill="#19393e" font-weight="450">ℤ ⊕ ℤ</text>
+<text x="643.00" y="165.00" font-size="29" text-anchor="middle" fill="#19393e" font-weight="450">ℤ</text>
+<path d="M149.00,157.00 L309.00,157.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M452.00,157.00 L605.00,157.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<text x="227.00" y="133.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">(−2, 2)</text>
+<text x="529.00" y="133.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">(2, 2)</text>
+<text x="114.00" y="210.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">次数 6</text>
+<text x="382.00" y="210.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">次数 5</text>
+<text x="643.00" y="210.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">次数 4</text>
+<text x="380.00" y="270.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">五次同调由 (1,−1) 生成，阶为 2。</text></g></svg>

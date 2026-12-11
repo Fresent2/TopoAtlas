@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">共轭线丛的两个 Chern 根</title><desc id="desc">复线丛的底层实丛复化后分裂成原线丛与其共轭。两根为 x 和 −x，二阶对称积为 −x²。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">共轭线丛的两个 Chern 根</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<text x="153.00" y="182.00" font-size="29" text-anchor="middle" fill="#19393e" font-weight="450">(Lℝ)ℂ</text>
+<path d="M211.00,170.00 L321.00,123.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M211.00,178.00 L321.00,223.00" fill="none" stroke="#ab562c" stroke-width="2" marker-end="url(#tip)"/>
+<text x="357.00" y="125.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">L</text>
+<text x="357.00" y="233.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">L̄</text>
+<text x="427.00" y="133.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">c₁(L) = x</text>
+<text x="427.00" y="159.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">c₁(L̄) = −x</text>
+<text x="427.00" y="185.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">p₁(Lℝ) = −c₂((Lℝ)ℂ) = x²</text></g></svg>

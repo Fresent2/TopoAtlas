@@ -1,158 +1,84 @@
 {
-  "schemaVersion": 1,
-  "startedAt": "2026-12-10T14:02:04.959Z",
-  "finishedAt": "2026-12-10T14:02:32.307Z",
+  "started_at_utc": "2026-12-11T14:20:10.295609+00:00",
   "status": "passed",
-  "scriptSha256": "54693c95e00a65bb5119616dbe8c19bf8d045837d85a590b42bbb3535dc200b5",
-  "projectSourceUnchanged": true,
-  "platform": "linux",
-  "nodeVersion": "v24.22.3",
-  "isolatedTemporaryCopy": true,
-  "unicodeAndSpacedTemporaryPath": true,
-  "browserExecutionPerformed": false,
-  "isolatedBaselineRebuilt": true,
-  "baselineBuild": {
-    "generatedAt": "2026-12-10T14:02:06.853Z",
-    "contentHash": "4fda14c9b8eec280ebc3ffbcdef324637aa3f0125f7c255a767eb4b4c383caca",
-    "stats": {
-      "entries": 97,
-      "modules": 6,
-      "completeProofs": 41,
-      "workedExamples": 14,
-      "definitions": 28,
-      "theorems": 51,
-      "figures": 48,
-      "edges": 226,
-      "formulas": 4752,
-      "hanCharacters": 81476,
-      "leanDeclarations": 436,
-      "leanVerified": 436,
-      "mappedEntries": 24
-    }
-  },
-  "results": [
+  "platform": "win32",
+  "node": "v20.11.1",
+  "archive": "candidate-math-reviewed.zip",
+  "archive_sha256": "36bf84906ac95941eec07b35311ebab2ce18c35e165c1e924bf842972091ece0",
+  "script_sha256": "b4b4e161e6a272c4cdf81e4e7d89d493995dc19ed150cec70f8cf6c44c4a0727",
+  "fixtures": [
     {
-      "name": "clean copied release",
-      "expectedErrorCode": null,
-      "exitCode": 0,
-      "reportValid": true,
-      "detectedErrorCodes": [],
-      "passed": true
-    },
-    {
-      "name": "changed published application",
-      "expectedErrorCode": "BYTE_MISMATCH",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
+      "case": "renderer-bytes",
+      "file": "dist/assets/torus-webgl.js",
+      "exit_code": 1,
+      "detected_codes": [
         "BYTE_MISMATCH"
       ],
-      "passed": true
+      "expected_code": "BYTE_MISMATCH"
     },
     {
-      "name": "missing font asset",
-      "expectedErrorCode": "MISSING_RESOURCE",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "VALUE_MISMATCH",
-        "FILE_UNREADABLE",
-        "BYTE_MISMATCH",
-        "MISSING_RESOURCE"
-      ],
-      "passed": true
-    },
-    {
-      "name": "external CSS runtime dependency",
-      "expectedErrorCode": "EXTERNAL_RUNTIME_RESOURCE",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "BYTE_MISMATCH",
-        "EXTERNAL_RUNTIME_RESOURCE"
-      ],
-      "passed": true
-    },
-    {
-      "name": "external srcset candidate after inline data",
-      "expectedErrorCode": "EXTERNAL_RUNTIME_RESOURCE",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "EXTERNAL_RUNTIME_RESOURCE"
-      ],
-      "passed": true
-    },
-    {
-      "name": "broken reading anchor",
-      "expectedErrorCode": "MISSING_FRAGMENT",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "MISSING_FRAGMENT"
-      ],
-      "passed": true
-    },
-    {
-      "name": "script-dependent reading link",
-      "expectedErrorCode": "SCRIPT_DEPENDENT_BOOK_LINK",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "SCRIPT_DEPENDENT_BOOK_LINK"
-      ],
-      "passed": true
-    },
-    {
-      "name": "missing published license",
-      "expectedErrorCode": "FILE_UNREADABLE",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "FILE_UNREADABLE",
+      "case": "signed-lean-download",
+      "file": "dist/sources/lean/TopoAtlas/Duality/IntegralCap.lean",
+      "exit_code": 1,
+      "detected_codes": [
         "BYTE_MISMATCH"
       ],
-      "passed": true
+      "expected_code": "BYTE_MISMATCH"
     },
     {
-      "name": "changed downloadable Markdown",
-      "expectedErrorCode": "BYTE_MISMATCH",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
+      "case": "article-download",
+      "file": "dist/sources/DUA-023.md",
+      "exit_code": 1,
+      "detected_codes": [
         "BYTE_MISMATCH"
       ],
-      "passed": true
+      "expected_code": "BYTE_MISMATCH"
     },
     {
-      "name": "changed audited Lean source",
-      "expectedErrorCode": "LEAN_EVIDENCE_INVALID",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "LEAN_EVIDENCE_INVALID",
+      "case": "faculty-claim",
+      "file": "reports/acceptance-catalog.json",
+      "exit_code": 1,
+      "detected_codes": [
         "BYTE_MISMATCH",
+        "UNSUPPORTED_ACCEPTANCE",
         "VALUE_MISMATCH"
       ],
-      "passed": true
+      "expected_code": "UNSUPPORTED_ACCEPTANCE"
     },
     {
-      "name": "atlas JavaScript expression is rejected without evaluation",
-      "expectedErrorCode": "ATLAS_JSON",
-      "exitCode": 1,
-      "reportValid": false,
-      "detectedErrorCodes": [
-        "ATLAS_JSON"
+      "case": "public-register-copy",
+      "file": "dist/evidence/acceptance-summary.json",
+      "exit_code": 1,
+      "detected_codes": [
+        "BYTE_MISMATCH"
       ],
-      "passed": true
+      "expected_code": "BYTE_MISMATCH"
     },
     {
-      "name": "restored copied release",
-      "expectedErrorCode": null,
-      "exitCode": 0,
-      "reportValid": true,
-      "detectedErrorCodes": [],
-      "passed": true
+      "case": "volume-fragment",
+      "file": "dist/volumes/duality.html",
+      "exit_code": 1,
+      "detected_codes": [
+        "MISSING_FRAGMENT"
+      ],
+      "expected_code": "MISSING_FRAGMENT"
+    },
+    {
+      "case": "missing-figure",
+      "file": "dist/figures/iteration-02/dua-023.svg",
+      "exit_code": 1,
+      "detected_codes": [
+        "BYTE_MISMATCH",
+        "FILE_UNREADABLE",
+        "MISSING_RESOURCE",
+        "VALUE_MISMATCH"
+      ],
+      "expected_code": "FILE_UNREADABLE"
     }
-  ]
+  ],
+  "archived_gate_sha256": "b4b4e161e6a272c4cdf81e4e7d89d493995dc19ed150cec70f8cf6c44c4a0727",
+  "initial_gate": "passed",
+  "content_hash": "6cc136998470e966e7b8026665c119cb36bad4a75287485567162588f2bcba46",
+  "restored_gate": "passed",
+  "finished_at_utc": "2026-12-11T14:21:07.016687+00:00"
 }

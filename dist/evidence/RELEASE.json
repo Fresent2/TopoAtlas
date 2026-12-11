@@ -1,125 +1,56 @@
 {
   "name": "TopoAtlas",
-  "version": "0.1.0",
-  "iteration": "01",
+  "version": "0.2.0",
+  "iteration": "02",
   "status": "released",
-  "created_at_utc": "2026-12-10T13:53:54.174784+00:00",
-  "contentHash": "75f0203255790c71b101ef402308049a6d42a5940a3e09a29c115c1faf23134c",
-  "knowledge": {
-    "entries": 97,
+  "snapshot_frozen_at_utc": "2026-12-11T14:35:36.487870+00:00",
+  "contentHash": "6cc136998470e966e7b8026665c119cb36bad4a75287485567162588f2bcba46",
+  "statistics": {
+    "entries": 144,
     "modules": 6,
-    "completeProofs": 41,
-    "workedExamples": 14,
+    "completeProofs": 87,
+    "workedExamples": 32,
     "definitions": 28,
-    "theorems": 51,
-    "figures": 48,
-    "edges": 226,
-    "formulas": 4752,
-    "hanCharacters": 81476,
-    "leanDeclarations": 436,
-    "leanVerified": 436,
-    "mappedEntries": 24
+    "theorems": 76,
+    "figures": 90,
+    "edges": 406,
+    "formulas": 7028,
+    "hanCharacters": 131813,
+    "leanDeclarations": 740,
+    "leanVerified": 740,
+    "mappedEntries": 49
   },
-  "proof_levels": {
-    "complete": 41,
-    "worked-example": 14,
-    "definition": 17,
-    "outline": 21,
-    "overview": 4
+  "public_site": "https://fresent2.github.io/TopoAtlas/",
+  "source_repository": "https://github.com/Fresent2/TopoAtlas",
+  "tag": "iteration-02",
+  "artifacts": {
+    "TopoAtlas-Iteration-02.zip": "https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.zip",
+    "TopoAtlas-Iteration-02.sha256": "https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.sha256",
+    "TopoAtlas-Iteration-02.package.json": "https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.package.json",
+    "TopoAtlas-Iteration-02.verification.json": "https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.verification.json"
   },
-  "all_entries_have_exercises_and_answers": true,
-  "lean": {
-    "lean_version": "4.26.0",
+  "proof": {
+    "lean": "4.26.0",
     "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
-    "explicit_declarations": 436,
-    "theorems": 261,
-    "definitions": 166,
-    "structures": 9,
-    "mathlib_reuse_bridges": 11,
-    "project_authored_declarations": 425,
-    "core_declarations": 34,
-    "dependency_nodes": 1392,
-    "dependency_edges": 22473
+    "explicit_declarations": 740,
+    "theorems": 392,
+    "core_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "primary_finished_at": "2026-12-11T13:57:04.249938+00:00",
+    "independent_finished_at": "2026-12-11T14:30:47.866547+00:00",
+    "negative_fixtures": 7,
+    "dependencies_cache_reused": true,
+    "project_compilation_cache_reused": false
   },
-  "core_proof_guides": 5,
-  "reading_routes": 5,
-  "runtime": "Self-contained static website with optional local Node HTTP server",
-  "frontend_install_required": false,
-  "lean_dependency_cache_included": false,
-  "source_origin": "New independent TopoAtlas project",
-  "scope": [
-    "illustrated-knowledge-library",
-    "audited-lean-code-library"
-  ],
-  "excluded": [
-    "geometry-laboratory",
-    "freehand-knot-editor"
-  ],
-  "pending": [
-    "Real five-learner teaching pilot",
-    "Native Windows/macOS runtime acceptance",
-    "Geometric realization and singular-comparison bridges; general topological Poincare duality formalization"
-  ],
-  "evidence": [
-    "content-validation.json",
-    "test-results.json",
-    "browser-qa.json",
-    "lean-verification.json",
-    "lean-independent-verification.json",
-    "lean-package-check.json",
-    "node-minimum-version.json",
-    "static-release-validation.json",
-    "static-release-regression.json",
-    "package-rehearsal.json",
-    "documentation-links.json",
-    "knowledge-release-summary.json",
-    "targeted-mathematical-review.json",
-    "delivery-usability-review.md",
-    "work-session.json",
-    "node20-full-baseline.json",
-    "node20-content-supplement.json"
-  ],
-  "updated_at_utc": "2026-12-10T14:29:30.987416+00:00",
-  "tested_runtime_platforms": [
-    {
-      "platform": "Linux x86_64",
-      "node": "20.11.1",
-      "validation": "Full isolated baseline: validate, 24 tests, strict build, static gate. Later COH-013 content-only supplement: validate/build/static gate, with unchanged test-source hashes."
-    },
-    {
-      "platform": "Linux x86_64",
-      "node": "24.22.3",
-      "validation": "Main development/build, 24 tests, static gate, browser HTTP use and candidate extraction/rebuild; final archive results are in the companion verification receipt."
-    }
-  ],
-  "validation": {
-    "automated_functional_tests": {
-      "passed": 24,
-      "failed": 0
-    },
-    "static_gate": {
-      "passed": 8229,
-      "failed": 0,
-      "note": "Per-file/link/declaration checks, not 8229 distinct feature tests."
-    },
-    "lean_negative_cases": {
-      "correctly_rejected": 7
-    },
-    "static_negative_cases": {
-      "correctly_rejected": 10,
-      "clean_baselines": 2
-    },
-    "browser": "Actual local HTTP interactions; explicit platform limitations in browser-qa.json",
-    "candidate_rehearsal": "passed; historical candidate report retained with its original archive hash and timestamps",
-    "mathematical_targeted_review": "26 selected articles; a targeted textual review, not an independent formalization of all articles",
-    "final_archive_verification": "See the external companion TopoAtlas-Iteration-01.verification.json for the exact delivered archive."
+  "acceptance": {
+    "candidates": 104,
+    "strict": 94,
+    "open": 10,
+    "faculty_signoffs": 0
   },
-  "release_records_frozen_at_utc": "2026-12-10T14:29:30.987416+00:00",
-  "elapsed_work_seconds_at_freeze": 10800.987,
-  "companion_files": [
-    "TopoAtlas-Iteration-01.sha256",
-    "TopoAtlas-Iteration-01.package.json",
-    "TopoAtlas-Iteration-01.verification.json"
-  ],
-  "companion_verification_note": "The exact final ZIP is independently extracted and rebuilt after creation. Its SHA-256 and results are in the external companion verification receipt, avoiding archive self-reference."
+  "package_record": "同名外部回执记录本 ZIP 的摘要、逐文件清单、新目录编译与实际运行。",
+  "elapsed_at_freeze_minutes": 180.148
 }

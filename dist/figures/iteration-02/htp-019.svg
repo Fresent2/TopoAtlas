@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">带基点的升起唯一</title><desc id="desc">覆盖邻域里的两张开片分别同胚到底部的同一开集。固定起点后，基底上一条道路的提升在每个开片内唯一延续。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">带基点的升起唯一</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M62,100 Q166,65 272,100" stroke="#38658b" stroke-width="4" fill="none"/>
+<circle cx="114.00" cy="87.00" r="5" fill="#38658b" stroke="none" stroke-width="2"/>
+<path d="M62,160 Q166,125 272,160" stroke="#26766e" stroke-width="4" fill="none"/>
+<circle cx="114.00" cy="147.00" r="5" fill="#26766e" stroke="none" stroke-width="2"/>
+<path d="M62,245 Q166,210 272,245" stroke="#ab562c" stroke-width="4" fill="none"/>
+<circle cx="114.00" cy="232.00" r="5" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M287.00,105.00 L294.00,223.00" fill="none" stroke="#19393e" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="5 6"/>
+<text x="358.00" y="123.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">每个开片映同胚至 U。</text>
+<text x="358.00" y="149.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">n ≥ 2 时 Sⁿ 单连通，基点选定提升。</text>
+<text x="358.00" y="175.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">同样提升带基点同伦，得到单射。</text></g></svg>

@@ -1,0 +1,166 @@
+"""Compute witnesses for the finite mod-two cap map. Lean independently checks them.
+
+The Python elimination is not used as a trusted proof. It supplies binary rows
+for an inverse chain map and homotopies on the original 9/27/18 chain groups.
+"""
+from itertools import combinations
+from pathlib import Path
+import argparse
+
+
+def product(left, right):
+    def row(mask):
+        result = 0
+        while mask:
+            bit = mask & -mask
+            result ^= right[bit.bit_length() - 1]
+            mask ^= bit
+        return result
+    return [row(r) for r in left]
+
+
+def transpose(matrix, width):
+    return [sum(((r >> j) & 1) << i for i, r in enumerate(matrix)) for j in range(width)]
+
+
+def identity(n):
+    return [1 << j for j in range(n)]
+
+
+def add(a, b):
+    assert len(a) == len(b)
+    return [x ^ y for x, y in zip(a, b)]
+
+
+def pivots(vector, basis):
+    for k in sorted(basis, reverse=True):
+        if vector >> k & 1:
+            vector ^= basis[k]
+    if vector:
+        basis[vector.bit_length() - 1] = vector
+        return True
+    return False
+
+
+def kernel(rows, n):
+    equations = {}
+    for r in rows:
+        pivots(r, equations)
+    vectors = []
+    for j in range(n):
+        if j in equations:
+            continue
+        x = 1 << j
+        for k in sorted(equations):
+            if (equations[k] & x).bit_count() % 2:
+                x |= 1 << k
+        vectors.append(x)
+    return vectors
+
+
+def inverse(rows):
+    n = len(rows)
+    m = [r | (1 << (n+i)) for i,r in enumerate(rows)]
+    for j in range(n):
+        k = next(i for i in range(j, n) if m[i] >> j & 1)
+        m[j], m[k] = m[k], m[j]
+        for i in range(n):
+            if i != j and m[i] >> j & 1:
+                m[i] ^= m[j]
+    return [r >> n for r in m]
+
+
+def splitting(d, dims):
+    boundaries = [[] for _ in dims]
+    lifts = [[] for _ in dims]
+    for k in (1, 2):
+        space = {}
+        for j, image in enumerate(transpose(d[k], dims[k])):
+            if pivots(image, space):
+                boundaries[k-1].append(image)
+                lifts[k].append(1 << j)
+    incl, proj, homotopy = [], [], []
+    for k,n in enumerate(dims):
+        space = {}
+        for b in boundaries[k]:
+            assert pivots(b, space)
+        reps = [z for z in kernel(d[k],n) if pivots(z,space)]
+        basis = boundaries[k] + reps + lifts[k]
+        assert len(basis) == n
+        coordinates = inverse(transpose(basis,n))
+        length = len(boundaries[k])
+        incl.append(transpose(reps,n))
+        proj.append(coordinates[length:length+len(reps)])
+        if k < 2:
+            homotopy.append(product(transpose(lifts[k+1],dims[k+1]),coordinates[:length]))
+    return incl,proj,homotopy
+
+
+def certificate():
+    def pt(x,y):
+        return x%3 + 3*(y%3)
+    faces = sorted(tuple(sorted(f)) for y in range(3) for x in range(3)
+        for f in [(pt(x,y),pt(x+1,y),pt(x+1,y+1)),(pt(x,y),pt(x,y+1),pt(x+1,y+1))])
+    edges = sorted({e for f in faces for e in combinations(f,2)})
+    eidx = {e:i for i,e in enumerate(edges)}
+    bd1 = [sum(1 << i for i,e in enumerate(edges) if v in e) for v in range(9)]
+    bd2 = [sum(1 << t for t,f in enumerate(faces) if set(e)<=set(f)) for e in edges]
+    # Indices follow homological degree: A₂ = C⁰, A₀ = C².
+    A = [[],transpose(bd2,18),transpose(bd1,27)]
+    B = [[],bd1,bd2]
+    F = [
+        [sum(1 << t for t,f in enumerate(faces) if f[2]==v) for v in range(9)],
+        [0]*27,
+        [1 << f[0] for f in faces],
+    ]
+    for a,b,c in faces:
+        F[1][eidx[b,c]] ^= 1 << eidx[a,b]
+    dimsA, dimsB = (18,27,9),(9,27,18)
+    IA,PA,hA = splitting(A,dimsA)
+    IB,PB,hB = splitting(B,dimsB)
+    G = []
+    for k in range(3):
+        coords = product(PB[k], product(F[k],IA[k]))
+        G.append(product(IA[k],product(inverse(coords),PB[k])))
+    data = {'bd1':(bd1,27),'bd2':(bd2,18),'cap0':(F[0],18),'cap1':(F[1],27),'cap2':(F[2],9)}
+    for k in range(3):
+        data['inverse'+str(k)] = (G[k],dimsB[k])
+    for label,D,dims,I,P,h,U,T in [('source',A,dimsA,IA,PA,hA,G,F),('target',B,dimsB,IB,PB,hB,F,G)]:
+        M = [add(product(U[k],T[k]),identity(dims[k])) for k in range(3)]
+        H = [add(product(M[k+1],h[k]),product(h[k],product(M[k],product(I[k],P[k])))) for k in range(2)]
+        for k in range(3):
+            got = [0]*dims[k]
+            if k < 2:got = add(got,product(D[k+1],H[k]))
+            if k > 0:got = add(got,product(H[k-1],D[k]))
+            assert got == M[k]
+            if k < 2:data[label+'H'+str(k)] = (H[k],dims[k])
+    for k in (1,2):
+        assert product(B[k],F[k]) == product(F[k-1],A[k])
+        assert product(A[k],G[k]) == product(G[k-1],B[k])
+    return data
+
+
+def source_text():
+    declarations = ['import Mathlib.Data.Fin.VecNotation', 'import Mathlib.Data.ZMod.Basic',
+        'import Mathlib.Data.Matrix.Basic', '', '/-! Explicit elimination witnesses for the nine-vertex cap map.',
+        'Generated by scripts/cap-certificates.py. GridCap.lean checks the matrix identities in Lean. -/',
+        'namespace TopoAtlas.GridCap.Witnesses', '',
+        'def decode {m n : ℕ} (rows : Fin m → ℕ) : Matrix (Fin m) (Fin n) (ZMod 2) :=',
+        '  fun i j => if (rows i).testBit j.val then 1 else 0', '']
+    for name,(rows,n) in certificate().items():
+        declarations.extend([f'def {name} : Matrix (Fin {len(rows)}) (Fin {n}) (ZMod 2) :=',
+            '  decode !['+', '.join(str(x) for x in rows)+']',''])
+    return '\n'.join(declarations+['end TopoAtlas.GridCap.Witnesses',''])
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--check',action='store_true')
+    args = parser.parse_args()
+    target = Path(__file__).resolve().parents[1] / 'lean/TopoAtlas/Duality/CapWitnesses.lean'
+    data=source_text().encode('utf-8')
+    if args.check:
+        if target.read_bytes()!=data:raise SystemExit('Cap witness source differs.')
+        print('Recomputed the cap witnesses and all homotopy equations.')
+    else:
+        target.write_bytes(data)

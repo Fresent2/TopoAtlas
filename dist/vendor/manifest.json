@@ -26,5 +26,15 @@
     "archive_sha256": "f3a8076b450505f0671fa78a6efb5e7726883e2c6dfb13b29261872803610203",
     "license": "MIT",
     "source": "https://registry.npmjs.org/@cfworker/json-schema"
+  },
+  {
+    "name": "three",
+    "version": "0.180.0",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/three/v/0.180.0",
+    "archive_sha256": "ad66d724565ee29a2467277fa84daa5ed0211d6b8d446e9ef29f6bae0cd14144",
+    "npm_integrity": "sha512-o+qycAMZrh+TsE01GqWUxUIKR1AL0S8pq7zDkYOQw8GqfX8b8VoCKYUoHbhiX5j+7hr8XsuHDVU6+gkQJQKg9w==",
+    "browser_sha256": "6ff456d65d19a75dd11db61ebf895b3cff027d7b1661c353bf6b6d5ab8546717",
+    "rebuild": "scripts/vendor-three.mjs with esbuild 0.25.10"
   }
 ]

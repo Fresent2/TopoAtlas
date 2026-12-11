@@ -1,0 +1,186 @@
+{
+  "checked_at_utc": "2026-12-11T14:19:57.900224+00:00",
+  "scope": "围绕历史专题查核原始论文的著录。记录 Crossref 返回的题名、年份和页码；原文与章节目次另核对。",
+  "bibliography_sha256": "2eb502e1a3fae953dfad8c44014f051de0cbe8eea1d64f8e06adeb47c48f0ea7",
+  "doi_records": [
+    {
+      "id": "whitney",
+      "doi": "10.1073/pnas.21.7.464",
+      "source": "https://api.crossref.org/works/10.1073/pnas.21.7.464",
+      "catalog_title": "Sphere-Spaces",
+      "registry_title": "Sphere-Spaces",
+      "title_match": true,
+      "registry_year": 1935,
+      "catalog_year": 1935,
+      "authors": [
+        "Hassler Whitney"
+      ],
+      "journal": [
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "pages": "464-468",
+      "status": "retrieved"
+    },
+    {
+      "id": "chern",
+      "doi": "10.2307/1969037",
+      "source": "https://api.crossref.org/works/10.2307/1969037",
+      "catalog_title": "Characteristic Classes of Hermitian Manifolds",
+      "registry_title": "Characteristic Classes of Hermitian Manifolds",
+      "title_match": true,
+      "registry_year": 1946,
+      "catalog_year": 1946,
+      "authors": [
+        "Shiing-shen Chern"
+      ],
+      "journal": [
+        "The Annals of Mathematics"
+      ],
+      "pages": "85",
+      "status": "retrieved"
+    },
+    {
+      "id": "steenrod",
+      "doi": "10.2307/1969172",
+      "source": "https://api.crossref.org/works/10.2307/1969172",
+      "catalog_title": "Products of Cocycles and Extensions of Mappings",
+      "registry_title": "Products of Cocycles and Extensions of Mappings",
+      "title_match": true,
+      "registry_year": 1947,
+      "catalog_year": 1947,
+      "authors": [
+        "N. E. Steenrod"
+      ],
+      "journal": [
+        "The Annals of Mathematics"
+      ],
+      "pages": "290",
+      "status": "retrieved"
+    },
+    {
+      "id": "cech",
+      "doi": "10.4064/fm-19-1-149-183",
+      "source": "https://api.crossref.org/works/10.4064/fm-19-1-149-183",
+      "catalog_title": "Théorie générale de l’homologie dans un espace quelconque",
+      "registry_title": "Théorie générale de l'homologie dans un espace quelconque",
+      "title_match": true,
+      "registry_year": 1932,
+      "catalog_year": 1932,
+      "authors": [
+        "Eduard Čech"
+      ],
+      "journal": [
+        "Fundamenta Mathematicae"
+      ],
+      "pages": "149-183",
+      "status": "retrieved"
+    },
+    {
+      "id": "kunneth",
+      "doi": "10.1007/BF01456242",
+      "source": "https://api.crossref.org/works/10.1007/BF01456242",
+      "catalog_title": "Über die Bettischen Zahlen einer Produktmannigfaltigkeit",
+      "registry_title": "Über die Bettischen Zahlen einer Produktmannigfaltigkeit",
+      "title_match": true,
+      "registry_year": 1923,
+      "catalog_year": 1923,
+      "authors": [
+        "Hermann Künneth"
+      ],
+      "journal": [
+        "Mathematische Annalen"
+      ],
+      "pages": "65-85",
+      "status": "retrieved"
+    },
+    {
+      "id": "whitehead",
+      "doi": "10.1090/S0002-9904-1949-09175-9",
+      "source": "https://api.crossref.org/works/10.1090/S0002-9904-1949-09175-9",
+      "catalog_title": "Combinatorial Homotopy I",
+      "registry_title": "Combinatorial homotopy. I",
+      "title_match": true,
+      "registry_year": 1949,
+      "catalog_year": 1949,
+      "authors": [
+        "J. H. C. Whitehead"
+      ],
+      "journal": [
+        "Bulletin of the American Mathematical Society"
+      ],
+      "pages": "213-245",
+      "status": "retrieved"
+    },
+    {
+      "id": "thom",
+      "doi": "10.24033/asens.998",
+      "source": "https://api.crossref.org/works/10.24033/asens.998",
+      "catalog_title": "Espaces fibrés en sphères et carrés de Steenrod",
+      "registry_title": "Espaces fibrés en sphères et carrés de Steenrod",
+      "title_match": true,
+      "registry_year": 1952,
+      "catalog_year": 1952,
+      "authors": [
+        "René Thom"
+      ],
+      "journal": [
+        "Annales scientifiques de l'École normale supérieure"
+      ],
+      "pages": "109-182",
+      "status": "retrieved"
+    },
+    {
+      "id": "lefschetz",
+      "doi": "10.2307/1989171",
+      "source": "https://api.crossref.org/works/10.2307/1989171",
+      "catalog_title": "Intersections and Transformations of Complexes and Manifolds",
+      "registry_title": "Intersections and transformations of complexes and manifolds",
+      "title_match": true,
+      "registry_year": 1926,
+      "catalog_year": 1926,
+      "authors": [
+        "Solomon Lefschetz"
+      ],
+      "journal": [
+        "Transactions of the American Mathematical Society"
+      ],
+      "pages": "1-49",
+      "status": "retrieved"
+    },
+    {
+      "id": "eilenberg-zilber",
+      "doi": "10.2307/2372629",
+      "source": "https://api.crossref.org/works/10.2307/2372629",
+      "catalog_title": "On Products of Complexes",
+      "registry_title": "On Products of Complexes",
+      "title_match": true,
+      "registry_year": 1953,
+      "catalog_year": 1953,
+      "authors": [
+        "Samuel Eilenberg",
+        "J. A. Zilber"
+      ],
+      "journal": [
+        "American Journal of Mathematics"
+      ],
+      "pages": "200",
+      "status": "retrieved"
+    }
+  ],
+  "publisher_and_primary_documents": [
+    {
+      "id": "munkres",
+      "title": "Elements of Algebraic Topology, second edition",
+      "year": 2025,
+      "source": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781003621478",
+      "detail": "出版社题录列三位作者；目录第 2.5 节讨论 The Algebra of Subdivision。"
+    },
+    {
+      "id": "hurewicz-ii",
+      "title": "Beiträge zur Topologie der Deformationen II. Homotopie- und Homologiegruppen",
+      "year": 1935,
+      "source": "https://ncatlab.org/nlab/files/Hurewicz-BeitraegeII.pdf",
+      "detail": "原文列同伦群与同调群之间的关系。"
+    }
+  ]
+}

@@ -38,7 +38,7 @@ def source_hashes():
    for n in ['lean-toolchain','lakefile.toml','lake-manifest.json']}
 def audit_input_hashes():
  return {p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
-   for p in [ROOT/'scripts/lean-inventory.py',ROOT/'scripts/lean-audit.py',ROOT/'scripts/lean-generate-torus.py']}
+   for p in [ROOT/'scripts/lean-inventory.py',ROOT/'scripts/lean-audit.py',ROOT/'scripts/lean-generate-torus.py',ROOT/'scripts/cap-certificates.py',ROOT/'scripts/integer-cap-certificates.py']}
 started=now(); env=os.environ.copy()
 env['PYTHONIOENCODING']='utf-8';env['PYTHONUTF8']='1'
 if env.get('LEAN_BIN_DIR'):env['PATH']=env['LEAN_BIN_DIR']+os.pathsep+env.get('PATH','')
@@ -84,11 +84,16 @@ try:
   catalog.append(r)
  (REPORTS/'lean-catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n', encoding='utf-8', newline='\n')
  names={r['declaration'] for r in catalog}
+ helpers=raw.get('supporting_constants',[])
  nodes={r['declaration']:{'id':r['declaration'],'label':r['declaration'].split('.')[-1],
         'origin':r['origin'],'kind':r['kind'],'module':r['module'],'knowledge_ids':r['knowledge_ids'],
         'external':False} for r in catalog}
+ for h in helpers:
+  source=h['source_module']
+  nodes[h['declaration']]={'id':h['declaration'],'label':h['declaration'].split('.')[-1],
+    'origin':'project-generated','source_module':source,'external':False}
  edges=[]
- for r in catalog:
+ for r in [*catalog,*helpers]:
   for kind,key in [('type','type_dependencies'),('proof','proof_dependencies')]:
    for dep in r[key]:
     if dep==r['declaration']:continue
@@ -98,7 +103,7 @@ try:
        'external':dep not in names}
     edges.append({'source':r['declaration'],'target':dep,'kind':kind})
  graph={'schema_version':'1.0','method':raw['method'],
-        'edge_direction':'dependent-to-dependency','scope':'Direct constants in selected elaborated types and proof terms; transitive axiom closure separately audited.',
+        'edge_direction':'dependent-to-dependency','scope':'Direct constants in elaborated types and proof terms, including generated project helpers. Project closures stop at external library leaves; transitive kernel axiom closure is unrestricted.',
         'nodes':list(nodes.values()),'edges':edges}
  (REPORTS/'lean-dependencies.json').write_text(json.dumps(graph,ensure_ascii=False,indent=2)+'\n', encoding='utf-8', newline='\n')
  final_source_hashes=source_hashes()
@@ -115,13 +120,14 @@ try:
   'build_exit_code':0,'audit_exit_code':0,'explicit_declarations':len(catalog),
   'theorems':sum(r['kind']=='theorem' for r in catalog),
   'definitions':sum(r['kind']=='definition' for r in catalog),
+  'inductives':sum(r['kind']=='inductive' for r in catalog),
   'structures':sum(r['kind']=='structure' for r in catalog),
   'mathlib_reuse_bridges':sum(r['origin']=='mathlib-reuse' for r in catalog),
   'project_authored_declarations':sum(r['origin']=='project-new' for r in catalog),
   'core_declarations':sum(r.get('role')=='core' for r in catalog),
   'axiom_whitelist':['propext','Classical.choice','Quot.sound'],
   'all_axioms_within_whitelist':all(r['axiom_whitelist_passed'] for r in catalog),
-  'dependency_nodes':len(nodes),'dependency_edges':len(edges),'source_sha256':final_source_hashes,
+  'project_supporting_constants':len(helpers),'dependency_nodes':len(nodes),'dependency_edges':len(edges),'source_sha256':final_source_hashes,
   'audit_inputs_sha256':final_audit_hashes,
   'inputs_unchanged_during_audit':True,
   'runtime_platform':sys.platform,'report_encoding':'utf-8','path_key_convention':'posix-relative',

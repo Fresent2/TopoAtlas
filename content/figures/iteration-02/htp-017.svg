@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">从一条边送回基点闭路</title><desc id="desc">端点到基点选定路径。给边 pq 添上两条基点路径构成闭路；三角形的三条边在基本群的交换化中满足边界关系。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">从一条边送回基点闭路</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="96.00,218.00 240.00,101.00 303.00,220.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M96.00,218.00 L240.00,101.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M240.00,101.00 L303.00,220.00" fill="none" stroke="#ab562c" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M303.00,220.00 L96.00,218.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="96.00" cy="218.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="96.00" y="243.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">x₀</text>
+<circle cx="240.00" cy="101.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="240.00" y="126.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">p</text>
+<circle cx="303.00" cy="220.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="303.00" y="245.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">q</text>
+<text x="390.00" y="137.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">边 e : p → q</text>
+<text x="390.00" y="163.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">ℓₚ · e · ℓq⁻¹</text>
+<text x="390.00" y="189.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">在一维循环上，变更路径的项成对消去。</text></g></svg>

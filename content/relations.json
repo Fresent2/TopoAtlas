@@ -1,0 +1,266 @@
+[
+  {
+    "source": "FND-005",
+    "target": "FND-006",
+    "type": "subtype",
+    "evidence": "单个有序单形及其所有子面构成最小的一类有限单纯复形。"
+  },
+  {
+    "source": "FND-007",
+    "target": "HOM-004",
+    "type": "definition",
+    "evidence": "奇异链使用有符号删面的同一边界公式，生成元是连续映射。"
+  },
+  {
+    "source": "FND-009",
+    "target": "HOM-001",
+    "type": "definition",
+    "evidence": "用微分的核除以前一微分的像给出同调群的定义。"
+  },
+  {
+    "source": "FND-003",
+    "target": "HOM-005",
+    "type": "application",
+    "evidence": "连续棱柱产生链同伦，链同伦下降为同调映射相等。"
+  },
+  {
+    "source": "HTP-001",
+    "target": "HOM-005",
+    "type": "application",
+    "evidence": "同一对连续同伦映射在所有奇异同调群上有同一作用。"
+  },
+  {
+    "source": "HTP-014",
+    "target": "HOM-001",
+    "type": "application",
+    "evidence": "Hurewicz 映射把球面映射送到该球面基本类的同调像。"
+  },
+  {
+    "source": "HTP-017",
+    "target": "HTP-014",
+    "type": "specialization",
+    "evidence": "一次 Hurewicz 同态经基本群交换化得到同构。"
+  },
+  {
+    "source": "HTP-019",
+    "target": "HTP-020",
+    "type": "counterexample",
+    "evidence": "Hopf 圆丛不是离散覆盖，二次同伦群不能沿用覆盖空间等式。"
+  },
+  {
+    "source": "HOM-022",
+    "target": "HOM-005",
+    "type": "specialization",
+    "evidence": "零次棱柱是点的轨迹，直接给出端点边界。"
+  },
+  {
+    "source": "FND-021",
+    "target": "HOM-017",
+    "type": "model-comparison",
+    "evidence": "同一区间的胞腔、单纯和奇异模型由包含及比较映射联系。"
+  },
+  {
+    "source": "HOM-019",
+    "target": "HOM-010",
+    "type": "equivalence",
+    "evidence": "小链替换后，两种切除对的相对商复形由同一类小单形生成。"
+  },
+  {
+    "source": "HOM-020",
+    "target": "DUA-001",
+    "type": "application",
+    "evidence": "圆盘对的相对生成元经切除给出欧氏点的局部定向生成元。"
+  },
+  {
+    "source": "COH-001",
+    "target": "COH-004",
+    "type": "definition",
+    "evidence": "前面上链与后面上链的取值相乘，定义 Alexander–Whitney 杯积。"
+  },
+  {
+    "source": "COH-007",
+    "target": "COH-019",
+    "type": "generalization",
+    "evidence": "把各次齐次乘法延拓到任意有限支撑的齐次和。"
+  },
+  {
+    "source": "COH-020",
+    "target": "COH-018",
+    "type": "model-comparison",
+    "evidence": "前者添加形式退化单形，后者比较仿射单形与连续奇异单形，比较目标不同。"
+  },
+  {
+    "source": "COH-009",
+    "target": "HOM-014",
+    "type": "counterexample",
+    "evidence": "环面和楔和各次同调群相同，一次杯积却不同。"
+  },
+  {
+    "source": "COH-021",
+    "target": "COH-012",
+    "type": "specialization",
+    "evidence": "度二 Moore 空间的 smash 积给出非零的 Tor 项。"
+  },
+  {
+    "source": "COH-023",
+    "target": "COH-014",
+    "type": "specialization",
+    "evidence": "两个横截射影超平面算出二阶生成元在复射影平面上的平方。"
+  },
+  {
+    "source": "CHR-001",
+    "target": "CHR-017",
+    "type": "application",
+    "evidence": "由局部标架的转移矩阵取行列式符号来检测实丛取向。"
+  },
+  {
+    "source": "CHR-018",
+    "target": "COH-011",
+    "type": "application",
+    "evidence": "三重交的坐标复合公式在神经上成为一次上循环条件。"
+  },
+  {
+    "source": "CHR-019",
+    "target": "CHR-006",
+    "type": "specialization",
+    "evidence": "两个 Möbius 负接缝相乘后变为正接缝。"
+  },
+  {
+    "source": "CHR-020",
+    "target": "CHR-009",
+    "type": "specialization",
+    "evidence": "球面上的第一 Chern 数等于两个圆盘平凡化之间的绕数。"
+  },
+  {
+    "source": "CHR-016",
+    "target": "CHR-012",
+    "type": "equivalence",
+    "evidence": "复秩 r 丛的顶 Chern 类与其底层实定向丛的 Euler 类相等。"
+  },
+  {
+    "source": "DUA-003",
+    "target": "DUA-005",
+    "type": "definition",
+    "evidence": "定向基本类指定取帽积时使用的同调输入。"
+  },
+  {
+    "source": "COH-010",
+    "target": "DUA-005",
+    "type": "duality",
+    "evidence": "在闭定向流形上，与基本类取帽积把上同调送到互补维同调。"
+  },
+  {
+    "source": "DUA-016",
+    "target": "DUA-006",
+    "type": "model-comparison",
+    "evidence": "用重心旗标的实际边界计算验证二维对偶块的胞腔关系。"
+  },
+  {
+    "source": "DUA-018",
+    "target": "DUA-010",
+    "type": "duality",
+    "evidence": "环面上一次帽积把沿两条圆周的周期转换为互补一维类。"
+  },
+  {
+    "source": "DUA-019",
+    "target": "DUA-012",
+    "type": "specialization",
+    "evidence": "Möbius 带的相对基本类要求定向局部系统或模二系数。"
+  },
+  {
+    "source": "DUA-020",
+    "target": "DUA-013",
+    "type": "specialization",
+    "evidence": "穿孔欧氏空间的两端给紧支撑上同调的具体生成元。"
+  },
+  {
+    "source": "DUA-015",
+    "target": "COH-017",
+    "type": "model-comparison",
+    "evidence": "周期半方格和已有杯积算例使用同一份 18 面表。"
+  },
+  {
+    "source": "FND-022",
+    "target": "HOM-021",
+    "type": "history",
+    "evidence": "同调公理解释为什么任意胞腔计算都要读取附着映射的度数。"
+  },
+  {
+    "source": "HTP-021",
+    "target": "HTP-014",
+    "type": "history",
+    "evidence": "Hurewicz 的原始问题连接高维球面映射与首次非零的同调群。"
+  },
+  {
+    "source": "COH-024",
+    "target": "COH-008",
+    "type": "history",
+    "evidence": "Steenrod 的高阶杯积把链级交换的同伦变成可研究的运算。"
+  },
+  {
+    "source": "CHR-024",
+    "target": "CHR-011",
+    "type": "history",
+    "evidence": "Thom 的球丛研究用纤维相对余类连接定向和障碍。"
+  },
+  {
+    "source": "HTP-022",
+    "target": "DUA-014",
+    "type": "application",
+    "evidence": "平面反射就给 Klein 瓶定向系统的非平凡单值作用。"
+  },
+  {
+    "source": "DUA-022",
+    "target": "DUA-012",
+    "type": "specialization",
+    "evidence": "Möbius 带把带边界与取向扭转同时带入对偶。"
+  },
+  {
+    "source": "COH-026",
+    "target": "DUA-014",
+    "type": "duality",
+    "evidence": "实射影四维空间的扭系数同调逐次对上普通上同调。"
+  },
+  {
+    "source": "CHR-025",
+    "target": "COH-023",
+    "type": "application",
+    "evidence": "复切丛的两个 Chern 数用超平面自交一确定。"
+  },
+  {
+    "source": "DUA-023",
+    "target": "DUA-018",
+    "type": "model-comparison",
+    "evidence": "同一十八面上的整数绕行配对模二约化为有限配对。"
+  },
+  {
+    "source": "HOM-024",
+    "target": "HTP-014",
+    "type": "counterexample",
+    "evidence": "属二曲面的最高同调非零而二次同伦群为零，底空间并非单连通。"
+  },
+  {
+    "source": "FND-023",
+    "target": "DUA-012",
+    "type": "specialization",
+    "evidence": "圆盘的普通零次类对应有边界的相对最高类。"
+  },
+  {
+    "source": "FND-024",
+    "target": "DUA-021",
+    "type": "application",
+    "evidence": "由一次对偶的末顶点等式逐级追读实际接受内核检查的对象。"
+  },
+  {
+    "source": "DUA-023",
+    "target": "DUA-021",
+    "type": "model-comparison",
+    "evidence": "同一十八张有序面的整数帽积矩阵按系数约化到模二；两个不同的同伦逆证书分别核验。"
+  },
+  {
+    "source": "DUA-007",
+    "target": "DUA-023",
+    "type": "application",
+    "evidence": "顶点、边、面旗标的两级定向号在九点面表上逐项给出对偶块的边界与末顶点比较。"
+  }
+]

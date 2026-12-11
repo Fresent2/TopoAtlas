@@ -1,1 +1,4 @@
-Generated 27 edge certificates, 17 dual-tree entries; all require Lean verification.
+scripts/lean-generate-torus.py exit 0, 2 files byte-identical
+scripts/cap-certificates.py exit 0, 1 files byte-identical
+scripts/integer-cap-certificates.py exit 0, 1 files byte-identical
+scripts/iteration-02-figures.py exit 0, 43 files byte-identical

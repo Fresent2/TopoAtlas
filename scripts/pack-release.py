@@ -5,7 +5,7 @@ Run a candidate rehearsal:
   python3 scripts/pack-release.py --candidate --output /tmp/TopoAtlas-candidate.zip
 
 Run the release only after all checks and the requested work period:
-  python3 scripts/pack-release.py --output /absolute/path/TopoAtlas-Iteration-01.zip
+  python3 scripts/pack-release.py --output /absolute/path/TopoAtlas-Iteration-02.zip
 
 The ZIP contains one TopoAtlas/ directory and a SHA256SUMS.txt manifest.
 The archive's own SHA-256 and packaging receipt are external, never self-hashed.
@@ -26,8 +26,8 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent.parent
 ROOT_FILES = {
-    "README.md", "LICENSE", "THIRD-PARTY-NOTICES.md", "CONTENT-CONTRACT.md",
-    "NEXT-ITERATION-PROMPT.md", "START.html", "start.cmd", "start.sh", "package.json",
+    ".gitattributes", ".gitignore", "README.md", "LICENSE", "THIRD-PARTY-NOTICES.md", "CONTENT-CONTRACT.md",
+    "NEXT-ITERATION-PROMPT.md", "START.html", "start.cmd", "start.sh", "verify-lean.cmd", "package.json",
 }
 ROOT_DIRECTORIES = {"content", "dist", "docs", "lean", "public", "reports", "scripts", "src", "tests", "vendor"}
 EXCLUDED_COMPONENTS = {".lake", ".git", "node_modules", "__pycache__", ".build-stage", ".dist-previous"}
@@ -107,6 +107,17 @@ def verify_release_state(candidate: bool) -> dict:
     minimum = work.get("requested_duration_minutes", 180) * 60
     if not candidate:
         release = read_json("reports/RELEASE.json")
+        independent = read_json("reports/lean-independent-verification.json")
+        if (last.get("finished_at") != audit["finished_at"] or independent.get("status") != "verified"
+                or independent.get("baseline_finished_at") != audit["finished_at"]
+                or independent.get("source_sha256") != audit["source_sha256"]
+                or not independent.get("project_cache_empty_before_build")
+                or not independent.get("statements_axioms_dependencies_match")
+                or not independent.get("all_negative_tests_rejected")):
+            raise ValueError("The final archive requires an independent rebuild of this exact Lean audit")
+        for relative, expected in audit["audit_inputs_sha256"].items():
+            if digest((ROOT / relative).read_bytes()) != expected:
+                raise ValueError(f"Final audit input differs: {relative}")
         if elapsed < minimum:
             raise ValueError(f"Minimum work period not reached: {elapsed / 60:.2f} / {minimum / 60:g} minutes")
         if work.get("status") != "completed" or release.get("status") != "released":

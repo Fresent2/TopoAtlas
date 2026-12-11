@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">换帧符号与闭路和</title><desc id="desc">在三边圆周上，两份各有一个负接缝的线丛相乘后每条边的符号逐项相加，沿闭路的两个负号相消。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">换帧符号与闭路和</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M132.00,113.00 L186.56,207.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<text x="171.28" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">−</text>
+<path d="M186.56,207.50 L77.44,207.50" fill="none" stroke="#26766e" stroke-width="3"/>
+<text x="144.00" y="202.50" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">+</text>
+<path d="M77.44,207.50 L132.00,113.00" fill="none" stroke="#26766e" stroke-width="3"/>
+<text x="116.72" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">+</text>
+<text x="132.00" y="269.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">L</text>
+<path d="M376.00,113.00 L430.56,207.50" fill="none" stroke="#26766e" stroke-width="3"/>
+<text x="415.28" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">+</text>
+<path d="M430.56,207.50 L321.44,207.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<text x="388.00" y="202.50" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">−</text>
+<path d="M321.44,207.50 L376.00,113.00" fill="none" stroke="#26766e" stroke-width="3"/>
+<text x="360.72" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">+</text>
+<text x="376.00" y="269.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">M</text>
+<path d="M620.00,113.00 L674.56,207.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<text x="659.28" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">−</text>
+<path d="M674.56,207.50 L565.44,207.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<text x="632.00" y="202.50" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">−</text>
+<path d="M565.44,207.50 L620.00,113.00" fill="none" stroke="#26766e" stroke-width="3"/>
+<text x="604.72" y="155.25" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">+</text>
+<text x="620.00" y="269.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">L ⊗ M</text>
+<text x="250.00" y="184.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">⊗</text>
+<text x="501.00" y="184.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">=</text></g></svg>

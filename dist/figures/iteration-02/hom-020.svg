@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">圆盘对的连接映射</title><desc id="desc">定向圆盘按放射线三角剖分，内边成对抵消，弧形外边界给出圆周生成元。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">圆盘对的连接映射</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="204.00,173.00 204.00,88.00 264.10,112.90" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M204.00,88.00 L264.10,112.90" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 264.10,112.90 289.00,173.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M264.10,112.90 L289.00,173.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 289.00,173.00 264.10,233.10" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M289.00,173.00 L264.10,233.10" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 264.10,233.10 204.00,258.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M264.10,233.10 L204.00,258.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 204.00,258.00 143.90,233.10" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M204.00,258.00 L143.90,233.10" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 143.90,233.10 119.00,173.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M143.90,233.10 L119.00,173.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 119.00,173.00 143.90,112.90" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M119.00,173.00 L143.90,112.90" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="204.00,173.00 143.90,112.90 204.00,88.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M143.90,112.90 L204.00,88.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="204.00" cy="173.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="379.00" y="131.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">[D², S¹]  ↦  [∂D²]</text>
+<text x="379.00" y="157.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">内部径向边出现两次。</text>
+<text x="379.00" y="183.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">外边界各边只出现一次。</text></g></svg>

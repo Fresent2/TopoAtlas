@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">交换两个方向会反转方形定向</title><desc id="desc">两个单位区间的乘积方形沿对角线翻转，横轴与纵轴交换，有向面积变号。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">交换两个方向会反转方形定向</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="88.00,232.00 220.00,232.00 220.00,100.00 88.00,100.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M88.00,232.00 L220.00,100.00" fill="none" stroke="#38658b" stroke-width="1" stroke-dasharray="5 6"/>
+<path d="M88.00,232.00 L220.00,232.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M220.00,232.00 L220.00,100.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M220.00,100.00 L88.00,100.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M88.00,100.00 L88.00,232.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<text x="154.00" y="266.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">dx ∧ dy</text>
+<polygon points="462.00,232.00 594.00,232.00 594.00,100.00 462.00,100.00" fill="#fae9d9" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M462.00,232.00 L594.00,100.00" fill="none" stroke="#38658b" stroke-width="1" stroke-dasharray="5 6"/>
+<path d="M462.00,232.00 L462.00,100.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M462.00,100.00 L594.00,100.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M594.00,100.00 L594.00,232.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M594.00,232.00 L462.00,232.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<text x="528.00" y="266.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">dy ∧ dx</text>
+<path d="M266.00,164.00 L413.00,164.00" fill="none" stroke="#19393e" stroke-width="2" marker-end="url(#tip)"/>
+<text x="340.00" y="145.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">(x,y) ↦ (y,x)</text></g></svg>

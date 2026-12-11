@@ -1,82 +1,41 @@
-# 验证记录与复验方法
+# 第二轮实测与复验
 
-本文件区分数学核验、网站自动检查、实际浏览器操作和未完成的外部验收。具体数字以同包的机器报告为准；本轮运行平台为 Linux x86_64，网站测试使用 Chrome。
+数学内容、编译、公理、界面和发布包各保留独立记录。本文对应 0.2.0。第一轮原 ZIP 的输入摘要和对照计数见 [基线](../reports/iteration-02-baseline.json)。
 
-## 1. 发布前检查
+| 检查对象 | 实际依据和复验入口 |
+|---|---|
+| 六卷数学 | [逐项审查与开放问题](../reports/iteration-02-mathematical-review.json)，[十一项模型比较](../reports/model-comparisons.json)，[已补齐的二十一篇逐项复核](../reports/proof-review-cases.json)，运行 `python scripts/check-iteration-02.py` |
+| 定向与模二计算 | `python scripts/cap-certificates.py --check` 和 `python scripts/integer-cap-certificates.py --check` 再生成两组系数的链同伦候选，与 Lean 源码比较；内核对固定矩阵逐项计算 |
+| 主构建及公理 | [编译摘要](../reports/lean-verification.json)，[真实公理输出](../reports/lean-axioms.log)，执行 `python scripts/lean-audit.py` |
+| 干净项目复验 | [独立重编译](../reports/lean-independent-verification.json)；锁定的外部依赖缓存复用，项目编译输出从空目录开始 |
+| 数学验收 | `python scripts/acceptance.py` 从源码摘要、最近成功构建、实际类型和证明依赖生成候选及传递闭包 |
+| 静态站点 | `npm run validate`、`npm test`、`npm run build`、`node scripts/check-release.mjs`；[静态门禁](../reports/static-release-validation.json) |
+| 实际浏览器 | [浏览器检查记录](../reports/browser-qa.json)。可在独立 Chromium 配置中运行 `python scripts/browser-smoke.py --help` |
+| 最低 Node 版本 | [固定 Windows x64 发行版实测记录](../reports/node-minimum-version.json) |
+| 正式压缩包 | [发布附件及独立回执](https://github.com/Fresent2/TopoAtlas/releases/tag/iteration-02)。回执含归档摘要、文件数、独立重建、HTTP 资源及 Lean 核验结果 |
 
-在项目根目录依次运行：
+## 数学证据的读法
 
-```bash
-npm run validate
-npm test
-npm run build
-node scripts/check-release.mjs
+740 条显式声明包括 392 条定理。五个核心声明的传递公理限于 propext、Classical.choice、Quot.sound。重新生成报告时，锁文件、源码、审计脚本和 mathlib checkout 必须与固定快照一致。独立负例分别覆盖未完成证明、额外公理、不透明替代、缺失声明、锁文件不符、声明种类不符与审计期间修改源码。七个错误样本均被拒绝。`python scripts/check-lean-release.py` 还能逐边对照 68,300 条真实编译器依赖，并检查 52 个项目模块都由默认构建目标导入。[独立核验与拒绝记录](../reports/lean-independent-verification.json) · [九个核心结论的实际类型与公理输出](../reports/lean-core-print.log)
+
+中文数学审查包括系数与定向、紧性、边界与支撑、区别同胚与同伦等价、链级和商级陈述，并另用整数与模二算例核对。机器证据可重复执行；本轮教学试用提供了空白记录与评分标准，尚无参与者或学院签署。[教学试用](TEACHING-PILOT.md)
+
+## 界面复验
+
+知识图谱检查桌面、390 像素触控和“减少动态效果”。在隔离配置中实测 WebGL2 绘制、自动旋转、播放暂停、真实点选、800% 缩放、全屏、双指缩放、语义关系和一层/两层过滤，同时覆盖强制关闭 WebGL 的 Canvas 路径。自动化使用真实 Chromium 和软件 WebGL，手机尺寸为模拟视口。浏览器记录列出实际运行的项目与平台。
+
+Chrome 与 Edge 的实际桌面浏览均验证了滚轮缩放、键盘旋转、实体点选、运行中丢失 WebGL 上下文后的恢复，以及整系数帽积源文件下载。打印折叠中的文章也会生成完整页面，并在退出后恢复原小节。
+
+网站构建检查数学编号、文献、图像替代文本、KaTeX 解析、源码下载、六卷与整书的内部锚点。静态交付的源码、数据和证据均接受散列及内容对照。可在不同浏览器中从同一份 JSON 恢复读者的笔记和进度。
+
+21 篇旧纲要与 24 篇新写的完整证明均记录了数学条件、论证和边界。网站发布回归在隔离副本中逐一损坏图像、源码或公开验收数据，检查七种错误都会被拒绝。可运行 `python scripts/test-release-gate.py --archive 文件.zip --report 回归.json`。[逐篇数学复核](../reports/proof-review-cases.json) · [七项门禁回归](../reports/static-release-regression.json)
+
+## 独立解压
+
+在归档以外提供的 SHA-256 文件核对 ZIP，给新目录执行下列命令。固定依赖目录应含审核通过的 mathlib checkout；Windows 使用目录联接，工具链可通过 LEAN_BIN_DIR 指定。
+
+```sh
+python scripts/verify-package.py --archive TopoAtlas-Iteration-02.zip --destination "复验 目录" --report TopoAtlas-Iteration-02.verification.json --lean-packages /path/to/lean/.lake/packages
 ```
 
-这些命令不要求安装 Lean，网站依赖已随包固定。正式构建仍会检查已交付的 Lean 证据是否与当前源文件、锁文件和审计输入一致。若修改了 Lean，须先重新执行数学编译与审计，不能保留旧的“已核验”标签。
-
-| 检查层 | 实际检查内容 | 证据位置 |
-|---|---|---|
-| 内容格式 | JSON Schema、唯一编号、来源、先修关系、缺失文件和公式渲染 | `reports/content-validation.json` |
-| 纯逻辑与服务 | 检索排序、中文检索、邻域层数、依赖边方向、笔记导入原子性、数学代码渲染、证据过期拒绝、本地静态服务 | `tests/`、`reports/test-results.json` |
-| 正式构建 | 全部正文与数学排版、固定资源、当前 Lean 审计、产物原子替换 | `reports/build-report.json` |
-| 静态成品 | 源/成品字节对应、资源存在、原生锚点、无外部运行时资源、下载源码与审计哈希 | `reports/static-release-validation.json` |
-| Node 20 兼容性 | 官方 Node.js 20.11.1 Linux x64，独立副本中完成内容校验、24项测试、严格构建和全部静态门禁 | `reports/node-minimum-version.json`、`reports/node20-*.log` |
-| 门禁拒绝能力 | 仅在临时副本中破坏资源、源码、锚点和数据包，确认构建成品门禁拒绝 | `reports/static-release-regression.json` |
-| ZIP 独立复现 | 在含中文和空格的独立路径解压，校验清单并重新执行验证、测试和网站构建 | `reports/package-rehearsal.json` |
-
-报告里的“检查项”包括逐文件、逐链接和逐声明比较，不能当成同等数量的独立功能测试。预期失败测试通过的意思是无效输入被拒绝。
-
-Node 20.11.1 从 [Node 官方发行目录](https://nodejs.org/dist/v20.11.1/)下载，并以同目录的 [SHASUMS256.txt](https://nodejs.org/dist/v20.11.1/SHASUMS256.txt) 核对归档 SHA-256 后使用。兼容性副本没有复制 `lean/.lake`，没有另行下载网站依赖，也没有重新编译 Lean。最初的批量 HTML 标签收集在此版本出现门禁超时；改为逐个处理标签后，默认运行参数下全部检查通过，十个损坏场景仍被拒绝。初次失败保留在 `reports/node20-initial-attempt.json`。这个结果只覆盖 Linux x64 上实际测试的 20.11.1，不是 Windows、macOS 或每个 Node 20 补丁版本的实机证明。
-
-## 2. Lean 数学核验
-
-工具链固定为 Lean 4.26.0，mathlib 固定提交见 `lean/lakefile.toml` 与 `lean/lake-manifest.json`。项目已执行实际 `lake build` 和环境审计。审计读取编译环境中的声明类型、证明表达式和传递公理依赖，不以源码正则扫描代替这些信息。
-
-`reports/lean-independent-verification.json` 记录了独立目录重建：没有复制项目自身的 `.olean`，只复用固定 mathlib 依赖缓存。独立导出的类型、公理和依赖必须与当前快照一致。
-
-七类无效夹具分别测试了未完成证明、额外公理、不透明声明替代、声明缺失、依赖锁冲突、声明种类冲突、审计期间编辑源码。夹具只存在于临时工作区，生产库中没有这些失败证明。
-
-允许的基础公理为 `propext`、`Classical.choice`、`Quot.sound`。具体声明的实际公理列表可以在网页 Lean 详情中查看。该检查不能替代自然语言和 Lean 类型之间的数学对应审核。
-
-复现完整步骤见 `LEAN-QUICKSTART.md`；五条主线的准确范围见 `LEAN-SCOPE.md` 与 `LEAN-CORE-STATEMENTS.md`。
-
-## 3. 已执行的浏览器操作
-
-浏览器检查访问本地 HTTP 网站，使用真实页面控件。测试内容包括：
-
-- 首页、六卷目录、条目检索和中文数学排版；核对文章图片加载和横向溢出。
-- 正文、Lean 对应、知识联系、笔记之间的切换；目录跳转、阅读字号、明暗主题与键盘页签导航。
-- 收藏、阅读状态、纯文本笔记的保存；跨页面、刷新后的保留；JSON 导出与合并导入。
-- 从数学条目进入核心形式化路线、实际声明、完整类型、公理记录、源码节选与完整源文件。
-- 实际下载一个 Lean 文件，核对下载的字节数和 SHA-256 与受审计文件相同。
-- 知识先修图与 Lean 依赖图；一层邻域、类型/证明引用筛选和基础库节点开关。
-- 静态完整阅读版及其原生条目锚点。
-- 390px 和 768px 宽的可见 iframe 布局检查，含窄屏菜单、正文和键盘切换。
-
-窄屏检查使用普通浏览器中的可见 iframe，验证的是布局宽度；没有模拟触摸设备或移动操作系统。它不能代替 iOS / Android 真机验收。
-
-浏览器笔记测试只使用明确的合成 QA 文本。阅读记录保存在浏览器中，不进入发布 ZIP。实际操作明细、检查时源码哈希及截图路径见 `reports/browser-qa.json`。
-
-## 4. 尚未声称完成的检查
-
-| 项目 | 本轮状态 |
-|---|---|
-| 直接 `file://` 打开 | 测试浏览器的协议策略禁止导航，因此未实测；推荐本地 HTTP |
-| 原生 Windows / macOS | 提供启动脚本和跨平台路径/编码处理，但没有原生系统端到端测试 |
-| 移动真机和读屏软件 | 已检查窄屏与部分键盘交互，未做真机/专用读屏验收 |
-| 五名真实学习者试用 | 未招募、未执行；计划和空白记录在 `TEACHING-PILOT.md` |
-| 一般 Poincaré 对偶的 Lean 证明 | 未完成；现有有限模型与线性配对范围均有明确标注 |
-| 同一套形式化库的另一内核复核 | 未执行；独立重建仍使用同版本 Lean 内核 |
-
-## 5. 手动回归的一条最短路线
-
-启动网站，搜索 `COH-017`，打开九顶点有限模型。阅读面表和杯积计算，再进入“Lean 对应”，在“核心结论”中检查 `finiteCupDuality`；若要检查 `generalH1LinearEquiv`，切换到“全部关联”。点击完整源码并下载，核对报告中的哈希。最后保存一条笔记，导出并重新导入 JSON，确认原笔记仍在。
-
-图谱检查可选 `ThreeTerm.ChainMap.homotopic_induce_same_map`：先只显示项目的一层邻域，再分别切换“证明项引用”和“声明类型引用”。下方文字列表提供与画布相同的数据入口。
-
-## 6. 打包原则
-
-`scripts/pack-release.py` 只打包白名单目录与明确的根文件，排除 `.lake`、工具链、临时构建和中间缓存。ZIP 内的 `SHA256SUMS.txt` 覆盖其余所有文件；ZIP 自身的校验摘要写在外部同名 `.sha256` 文件中，避免自引用。
-
-正式打包会核对本轮工作起止时间与最短180分钟要求。候选包可以提前生成，作为独立解压演练材料；候选包不等于最终交付。
+此命令先按包内清单逐文件验算，使用独立目录重建网站并通过真实 HTTP 服务读取资源，再从空的项目编译目录重建 Lean，核对全部声明、公理和依赖图。完成时间、实际执行范围和退出码均记入回执。

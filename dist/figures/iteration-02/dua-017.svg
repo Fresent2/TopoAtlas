@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">同一条公共边的两种定向</title><desc id="desc">相邻三角形按曲面定向取向，沿公共边产生相反的整数关联数；模二下两个系数变成一加一。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">同一条公共边的两种定向</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="82.00,222.00 227.00,222.00 227.00,104.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<polygon points="227.00,222.00 351.00,222.00 227.00,104.00" fill="#fae9d9" fill-opacity="1" stroke="#ab562c" stroke-width="2"/>
+<path d="M220.00,201.00 L220.00,127.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M235.00,128.00 L235.00,202.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<text x="412.00" y="132.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">整数：(+1) + (−1) = 0</text>
+<text x="412.00" y="158.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">模二：1 + 1 = 0</text>
+<text x="412.00" y="184.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">有边界时，边缘只出现一次。</text></g></svg>

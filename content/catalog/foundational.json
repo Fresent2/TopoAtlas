@@ -254,7 +254,7 @@
       "符号",
       "2阶挠元"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -373,6 +373,11 @@
         "id": "bott-tu",
         "locator": "Chapter II: The Čech-de Rham Complex",
         "url": "https://link.springer.com/book/10.1007/978-1-4757-3951-0"
+      },
+      {
+        "id": "cech",
+        "url": "https://doi.org/10.4064/fm-19-1-149-183",
+        "locator": "1932 paper on general homology via covers"
       }
     ],
     "related": [
@@ -400,7 +405,7 @@
       "Tor",
       "乘积空间"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -562,6 +567,11 @@
         "id": "guillemin-forms",
         "locator": "Course text: differential forms, Stokes theorem, de Rham theory",
         "url": "https://math.mit.edu/classes/18.952/2014SP/index.html"
+      },
+      {
+        "id": "derham",
+        "url": "https://www.numdam.org/item/THESE_1931__129__1_0/",
+        "locator": "Thèse, 1931"
       }
     ],
     "related": [
@@ -1407,12 +1417,17 @@
       "重心细分",
       "局部化"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§2.1, Theorem 2.20 and Proposition 2.21 (excision and small chains)",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "eilenberg-steenrod",
+        "url": "https://press.princeton.edu/books/hardcover/9780691653297/foundations-of-algebraic-topology",
+        "locator": "Excision axiom and its consequences"
       }
     ],
     "related": [
@@ -1473,7 +1488,7 @@
       "骨架",
       "关联数"
     ],
-    "proofLevel": "outline",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
@@ -1631,7 +1646,7 @@
     "module": "homology",
     "title": "单纯、胞腔与奇异同调如何比较",
     "titleEn": "Comparing homology models",
-    "kind": "guide",
+    "kind": "theorem",
     "level": 2,
     "order": 17,
     "summary": "区分标准不变量与计算模型，避免把相同符号误当作相同定义。",
@@ -1645,12 +1660,17 @@
       "自然同构",
       "形式化对应"
     ],
-    "proofLevel": "overview",
+    "proofLevel": "complete",
     "sources": [
       {
         "id": "hatcher-at",
         "locator": "§2.1, Theorem 2.27 (Δ-complex comparison); §2.2, Theorem 2.35 (cellular comparison)",
         "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+      },
+      {
+        "id": "spanier",
+        "url": "https://link.springer.com/book/10.1007/978-1-4684-9322-1",
+        "locator": "Singular homology and homology of polyhedra"
       }
     ],
     "related": [

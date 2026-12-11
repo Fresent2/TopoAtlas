@@ -1,1 +1,4 @@
 * text=auto eol=lf
+# Compiler and test logs are shipped with hashes of their original bytes.
+reports/*.log -text
+dist/evidence/*.log -text

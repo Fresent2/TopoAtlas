@@ -51,12 +51,13 @@ def main():
    shutil.copy2(ROOT/'lean'/name,target)
   for name in baseline['audit_inputs_sha256']:
    shutil.copy2(ROOT/name,stage/name)
-  try:
-   (stage/'lean/.lake/packages').symlink_to((ROOT/'lean/.lake/packages').resolve(),target_is_directory=True)
-  except OSError as error:
-   if os.name=='nt':
-    raise RuntimeError('Independent rebuild needs a directory symlink. Use WSL or enable Windows Developer Mode; the ordinary lean-audit.py command does not require this extra symlink.') from error
-   raise
+  packages=stage/'lean/.lake/packages'
+  cache=(ROOT/'lean/.lake/packages').resolve()
+  if os.name=='nt':
+   shell=shutil.which('pwsh') or shutil.which('powershell')
+   linkenv=dict(env,TOPOATLAS_LINK=str(packages),TOPOATLAS_DEP_CACHE=str(cache))
+   subprocess.run([shell,'-NoProfile','-Command',"$ErrorActionPreference='Stop'; New-Item -ItemType Junction -Path $env:TOPOATLAS_LINK -Target $env:TOPOATLAS_DEP_CACHE | Out-Null"],env=linkenv,check=True)
+  else:packages.symlink_to(cache,target_is_directory=True)
   report['project_cache_empty_before_build']=not (stage/'lean/.lake/build').exists()
   assert report['project_cache_empty_before_build']
   print('Independent stage created; no project build cache copied.',flush=True)
@@ -156,5 +157,7 @@ def main():
   raise
  finally:
   if args.keep_stage:print(f'Kept diagnostic stage: {stage}',flush=True)
-  else:shutil.rmtree(stage)
+  else:
+   if os.name=='nt' and (stage/'lean/.lake/packages').exists():(stage/'lean/.lake/packages').rmdir()
+   shutil.rmtree(stage)
 if __name__=='__main__':main()

@@ -1,18 +1,20 @@
-Inventory: 436 explicit declarations. Verification is not inferred from source text.
-Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Inventory: 740 explicit declarations. Verification is not inferred from source text.
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
 
-Build completed successfully (1957 jobs).
+Build completed successfully (2616 jobs).
 
-_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupOne_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupClass_graded_commutative' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.supportedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH0LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH1LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH2LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.higher_class_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.finiteCupDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+.sound]
+'TopoAtlas.GridCap.capZeroDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.GridCap.capTopDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.GridCap.block_then_last_is_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.Normalized.comparison_cup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.cap_from_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.cap_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capMiddleDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capZeroDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capTopDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.winding_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.flag_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.signed_last_vertex_is_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Inventory/kernel kind disagreement for TopoAtlas.CechOne.cocycle_ext: definition vs theorem
+Inventory/kernel kind disagreement for TopoAtlas.MatrixOrientation.BundleAtlas.coordinate_comp: definition vs theorem

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">零次棱柱是一个点扫出的路径</title><desc id="desc">底空间中的点 x 在连续同伦下扫出一条从 f(x) 到 g(x) 的奇异路径，其有向边界是两端之差。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">零次棱柱是一个点扫出的路径</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M91 233 C232 228 320 78 464 116 S593 155 682 91" stroke="#26766e" stroke-width="4" fill="none"/>
+<circle cx="91.00" cy="233.00" r="8" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="91.00" y="262.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">f(x)</text>
+<circle cx="682.00" cy="91.00" r="8" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="682.00" y="123.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">g(x)</text>
+<text x="434.00" y="214.00" font-size="21" text-anchor="middle" fill="#19393e" font-weight="450">∂P₀[x] = [g(x)] − [f(x)]</text></g></svg>

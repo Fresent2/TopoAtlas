@@ -7,6 +7,10 @@ export const GUIDE_DOCUMENTS = [
   ["docs/USER-GUIDE.md", "docs/USER-GUIDE.md"],
   ["docs/LEAN-QUICKSTART.md", "docs/LEAN-QUICKSTART.md"],
   ["docs/LEAN-SCOPE.md", "docs/LEAN-SCOPE.md"],
+  ...["ITERATION-02-MATHEMATICAL-RESULTS", "FORMALIZATION-ACCEPTANCE", "LEAN-CORE-STATEMENTS",
+    "MATHEMATICAL-COMPARISONS", "RELEASE-NOTES", "QA", "TEACHING-PILOT"].map(name =>
+    [`docs/${name}.md`, `docs/${name}.md`]),
+  ["NEXT-ITERATION-PROMPT.md", "docs/NEXT-ITERATION-PROMPT.md"],
 ];
 
 /** Build a readable guide from the same maintained document shipped in docs/. */

@@ -1,0 +1,187 @@
+{
+  "iteration": "02",
+  "comparisons": [
+    {
+      "comparison": "严格有序与正规化退化闭包",
+      "entry": "COH-020",
+      "status": "equivalent",
+      "proved": "等价的两端是同一严格支持复形及其退化闭包的循环商。零延拓与限制互逆，且在实际杯积上交换。",
+      "remaining": "本比较的目标仍是退化闭包。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.Cohomology.Normalized.comparison_cup",
+          "source": "TopoAtlas/Cohomology/NormalizedCup.lean",
+          "line": 59,
+          "source_sha256": "4715a2f34b222bd0e3941d947e05dab5aa4ada61f2ecef6114292953132c1835"
+        }
+      ]
+    },
+    {
+      "comparison": "连续同伦与奇异链同伦",
+      "entry": "HOM-005",
+      "status": "exact",
+      "proved": "连续棱柱的仿射切块满足面与退化恒等式，以带交错号的和构造实际奇异链同伦。",
+      "remaining": "标准奇异函子不同于三项有限链模型。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.PrismGeometry.singular_homotopy_invariance",
+          "source": "TopoAtlas/Homology/PrismGeometry.lean",
+          "line": 198,
+          "source_sha256": "e7bc0963e209f98eda0184446cc117e1371b0b443184290236a347681b5926d8"
+        }
+      ]
+    },
+    {
+      "comparison": "弱递增顶点映射与严格杯积",
+      "entry": "COH-020",
+      "status": "special-case",
+      "proved": "目标串退化时，前后面至少一项退化，拉回兼容余边界与杯积。",
+      "remaining": "任意重排顶点尚需定向符号。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.Cohomology.Normalized.FoldMap.cup_naturality",
+          "source": "TopoAtlas/Cohomology/NormalizedPullback.lean",
+          "line": 117,
+          "source_sha256": "c925bc7bd2b7865d4863cf3db43a50a8bd0f8a58ac1cf8881cfd36467a4004a7"
+        }
+      ]
+    },
+    {
+      "comparison": "两方向立方拼接与高阶群乘法",
+      "entry": "HTP-018",
+      "status": "exact",
+      "proved": "从真实有基广义环路的两个拼接运算和四象限互换，在相对同伦类得到乘法交换。",
+      "remaining": "只在至少两个不同坐标的次数使用。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.Homotopy.Geometry.homotopy_mul_comm",
+          "source": "TopoAtlas/Homotopy/GeometricInterchange.lean",
+          "line": 51,
+          "source_sha256": "8deca00fa5e30954410d0f936b697c8a858b44ffb5eaaf7dd649f81aca6212df"
+        }
+      ]
+    },
+    {
+      "comparison": "实图册矩阵与有限神经取向类",
+      "entry": "CHR-018",
+      "status": "conditional",
+      "proved": "取非空有限坐标基，实际 VectorBundleCore 的坐标变换给连续可逆矩阵；连通重叠使符号能沿神经边记录。",
+      "remaining": "一般底空间须再比较覆盖细化与奇异上同调。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas",
+          "source": "TopoAtlas/CharacteristicClasses/BundleAtlas.lean",
+          "line": 75,
+          "source_sha256": "bc1309874ff7c06dea7d373a23c8c143c3e5381c7108d5988dd3cf3e92537899"
+        }
+      ]
+    },
+    {
+      "comparison": "方格商与九点面表",
+      "entry": "DUA-015",
+      "status": "special-case",
+      "proved": "枚举周期两种半格并查全部边与顶点链接；纸面以分片仿射双射及紧到 Hausdorff 证明同胚。",
+      "remaining": "机器已核验组合数据，拓扑同胚尚待形式化。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.PeriodicSurface.periodic_iff",
+          "source": "TopoAtlas/Duality/PeriodicSurface.lean",
+          "line": 21,
+          "source_sha256": "5c15488aea12b464108dae84d4f3b568010ba6039b6a63d5b2838a1ad733a1a6"
+        }
+      ]
+    },
+    {
+      "comparison": "实际旗标与反次数对偶块",
+      "entry": "DUA-016",
+      "status": "equivalent",
+      "proved": "旗标边界由包含关系逐项抵消，原余链与对偶块的核、像和商比较得到零、一次、二次同构。",
+      "remaining": "目标是块子空间，不能任意换成所有细分链。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.PeriodicSurface.gridDualities",
+          "source": "TopoAtlas/Duality/EndDegrees.lean",
+          "line": 51,
+          "source_sha256": "6fefbfb678eacaa2c57ae3cc9989f2cf8755ae083727b6ba0038cb295bc246b2"
+        }
+      ]
+    },
+    {
+      "comparison": "几何末顶点与基本类帽积",
+      "entry": "DUA-021",
+      "status": "equivalent",
+      "proved": "九点模型中，逐面几何末顶点投影等于三个帽积矩阵。两侧链同伦逆在三次循环商上给线性同构。",
+      "remaining": "本条专列模二曲面上的块同调图；整系数另由有向旗标和独立整数锥收缩验证。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.GridCap.block_then_last_is_cap",
+          "source": "TopoAtlas/Duality/CapEndpoints.lean",
+          "line": 115,
+          "source_sha256": "3f3cf00598060e47415630fc3365d93f5530e9eea9f9689aff637af0c4bdf87c"
+        }
+      ]
+    },
+    {
+      "comparison": "整有序经纬线配对与模二配对",
+      "entry": "DUA-023",
+      "status": "exact",
+      "proved": "实际周期坐标给两个整上循环。带符号十八面基本链上的四个杯积评价依次为 0、1、−1、0，按系数约化得到模二配对。",
+      "remaining": "这里的交错符号取决于所选的曲面定向。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.IntegralCap.wind_closed",
+          "source": "TopoAtlas/Duality/IntegralCap.lean",
+          "line": 54,
+          "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367"
+        },
+        {
+          "declaration": "TopoAtlas.IntegralCap.winding_pairing",
+          "source": "TopoAtlas/Duality/IntegralCap.lean",
+          "line": 61,
+          "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367"
+        }
+      ]
+    },
+    {
+      "comparison": "仿射单纯与实际奇异上同调环",
+      "entry": "COH-018",
+      "status": "natural-language-only",
+      "proved": "仿射包含在骨架的相对生成元上为同构，取链锥经自由分裂得到收缩。限制在前后面上严格保乘积。",
+      "remaining": "一般有限复形到其几何实现奇异上同调环的 Lean 比较未闭合。",
+      "evidence": []
+    },
+    {
+      "comparison": "有符号整对偶旗标与整数帽积",
+      "entry": "DUA-023",
+      "status": "equivalent",
+      "proved": "在固定九点曲面上，按实际整数关联数给每条旗标定向，经末顶点投影得到三个 AW 帽积矩阵。整映射锥收缩给两侧同伦逆，因此该帽积在全部次数的真实核与商上为同构。",
+      "remaining": "一般闭组合曲面的自然整系数构造、几何实现与奇异理论的桥接仍待形式化。",
+      "evidence": [
+        {
+          "declaration": "TopoAtlas.IntegralCap.signed_last_vertex_is_cap",
+          "source": "TopoAtlas/Duality/IntegralFlags.lean",
+          "line": 38,
+          "source_sha256": "d2fc2b5a477056c84f3f7426bada0decb4457819ca4aa7bcb83c644924530e1a"
+        },
+        {
+          "declaration": "TopoAtlas.IntegralCap.capZeroDuality",
+          "source": "TopoAtlas/Duality/IntegralCap.lean",
+          "line": 121,
+          "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367"
+        },
+        {
+          "declaration": "TopoAtlas.IntegralCap.capMiddleDuality",
+          "source": "TopoAtlas/Duality/IntegralCap.lean",
+          "line": 103,
+          "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367"
+        },
+        {
+          "declaration": "TopoAtlas.IntegralCap.capTopDuality",
+          "source": "TopoAtlas/Duality/IntegralCap.lean",
+          "line": 139,
+          "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367"
+        }
+      ]
+    }
+  ]
+}

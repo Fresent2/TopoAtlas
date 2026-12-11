@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">同一方块的两种读法</title><desc id="desc">四张相对边界的立方映射分别放在四个子方块中。先横拼再竖拼，或先竖拼再横拼，对四个象限给出相同重参数化。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">同一方块的两种读法</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="68.00,94.00 163.00,94.00 163.00,172.00 68.00,172.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<text x="115.00" y="141.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">a</text>
+<polygon points="68.00,172.00 163.00,172.00 163.00,250.00 68.00,250.00" fill="#fae9d9" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<text x="115.00" y="219.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">c</text>
+<polygon points="163.00,94.00 258.00,94.00 258.00,172.00 163.00,172.00" fill="#fae9d9" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<text x="210.00" y="141.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">b</text>
+<polygon points="163.00,172.00 258.00,172.00 258.00,250.00 163.00,250.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<text x="210.00" y="219.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">d</text>
+<text x="342.00" y="128.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">第一坐标：左半区与右半区</text>
+<text x="342.00" y="154.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">第二坐标：下半区与上半区</text>
+<text x="342.00" y="180.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">常值边界给两种合成同一个单位。</text></g></svg>

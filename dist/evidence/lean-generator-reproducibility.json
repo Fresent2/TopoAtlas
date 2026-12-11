@@ -1,14 +1,85 @@
 {
-  "checked_at": "2026-12-10T13:20:44.176046+00:00",
   "status": "verified",
-  "runtime_platform": "linux",
-  "generator_sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
-  "generator_exit_code": 0,
-  "source_identical": true,
-  "certificate_identical": true,
-  "generated_source_sha256": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
-  "generated_certificate_sha256": "4946d1e6f52e7d312b419ce7409a6af30e3fe5c942b535b20aa730df54b01ccf",
-  "forced_ascii_locale": true,
-  "utf8_lf_output": true,
-  "trust_note": "Deterministic generation is a reproducibility check. Mathematical validity is separately established by Lean on the generated universally quantified equations."
+  "started_at": "2026-12-11T13:59:44.861838+00:00",
+  "finished_at": "2026-12-11T13:59:48.431000+00:00",
+  "platform": "win32",
+  "isolated_directory": true,
+  "scope": "在新的生成目录逐字节比较模二、整数证书和原创 SVG 与图注索引。数学的正确性另由固定 Lean 内核审计及独立算术检查。",
+  "results": [
+    {
+      "generator": "scripts/lean-generate-torus.py",
+      "source_sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+      "exit_code": 0,
+      "outputs": {
+        "lean/TopoAtlas/Cohomology/TorusCertificates.lean": "378845c2e11aadf3afaedaebc9d9cf24c7b67984fcdfa034cb12d7b1137b6503",
+        "reports/lean-torus-certificates.json": "4946d1e6f52e7d312b419ce7409a6af30e3fe5c942b535b20aa730df54b01ccf"
+      }
+    },
+    {
+      "generator": "scripts/cap-certificates.py",
+      "source_sha256": "e3017f4439d8fadf6f4163d76c8eb53e1c44bd74d6be9f9f7c9b12679b8f007c",
+      "exit_code": 0,
+      "outputs": {
+        "lean/TopoAtlas/Duality/CapWitnesses.lean": "c7b23b2046fea0b362060823d45c9b47c91c072ced4a689809e30f7848b27f1b"
+      }
+    },
+    {
+      "generator": "scripts/integer-cap-certificates.py",
+      "source_sha256": "c22eee6cbddd74bd2627f5fe68250673bb42561c2ccd0720237c3e24f489a2cb",
+      "exit_code": 0,
+      "outputs": {
+        "lean/TopoAtlas/Duality/IntegralWitnesses.lean": "16c206500fd9122b34c027ce59599ae45bbbccf1ef9fdc963f8d7fb4d7b3e383"
+      }
+    },
+    {
+      "generator": "scripts/iteration-02-figures.py",
+      "source_sha256": "f396641004adac1a4a2e987892dfa6d505be38750ca0d68fd5f913be78db007f",
+      "exit_code": 0,
+      "outputs": {
+        "content/figures/iteration-02/chr-017.svg": "21412a89c9b2c232158f1a7d2745d3d7e2808c599e7984446e058b713b517833",
+        "content/figures/iteration-02/chr-018.svg": "f8964b8e0b07ef4de8253a26ffe2535c2cf48f1cebaffa92dc671e2f7b7c203a",
+        "content/figures/iteration-02/chr-019.svg": "95da9632e351206a4a4a02b07f158efc321d52c07f9730240556f58ededc6acf",
+        "content/figures/iteration-02/chr-020.svg": "37392759db07076e1cc2829b52b25fe9201802bdb041517943208a999e32cab8",
+        "content/figures/iteration-02/chr-021.svg": "37a2d51a6fcb73cd8ca89f9348f537364e599588deeaf0800dcbb4be2498346c",
+        "content/figures/iteration-02/chr-022.svg": "44f46d57f7fe456f81ed65cb8664111760e0b98db59dfb0ffd05876bba0da1c2",
+        "content/figures/iteration-02/chr-025.svg": "3f308f265bd5277ed2f16d580bb577e0043e9a412ea2c5f335dcdd0a2603fc57",
+        "content/figures/iteration-02/coh-018.svg": "f7f7a70ffaa50920eac7490151de1b2157f98d33cea85c3e662403fcf7d73240",
+        "content/figures/iteration-02/coh-019.svg": "e0cc964065506791f933534b3396a482e80e6b585efdae931dd4e357eb081eca",
+        "content/figures/iteration-02/coh-020.svg": "b926413fe38d8b68be685e5b110cc69cc6d07ae8fab949b2c52a994fc1f30235",
+        "content/figures/iteration-02/coh-021.svg": "ec0891a688eea0049a27390d9a9b0e5c1cd996d3284c8f872bfbdda60141d3f2",
+        "content/figures/iteration-02/coh-022.svg": "e7f228fb751feb19bfbbae4e38c33b012007b4bf9c45dd74f8ade8d88155a56a",
+        "content/figures/iteration-02/coh-023.svg": "d28f53b49fa63ca4dc60502c710fbbf3e882325d8b46c930164882c7500d99b8",
+        "content/figures/iteration-02/coh-026.svg": "4fbf913b9e3cb24944d15ef1044a50f8f894a0ba72b3d271293cc42aed004be3",
+        "content/figures/iteration-02/dua-015.svg": "e622d7ec3934214116b54135d2fcc433a66e3cf21142c19bd171e0ec990040db",
+        "content/figures/iteration-02/dua-016.svg": "feb82799fb396fb9ae9985f4c2bb5c89c76466fedcfa548d34bf0002890cf006",
+        "content/figures/iteration-02/dua-017.svg": "501b35d6f84d24d1905580a4e7382f8903f6a8e25ae05551d19e6474fae958ec",
+        "content/figures/iteration-02/dua-018.svg": "7c4e2b7f90143af695df51b60aa4db53a2d812ae847873fd336a9a548a6f112a",
+        "content/figures/iteration-02/dua-019.svg": "53a5556beb614d02a46f1ae3ca591489a8475645b73220195f17f57ce40c7d3a",
+        "content/figures/iteration-02/dua-020.svg": "45b2316423191b969d2599cb14efd08fafcf5c62439c574b545eb0535192cce1",
+        "content/figures/iteration-02/dua-021.svg": "6916420789f0ee924fb6f1cff1868528859758b483a4a615d71370f366dec7ab",
+        "content/figures/iteration-02/dua-022.svg": "5ec830df742152ad4371b41cdcc688e15bff0f80eb3397ee77d7e86cd970e9d1",
+        "content/figures/iteration-02/dua-023.svg": "0b0c4e19ac6c21f9dc0cfe482b09095a5718b20079436187e4626ea5e2349243",
+        "content/figures/iteration-02/fnd-017.svg": "e420fb8db21a42fa49d455226419181442a3b0e3b0250b0c8a3f043a55c70637",
+        "content/figures/iteration-02/fnd-018.svg": "979158c88c7148d0bee7d41977f3ca10483275dc99077088815da459c96d9c7e",
+        "content/figures/iteration-02/fnd-019.svg": "5ab7e85e858fd39d873a712815e957773590fc4ec80fa2c98d59364fc2849e9e",
+        "content/figures/iteration-02/fnd-020.svg": "5586ea4a4f00d445411510ba0f4c0cfc5b2bd1e1c1033bd7e54a3a7f0c3a43c3",
+        "content/figures/iteration-02/fnd-021.svg": "97f7586c84251ce347e4e7ecf675ba2084eddd6133321f862984fc8ad2eb7dab",
+        "content/figures/iteration-02/fnd-023.svg": "8a185176a54cd694b469c85efcd75daaed7fccc57150fc7dba8b2363f6f87920",
+        "content/figures/iteration-02/fnd-024.svg": "6289ce1fde6a6479726ab16c2d5b58463ac40bdb5cadae374d16272f1f42c4cf",
+        "content/figures/iteration-02/hom-005.svg": "612c5e044f41f794614ba8e23746105260c49ee6a82612f6044bb3daa9adedfa",
+        "content/figures/iteration-02/hom-019.svg": "cd422486e8eda67b1fda58f07e800829fb731e5537776c574bcc0bcde02cabf3",
+        "content/figures/iteration-02/hom-020.svg": "62a3ea8d21bac4ce1e94e1cb05a043ec6e3d8133d7f75ac0842fcc0cf5986d65",
+        "content/figures/iteration-02/hom-021.svg": "b4caa5530d256d1dad88a3424c7255b40595b7532e81c28d81ad09109c9c185a",
+        "content/figures/iteration-02/hom-022.svg": "0ed5228b3f39f87d3bae90b6616a8d03679b7dfec086a795f93520c1c5ad7fdd",
+        "content/figures/iteration-02/hom-023.svg": "2085aa04f24a202100b151f63919bb3b3b1c1daa6c729b7f53e39181945c2937",
+        "content/figures/iteration-02/hom-024.svg": "282f050664e9c104be91e938c76921cca1065ed22f388a8d91cf51b86c09e159",
+        "content/figures/iteration-02/htp-017.svg": "a75a1e3c2762d5c2a6396332ec690c03266e9888cd1ed647266f272786787f48",
+        "content/figures/iteration-02/htp-018.svg": "8ecb474d1c4bd3818f11c7c59b4106b1fd9c0a7fcdc001727e4aec4cc680fb40",
+        "content/figures/iteration-02/htp-019.svg": "848f5c38c2ac2c36401dddee1011c86c9fca7f69a56e3d9133f9db68d6fbcdf7",
+        "content/figures/iteration-02/htp-020.svg": "5e4ace2a0ebb0533d46fcfd39d166bb8246e749a51fe689d799d500cebe1937b",
+        "content/figures/iteration-02/htp-022.svg": "67ae95ee558e2b5adddd5619bf156e79bca01ea1598789383218a80264a99ee8",
+        "content/figures/iteration-02/index.json": "b14150be79acc8d2aef520504e79d9bc4947b414fdc45e778e0b3b58dc700ee5"
+      }
+    }
+  ]
 }

@@ -1,0 +1,1293 @@
+{
+  "reviewed_at_utc": "2026-12-11T13:48:38.976625+00:00",
+  "method": "逐篇阅读原纲要的补证，记录关键假设、论证与适用边界。数学内容由本次开发会话复核，无外部同行或学院签署。",
+  "articles": [
+    {
+      "id": "CHR-007",
+      "title": "Stiefel–Whitney 类与 Whitney 公式",
+      "source": "content/entries/CHR-007.md",
+      "sha256": "d81c8d07815be7963f8b58638c5a618c2d2568764f097c203c6d3bfe9012400d",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "实向量丛；F₂ 系数无需额外取向。",
+      "proof_argument": "由 Thom 类的 Steenrod 平方唯一确定 w，再用外积 Thom 类、Cartan 公式和对角拉回推出 Whitney 乘积。",
+      "scope_check": "换成整数需处理取向与不同的上同调运算。",
+      "article_sections": [
+        "示性类作为自然的上同调不变量",
+        "基本性质",
+        "由公理推出的稳定性",
+        "存在性从哪里来",
+        "低次几何意义",
+        "一个能从变换矩阵一直算到最高次的例子",
+        "从 Thom 类证明 Whitney 乘积公式",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "Sections 3.1 and 3.3: Stiefel–Whitney classes",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        },
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§§7–8，Thom 恒等式与 Whitney 公式"
+        }
+      ]
+    },
+    {
+      "id": "CHR-008",
+      "title": "Grassmann 流形与分类映射",
+      "source": "content/entries/CHR-008.md",
+      "sha256": "eca265ef0cefefed17028a9fe2ae4256d7c7b366e1a96453dca92cf8f87b0079",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "固定有限秩，底为 CW 型并采用可数无穷通用 Grassmann 空间。",
+      "proof_argument": "逐胞腔延拓等距嵌入到通用平凡丛。纤维的无限 Stiefel 空间的连通性保证延拓与相对同伦，拉回泛丛恢复原丛。",
+      "scope_check": "固定有限维 Grassmann 空间要求对底维数留出余量。",
+      "article_sections": [
+        "将一族子空间组织成几何空间",
+        "分类定理",
+        "构造路线",
+        "紧底空间上的嵌入：把路线写成公式",
+        "为什么改变嵌入只改变同伦代表",
+        "示性类为何自然",
+        "一个秩一例子",
+        "亲手拉回一次泛线丛",
+        "CW 底空间上的存在、唯一与自然性",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "Section 1.2: The universal bundle",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        }
+      ]
+    },
+    {
+      "id": "CHR-009",
+      "title": "复线丛与第一 Chern 类",
+      "source": "content/entries/CHR-009.md",
+      "sha256": "f51266cf72d22b941e055425229bded1646779f5ce3456addf7fc593f92c3ab4",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "CW 型底空间上的复线丛，球面接合函数和复定向已固定。",
+      "proof_argument": "先用两盘接合的度数计算，再由 S¹ 的通用丛得到 CP∞ 的 K(Z,2) 性质，识别分类映射拉回的 c₁。",
+      "scope_check": "转移函数取逆会改变接合度数的符号。",
+      "article_sections": [
+        "从实线的符号到复线的绕数",
+        "把球面粘合约定完全固定",
+        "为什么绕数确实分类这些粘合模型",
+        "用典范丛校准正负号",
+        "张量积、对偶和一般底空间",
+        "从单位相位到整数二上循环",
+        "任意 CW 底上的分类为何恰是二阶整数上同调",
+        "练习与解答",
+        "阅读与证明范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "§1.2, Example 1.10 and Proposition 1.11; §3.1",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        }
+      ]
+    },
+    {
+      "id": "CHR-010",
+      "title": "分裂原理与总 Chern 类",
+      "source": "content/entries/CHR-010.md",
+      "sha256": "2feceb86fd9938043df9e106663dae12b0ef244dffe7e3fd3b331504a4b815a0",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "有限秩复向量丛，整系数普通上同调。",
+      "proof_argument": "在射影化纤维上超平面类给出完整自由基；Leray–Hirsch 保证拉回单射，迭代得到旗丛，从分裂后恒等式下降。",
+      "scope_check": "拉回单射不能推出原向量丛在原底上分裂。",
+      "article_sections": [
+        "为何不能假定向量丛本身分裂",
+        "总类公式",
+        "对偶公式的完整推导",
+        "一个秩二计算",
+        "分裂原理的证明路线与限制",
+        "为什么分裂后推出的等式能拉回原基底",
+        "证明拉回的单射性与旗丛的构造",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "Sections 2.3 and 3.1: The splitting principle",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        }
+      ]
+    },
+    {
+      "id": "CHR-011",
+      "title": "Thom 类与 Thom 同构",
+      "source": "content/entries/CHR-011.md",
+      "sha256": "3da8b67884e03fc09b82d0bf77e462674e8d5c52dc208c887e2de154cf6801d6",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "秩 r 的实向量丛及指定系数上的定向。",
+      "proof_argument": "局部纤维生成元粘成 Thom 类，骨架对上的胞腔群移 r 次，杯 Thom 类在每个相对胞腔上是同构。",
+      "scope_check": "整系数和非定向情形需要取向局部系统。",
+      "article_sections": [
+        "纤维为什么产生次数平移",
+        "定向版本的精确陈述",
+        "先把平凡丛算清楚",
+        "两块局部类怎样真正拼接",
+        "一般CW空间的拼接范围",
+        "非定向时，整数生成元放在哪里",
+        "Euler类与子流形对偶",
+        "在有限 CW 基底上完成从局部到全局的同构步骤",
+        "用 Thom 胞腔复形证明全局结论",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "Section 3.2: Thom classes and the Euler class",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        },
+        {
+          "id": "hatcher-at",
+          "locator": "§4.D, Corollary 4D.9 and Theorem 4D.10; §3.3",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "CHR-015",
+      "title": "非零截面的障碍与维数条件",
+      "source": "content/entries/CHR-015.md",
+      "sha256": "0722e330ed9061a2fec9a2754bf23546e2c661ed50843110e9fec726184b3bc4",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "定向秩 r 的实向量丛；由 Euler 类消失推出截面时要限制底的维数。",
+      "proof_argument": "在每个 r 胞腔计算边界截面的度数，经 Thom 类与局部相对生成元配对，识别为 Euler 障碍。",
+      "scope_check": "更高胞腔的延拓可以有新的障碍。",
+      "article_sections": [
+        "将非零截面变成球面丛截面",
+        "第一处障碍为何在次数 r",
+        "一个可安全使用的充分性版本",
+        "高维底空间还可能发生什么",
+        "Euler类为零却没有非零截面的具体反例",
+        "二维球面底上可以把障碍写成一个整数",
+        "延拓障碍与 Thom 定义的 Euler 类相等",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "§§1.2 and 3.3: clutching and obstructions to sections",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        },
+        {
+          "id": "hatcher-at",
+          "locator": "§1.3: quaternion double covering S³ → SO(3); §4.2",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "CHR-016",
+      "title": "顶 Chern 类等于实 Euler 类",
+      "source": "content/entries/CHR-016.md",
+      "sha256": "fddfa839fd9e3645765097f38d46163aeeaf339a03c4fe5783b57f27d12ece3e",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "秩 r 复向量丛的底层实丛取复定向。",
+      "proof_argument": "复线实化的 Euler 类与 c₁ 在相同定向下相等，乘积定向给直和公式，旗丛上分裂与拉回单射结束证明。",
+      "scope_check": "反转实丛定向时需跟踪 Euler 类符号。",
+      "article_sections": [
+        "同一丛的两种视角",
+        "定理",
+        "分裂后的计算",
+        "一个解释：复丛的非零截面",
+        "与 Stiefel–Whitney 类的联系",
+        "乘积定向确定等式的符号",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "locator": "Sections 3.1–3.2: Euler and top Chern classes",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html"
+        }
+      ]
+    },
+    {
+      "id": "COH-008",
+      "title": "分次交换性与奇数次平方",
+      "source": "content/entries/COH-008.md",
+      "sha256": "bee5d47e5a452c8bccea576192f66e315a4d5f25d8bba2280f8a1a549fecad01",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "交换含幺系数环；p、q 标示两个齐次元素的次数。",
+      "proof_argument": "标准奇异单形的锥收缩给张量正次数消失，递推构造 AW 对角与带符号翻转的自然链同伦。",
+      "scope_check": "奇数次平方至多由交换律推出二倍为零。",
+      "article_sections": [
+        "定理",
+        "符号的来源",
+        "一般证明中的链同伦步骤",
+        "已核验的任意次数cup₁证明",
+        "奇数次平方的正确结论",
+        "一个决定性的例子",
+        "奇次数平方的非零整系数判别",
+        "在标准单形上构造所需的自然链同伦",
+        "练习与解答",
+        "参考"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§3.2; §3.B",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "COH-012",
+      "title": "Künneth公式与乘积空间",
+      "source": "content/entries/COH-012.md",
+      "sha256": "18f23c8c68e00a453886d3045f98b1ec89351f9895f67fc926fe0eb620be10c6",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "PID 上有相应自由链复形；空间乘积通过 Eilenberg–Zilber 比较。",
+      "proof_argument": "以自由分解计算张量微分，将剩余同调识别为 Tor；显式 RP² 乘积的整数微分核对各次。",
+      "scope_check": "Tor 项可能非零，短正合列分裂的选择缺乏自然性。",
+      "article_sections": [
+        "乘积同调的精确公式",
+        "Tor项怎样计算",
+        "域系数与上同调乘法",
+        "一般定理的证明分工",
+        "完整算例：$\\mathbb{RP}^2\\times\\mathbb{RP}^2$",
+        "逐次求核、像与商",
+        "与Künneth公式逐项核对",
+        "Tor 短正合列为何不指定一个自然分裂",
+        "整数 Künneth 短正合列的证明",
+        "练习与解答",
+        "参考与形式化边界"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§3.B, The General Künneth Formula",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "miller-at",
+          "locator": "Lecture 25: Künneth and Eilenberg–Zilber; Lectures 28–29: products",
+          "url": "https://math.mit.edu/~hrm/papers/lectures-905-906.pdf"
+        }
+      ]
+    },
+    {
+      "id": "DUA-003",
+      "title": "基本类：把局部定向拼成整体",
+      "source": "content/entries/DUA-003.md",
+      "sha256": "dfea2571312e8fefe36ccb1ab45fc9a4d01f90d7a86d81fe51a7f83ab51ef1ca",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "无边界 Hausdorff 第二可数定向 n 流形，紧集支撑。",
+      "proof_argument": "相对 Mayer–Vietoris 给紧集上顶次类的局部唯一性与粘合；欧氏紧集的逼近配合坐标图归纳得到基本类。",
+      "scope_check": "普通绝对顶次基本类要求紧性；局部类有不同的承载群。",
+      "article_sections": [
+        "定义",
+        "基本类定理",
+        "有限组合流形：完整的顶维链计算",
+        "有边界与非紧的区别",
+        "从局部定向算出整数的十八面基本链",
+        "用紧集上的局部同调补上一般流形的证明",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 3.3: Fundamental classes",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/AT3.27rev.pdf",
+          "locator": "§3.3, revised proof of Lemma 3.27, pp. 236–237"
+        }
+      ]
+    },
+    {
+      "id": "DUA-005",
+      "title": "Poincaré 对偶：从局部定向到全局帽积",
+      "source": "content/entries/DUA-005.md",
+      "sha256": "e0eff8808946e787ebe307b1e00b7d91813f45cfd1174717bb8a6bdbc10f7258",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "无边界定向流形；开情形用紧支撑上同调，闭情形还需紧致。",
+      "proof_argument": "在欧氏坐标内算局部帽积，再在小链上核对两条连接的符号，以覆盖归纳和紧支撑的滤过直极限拼合。",
+      "scope_check": "非紧流形的普通零次上同调不能与普通最高次同调配对成同构。",
+      "article_sections": [
+        "定理的精确版本",
+        "具体映射比群的对称性更强",
+        "证明为什么先进入非紧开集",
+        "从局部基本类实际定义对偶",
+        "局部计算：欧氏空间上的同构",
+        "怎样从两块拼成一块",
+        "覆盖归纳和极限步骤",
+        "局部基本类与连接方块的依据",
+        "不借助抽象同构，求一次帽积的每一个像",
+        "在链上核对带支撑的连接方块",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§3.3, compact supports, Lemma 3.36 and proof of Poincaré duality",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "bredon",
+          "url": "https://link.springer.com/book/10.1007/978-1-4757-6848-0",
+          "locator": "Chapter VI, products and duality"
+        },
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATcapprod.pdf",
+          "locator": "§3.3, compact supports and Lemma 3.36, pp. 246–248"
+        }
+      ]
+    },
+    {
+      "id": "DUA-012",
+      "title": "Poincaré–Lefschetz 对偶与边界算例",
+      "source": "content/entries/DUA-012.md",
+      "sha256": "6c19ecb736ac68c9501648d818ba2e315daa2319cf6ed49a368dccdf98ecc809",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "紧定向 n 流形、有边界领子，边界取外法向在前。",
+      "proof_argument": "内点流形对偶与领子切除给第一种相对版本，配对长正合列的五项并核对帽积连接方块，得到另一种版本。",
+      "scope_check": "H⁰(M) 对应 Hₙ(M,∂M)，绝对与相对的位置不可互换。",
+      "article_sections": [
+        "边界改变了基本类所在的群",
+        "两个互补的Lefschetz对偶",
+        "帽积为何落在正确的群",
+        "与边界对偶的符号相容",
+        "圆盘：两种对应各自只有一个非零项",
+        "圆环：边界如何保存一次对偶",
+        "用圆环逐项检查边界公式",
+        "连接像怎样检测边界分支与定向扭转",
+        "由内部的紧支撑对偶推出两种同构",
+        "练习与解答",
+        "阅读与范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 3.3: Manifolds with boundary and Lefschetz duality",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "DUA-013",
+      "title": "非紧流形与支撑条件",
+      "source": "content/entries/DUA-013.md",
+      "sha256": "025df7f226996f614040325e2737be5230a68975d2a341b6d7422f7d82ed045e",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "定向、第二可数的无边界流形；按版本使用紧支撑或局部有限链。",
+      "proof_argument": "把紧支撑类与局部基本类配对；局部有限基本链逐紧集相容。欧氏空间和两端开圆柱给直接检验。",
+      "scope_check": "普通推前对局部有限链需要适当映射。",
+      "article_sections": [
+        "先看闭流形公式会在哪里失败",
+        "第一种版本：紧支撑上同调",
+        "第二种版本：局部有限同调",
+        "实直线：把无限基本链写出来",
+        "局部有限 H₀ 为零的完整检查",
+        "欧氏空间的群表与次数",
+        "开圆柱：非零紧支撑类不只在顶次",
+        "映射还必须尊重支撑条件",
+        "用两端的差实际构造紧支撑的一次类",
+        "两个支撑版本的证明及其比较",
+        "练习与解答",
+        "阅读与范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 3.3: Compactly supported cohomology",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "bredon-sheaf",
+          "url": "https://doi.org/10.1007/978-1-4612-0647-7",
+          "locator": "第二版第五章，局部链与支撑"
+        },
+        {
+          "id": "goresky-sheaves",
+          "url": "https://arxiv.org/abs/2105.12045",
+          "locator": "§2.5，局部链层与同调流形"
+        }
+      ]
+    },
+    {
+      "id": "DUA-014",
+      "title": "非定向流形的扭系数对偶",
+      "source": "content/entries/DUA-014.md",
+      "sha256": "efbe2233821bdfca0452d959339a5f18df225fee98923f02b80a6502313889ab",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "无边界流形及取向局部系统；整系数记录闭路的变号。",
+      "proof_argument": "沿路径传输局部生成元，张量取向局部系统使局部基本类相容；局部帽积与带系数的 Mayer–Vietoris 给出同构。",
+      "scope_check": "模二会消去符号，RP² 的普通与取向系数群要分开计算。",
+      "article_sections": [
+        "不能选择全局正号时，保留变号规则",
+        "扭系数基本类与对偶",
+        "为什么扭转能修复局部拼合",
+        "实射影平面的检验",
+        "模2版本为何更简单",
+        "实射影平面上的扭系数胞腔复形",
+        "在局部系统里拼接基本类，并检验帽积同构",
+        "练习与解答",
+        "阅读与后续工作"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 3.3: Local coefficients and nonorientable manifolds",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "HOM-010",
+      "title": "切除定理：何时可以删去内部区域",
+      "source": "content/entries/HOM-010.md",
+      "sha256": "68301217b7e6e5efc1a0c0721a2ef92184e0479176d6a2493030199344a9fb03",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "删去部分的闭包包含在子空间内部，普通奇异链为有限和。",
+      "proof_argument": "有限单形经足够重心细分成为小链；支撑受控的链同伦同时处理循环与填充，继而比较相对商。",
+      "scope_check": "控制一条循环不能替代控制它的填充链。",
+      "article_sections": [
+        "精确陈述",
+        "核心工具：支撑受控的细分同伦",
+        "为什么有限链经过足够细分就变小",
+        "小链包含为何既满射又单射",
+        "把小链定理准确应用于切除",
+        "条件为何不能随意删除",
+        "局部生成元的切除检验",
+        "练习与解答",
+        "参考与证明范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§2.1, Theorem 2.20 and Proposition 2.21 (excision and small chains)",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "eilenberg-steenrod",
+          "url": "https://press.princeton.edu/books/hardcover/9780691653297/foundations-of-algebraic-topology",
+          "locator": "Excision axiom and its consequences"
+        }
+      ]
+    },
+    {
+      "id": "HOM-012",
+      "title": "胞腔同调：从骨架长正合列提取有限计算",
+      "source": "content/entries/HOM-012.md",
+      "sha256": "e6240cab4ecaba013578b9787d9e7e94bbff7fefbff6c56bdf4c45a03adae31f",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "CW 对与骨架过滤，普通同调。",
+      "proof_argument": "骨架相对群由附着盘生成；连接后投影定义胞腔微分，比较相邻骨架的长正合列识别其核商。",
+      "scope_check": "胞腔数给链群的秩，附着映射决定微分。",
+      "article_sections": [
+        "胞腔数只是计算的第一步",
+        "微分来自两次自然映射",
+        "为什么核正好是骨架里的循环",
+        "再商掉边界：为何只需看后一层骨架",
+        "怎样从附着映射读出矩阵",
+        "完整算例：两个二胞腔附着到一条圆周",
+        "相对骨架确实由附着盘生成",
+        "练习与解答",
+        "参考与证明范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§2.2, Theorem 2.35 (Cellular Homology); Appendix, Proposition A.1",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "HTP-006",
+      "title": "van Kampen 定理与关系的来源",
+      "source": "content/entries/HTP-006.md",
+      "sha256": "c9ae32081b208c0ca78489559b4240bf4b472eb8fe99eabfb9847a1cdf18a1c8",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "道路连通开覆盖，两开集的交道路连通且含基点。",
+      "proof_argument": "对闭路及其同伦方块作小细分，用交中的基点道路消去内部边，从而在群推送中得到逆。",
+      "scope_check": "交不连通时应换用群胚或额外生成元。",
+      "article_sections": [
+        "由局部闭路生成整体闭路",
+        "精确陈述",
+        "为什么需要这些关系",
+        "证明路线：生成与关系",
+        "两个典型应用",
+        "条件不能随意删除",
+        "附着一张盘究竟杀掉哪个正规子群",
+        "把细分变成推送的逆映射",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 1.2: Van Kampen theorem",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "HTP-008",
+      "title": "覆盖映射与提升定理",
+      "source": "content/entries/HTP-008.md",
+      "sha256": "113b3000130fc688b85147c03ea0fa36e87158159ef97749dd9bc218ececc4c7",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "覆盖的均匀覆盖邻域、指定初点；一般映射提升用道路连通、局部道路连通的源。",
+      "proof_argument": "紧区间细分后逐段唯一提升，对同伦用方块细分；从闭路提升判定沿所选路径定义的提升值独立。",
+      "scope_check": "在没有固定初始点时不能断言唯一提升。",
+      "article_sections": [
+        "覆盖空间的定义",
+        "道路提升定理",
+        "同伦提升与映射提升",
+        "一个推论：覆盖诱导基本群单射",
+        "方块提升和终点判据的证明",
+        "练习与解答",
+        "阅读与范围"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 1.3: Covering spaces and lifting properties",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    },
+    {
+      "id": "HTP-012",
+      "title": "纤维化与同伦长正合列",
+      "source": "content/entries/HTP-012.md",
+      "sha256": "5bf584ad53ae4ac579c2fcb429875663762d0ebe5a5deaed609d57aedc4a839c",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "带基点的 Serre 纤维化；低次端点采用带基集合与分支作用。",
+      "proof_argument": "把代表立方体相对抬升，端面取值给连接映射，沿三处核与像构造代表的填充。",
+      "scope_check": "末端 π₀ 通常没有群结构。",
+      "article_sections": [
+        "从覆盖推广到连续纤维",
+        "基点、群与集合的分界",
+        "用立方体实际构造连接映射",
+        "三处正合性的几何核对",
+        "末端为何不是阿贝尔群计算",
+        "连接映射的核在一个圆丛中怎样出现",
+        "相对提升、代表选择与分支作用",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "§4.2, Theorem 4.41 and relative homotopy lifting",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "may",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html",
+          "locator": "Fibrations and the long exact sequence"
+        }
+      ]
+    },
+    {
+      "id": "HTP-014",
+      "title": "Hurewicz 定理：第一处同伦信息",
+      "source": "content/entries/HTP-014.md",
+      "sha256": "ea41cc84ba166ffdcc8d6951a413f6165d768756721210c073a34990d6434cdf",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "道路连通空间的一次定理；高维采用 (n−1) 连通的 CW 型空间。",
+      "proof_argument": "用基点道路和奇异三角形给一次阿贝尔化的逆；在路径纤维化的相对谱序列内归纳，并由锥盘识别规范 Hurewicz 映射。",
+      "scope_check": "S² 的 π₃ 与 H₃ 展示首个非零次数假设的作用。",
+      "article_sections": [
+        "同伦类如何产生同调类",
+        "定理的正确范围",
+        "一维Hurewicz定理的完整证明",
+        "高维证明路线",
+        "反例：不能对所有次数使用",
+        "有基道路选择消失的代数位置",
+        "高维情形的证明：将路径纤维化与球面代表放在同一张图中",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Section 4.2: The Hurewicz theorem",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        },
+        {
+          "id": "miller-serre",
+          "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+          "locator": "Chapter 4，相对谱序列"
+        }
+      ]
+    },
+    {
+      "id": "HTP-015",
+      "title": "Whitehead 定理与弱同伦等价",
+      "source": "content/entries/HTP-015.md",
+      "sha256": "10c939a3663c2edc0b886ea79c3f0ac95acc60fbef06f16eb7c612ebc62a4097",
+      "old_level": "outline",
+      "current_level": "complete",
+      "conditions": "CW 型空间之间给定的弱同伦等价，基点和各道路分支逐一考虑。",
+      "proof_argument": "替换为映射柱对，利用相对同伦消失逐胞腔消去延拓障碍，得到相对同伦及同伦逆。",
+      "scope_check": "同调等价要加连通性等额外条件；任意空间不能直接套 CW 结论。",
+      "article_sections": [
+        "是映射的判别定理",
+        "证明的基本结构",
+        "同调版推论需要额外假设",
+        "为什么“所有群为零”也要看对象类别",
+        "CW 假设如何进入一个可检验的推论",
+        "从相对同伦消失构造同伦逆",
+        "练习与解答",
+        "阅读"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "locator": "Sections 4.1 and 4.2: Whitehead theorem",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html"
+        }
+      ]
+    }
+  ],
+  "new_article_reviewed_at_utc": "2026-12-11T14:16:04.068098+00:00",
+  "new_complete_articles": [
+    {
+      "id": "FND-017",
+      "title": "重心细分、锥算子与网格大小",
+      "conditions": "欧氏参数单形的重心嵌套旗标；每条奇异链有限支撑。",
+      "proof_argument": "用直径收缩因子控制细网格，按维数对定向边界作锥，得到细分与恒等之间保持原单形像的链同伦。",
+      "scope_check": "网格界用于每个生成元的紧参数域；不需要给任意拓扑空间的像指定度量。",
+      "source": "content/entries/FND-017.md",
+      "sha256": "4a183c26f4bd8ec9b7ffb0cdeb39c39f30cb8dac1f2757209fc1a76d4012bb50",
+      "sections": [
+        "重心为什么能控制尺度",
+        "链映射与符号",
+        "构造保持像的链同伦",
+        "算例与练习",
+        "小网格估计和同伦恒等式各解决什么"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, Excision Theorem and barycentric subdivision"
+        },
+        {
+          "id": "munkres",
+          "url": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549",
+          "locator": "Simplicial chains and barycentric subdivision"
+        }
+      ]
+    },
+    {
+      "id": "FND-018",
+      "title": "张量链的翻转为什么带符号",
+      "conditions": "带通常张量微分的次数链复形；齐次元的次数可读。",
+      "proof_argument": "把两个微分项分开计算，交换齐次因子的指数 pq 恰使两式相同，再验证二次翻转恒等。",
+      "scope_check": "整系数时一次与一次翻转出现负号；模二系数掩盖这项检验。",
+      "source": "content/entries/FND-018.md",
+      "sha256": "d7089c762f15519a43364bdac20f7a81827ce0bb234e0966424b2587c0d8c73f",
+      "sections": [
+        "陈述",
+        "证明",
+        "何时看得到负号",
+        "链中的符号为何也控制乘积空间",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.B, tensor products of chain complexes"
+        }
+      ]
+    },
+    {
+      "id": "FND-019",
+      "title": "零同调的自由商表示",
+      "conditions": "普通零次奇异同调，任意空间。",
+      "proof_argument": "反向把每个道路分支送到所选点的同调类；连接两点的道路产生端点差边界，于是两复合均为恒等。",
+      "scope_check": "用道路分支；空空间的自由群是零。",
+      "source": "content/entries/FND-019.md",
+      "sha256": "61e3e10213f730348b009bef3674ba7443eb1a5186c4d91a220779ac600f59a1",
+      "sections": [
+        "陈述与构造",
+        "逆映射不依赖选点",
+        "空集与非道路连通情形",
+        "零次同调看见道路，却不一定看见连通",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, ordinary H₀ and path components"
+        }
+      ]
+    },
+    {
+      "id": "FND-020",
+      "title": "五引理中两次追图的作用",
+      "conditions": "两行在 B、C、D 处正合且每个方块交换；两端分别满射、单射。",
+      "proof_argument": "从中央核依次提升并消去，中央余核则先搬运到右侧再用左邻修正。",
+      "scope_check": "保留反例说明外围四箭头同构仍不足以替代方块交换。",
+      "source": "content/entries/FND-020.md",
+      "sha256": "b95960e00267c3051e34ceb0e1ec9a34e09059a58f27af8d35fdcb92a5d9f14a",
+      "sections": [
+        "精确条件",
+        "单射的追踪",
+        "满射的追踪",
+        "五引理何时在骨架比较中可用",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, Five-Lemma and exact sequences"
+        }
+      ]
+    },
+    {
+      "id": "HOM-019",
+      "title": "小链定理与切除的商复形",
+      "conditions": "Z 的闭包含于 A 的内部，奇异链只含有限个单形。",
+      "proof_argument": "逐个参数单形选细分次数统一到一条链，用保持小链的细分同伦各证单、满射；最后识别两个小相对商的基。",
+      "scope_check": "删除整个开区间留下两个端点的反例检验了闭包条件。",
+      "source": "content/entries/HOM-019.md",
+      "sha256": "6ed89021c2e19d49f7ca12e6de9bdec22893088a1d14b469b6aea15214d4f946",
+      "sections": [
+        "小单形的定义",
+        "满射与单射分别需要什么",
+        "在商中看见切除",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, Excision Theorem and small chains"
+        }
+      ]
+    },
+    {
+      "id": "HOM-021",
+      "title": "胞腔边界从骨架正合列读出",
+      "conditions": "有限 CW 复形，按胞腔选择定向；零次单独使用普通同调。",
+      "proof_argument": "骨架对的相对群集中在对角线。连接后投影定义微分，逐层正合性确定其核、像和同调。",
+      "scope_check": "高次附着度数公式使用定向目标球；一维用两个端点差。",
+      "source": "content/entries/HOM-021.md",
+      "sha256": "c0256848cff04e3111083ae4477f1982d1f6de794fc19bbef0b3d1d629e343d6",
+      "sections": [
+        "一个只在对角线上有值的计算",
+        "两次取像",
+        "附着的系数",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.2, Cellular Homology"
+        }
+      ]
+    },
+    {
+      "id": "HOM-022",
+      "title": "道路端点与同伦映射在零同调上的作用",
+      "conditions": "任意连续同伦与普通零次奇异同调。",
+      "proof_argument": "在点生成元上取其同伦轨迹作为一链，边界恰为端点差；传入商群便得到映射相等。",
+      "scope_check": "零次的轨迹并不能单独填出高次生成元上的链同伦。",
+      "source": "content/entries/HOM-022.md",
+      "sha256": "fc255c5b28083a811cd6643e41d6e3cb427eedf489f3fb2aff4b6ac65fa77287",
+      "sections": [
+        "定理与构造",
+        "下一次数为何需要棱柱",
+        "棱柱的第一个非平凡方块",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, induced maps and homotopy invariance"
+        }
+      ]
+    },
+    {
+      "id": "HOM-023",
+      "title": "可缩空间在正次数的奇异同调",
+      "conditions": "可缩的非空空间；正次数和普通零次分别陈述。",
+      "proof_argument": "收缩与常值包含诱导互逆，逐次计算单点链微分在恒等与零之间交替。",
+      "scope_check": "正次群消失本身无法推出空间可缩。",
+      "source": "content/entries/HOM-023.md",
+      "sha256": "afd89fd519fe68a522dc428d05fedd5dc7c0e01dd30ada1129395b38f98e6d36",
+      "sections": [
+        "收缩给出哪两个复合",
+        "不跳过点的奇异链",
+        "形式化阅读",
+        "点的真正奇异链和形变收缩",
+        "两个反向推理的边界",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, homotopy invariance and contractible spaces"
+        }
+      ]
+    },
+    {
+      "id": "COH-018",
+      "title": "有序单形怎样映入真实奇异上链理论",
+      "conditions": "有限有序复形、几何实现、含幺交换系数环。",
+      "proof_argument": "仿射生成元与面交换；前后面公式严格保杯积。用自由阿贝尔群链锥可缩证明预合成对任意系数诱导同构。",
+      "scope_check": "对一般奇异上同调环的论证为纸面；Lean 当前验证正规化退化闭包的乘法比较。",
+      "source": "content/entries/COH-018.md",
+      "sha256": "6a67e9e4ad71577d7e1be5eabc40f9375746fd575ea78ddbe8d4b3aff3705654",
+      "sections": [
+        "比较映射的方向",
+        "在代表元逐点检验乘法",
+        "任意系数上怎样证明这条环映射为同构",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, simplicial and singular homology"
+        },
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.2, cup product"
+        }
+      ]
+    },
+    {
+      "id": "COH-019",
+      "title": "有限支撑的分次直和上同调环",
+      "conditions": "按非负整数分次的上同调，元素各自只有有限个非零齐次分量。",
+      "proof_argument": "有限卷积延拓杯积，从齐次情形推出结合、分配和单位；对齐次因子逐次验证 Koszul 符号。",
+      "scope_check": "奇次因子的符号使通常交换环的性质不能替代分次交换性。",
+      "source": "content/entries/COH-019.md",
+      "sha256": "5c29a10fe8f587044918f40c4f7c6c5823353e1cab14002582e7dbe9c15d46d6",
+      "sections": [
+        "构造一般元素的乘法",
+        "环公理与符号",
+        "形式化阅读",
+        "有限支撑与乘法自然性各用在哪里",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.2, the cohomology ring"
+        }
+      ]
+    },
+    {
+      "id": "COH-020",
+      "title": "折叠顶点时标准化链映射的证明",
+      "conditions": "顶点映射弱保序并把目标允许的非退化像落入复形，重复像按正规化约定置零。",
+      "proof_argument": "退化后只有相邻删除项可能存活，且符号相反；检查前后面共享的切分顶点，得到乘法相容。",
+      "scope_check": "比较的两端都明确给出。任意奇异单形不等同于这个退化闭包。",
+      "source": "content/entries/COH-020.md",
+      "sha256": "335aa7bbe611cabd642345e38e20b49750377fa03fb965106f6191986bca4ade",
+      "sections": [
+        "链映射",
+        "对杯积的影响",
+        "形式化阅读",
+        "正规化比较在循环、边界和乘法上分别意味着什么",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.1, simplicial chain maps"
+        },
+        {
+          "id": "miller-at",
+          "url": "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/",
+          "locator": "lectures on simplicial chains"
+        }
+      ]
+    },
+    {
+      "id": "COH-025",
+      "title": "乘积空间的奇异链为何等价于张量积",
+      "conditions": "两空间任意，取普通奇异自由链及其张量微分。",
+      "proof_argument": "AW 给从乘积到张量的映射，逆与两侧同伦由标准单形（乘积）上的无环模型构造；零次单独核对增广。",
+      "scope_check": "张量标准模型也要给收缩；不能仅从乘积几何模型的可缩性直接推断。",
+      "source": "content/entries/COH-025.md",
+      "sha256": "aeb1e08b42f4423f916c6421a332c7c7a2db1ba910d7ccc280cbde2d2fcda087",
+      "sections": [
+        "精确目标",
+        "从乘积单形到张量",
+        "构造反方向",
+        "两次复合为何给同一个同调",
+        "在一个方形上检验符号",
+        "把无环模型的延拓在一个正方形上读出来",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.B, the cross product"
+        },
+        {
+          "id": "miller-at",
+          "url": "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/",
+          "locator": "lectures on the Eilenberg–Zilber theorem"
+        },
+        {
+          "id": "eilenberg-zilber",
+          "url": "https://www.maths.ed.ac.uk/~v1ranick/papers/eilenzilb2.pdf",
+          "locator": "On Products of Complexes, 1953, comparison by acyclic models"
+        }
+      ]
+    },
+    {
+      "id": "HTP-017",
+      "title": "一次 Hurewicz 映射的显式逆",
+      "conditions": "带基、道路连通空间；逆映射落在基本群的交换化。",
+      "proof_argument": "用到各顶点的连接道路把边闭合，三角面给关系；循环端点平衡消去选择，两复合逐生成元相等。",
+      "scope_check": "一次同调只能恢复交换化，较高次 Hurewicz 同构需要额外连通性假设。",
+      "source": "content/entries/HTP-017.md",
+      "sha256": "8946a86c592df8193a42bbff6e70a66055752da5415ef9e55eca2cccbf912d82",
+      "sections": [
+        "从闭路到循环",
+        "构造反向映射",
+        "从自由边到关系，并核查自然性",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§2.A, the Hurewicz map in degree one"
+        }
+      ]
+    },
+    {
+      "id": "HTP-018",
+      "title": "用方块的两个方向实现互换律",
+      "conditions": "立方环路有两个相异坐标且全边界取基点，按相对边界同伦取商。",
+      "proof_argument": "在四块参数子立方上验证互换，使用重参数化同伦给共同单位，从互换推出乘法交换。",
+      "scope_check": "不声称同一方向的逐点拼接已经严格交换。",
+      "source": "content/entries/HTP-018.md",
+      "sha256": "65e8650bb061dd59683735a76537b8acb31111223488a8e800609731f310cc96",
+      "sections": [
+        "拼接的定义域",
+        "四个面片",
+        "消去方向",
+        "从重参数化到互换，而不在函数层假设可交换",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§4.1, higher homotopy groups and cube concatenations"
+        }
+      ]
+    },
+    {
+      "id": "HTP-019",
+      "title": "覆盖为什么保持二次及以上同伦群",
+      "conditions": "真正的带基覆盖和 n≥2；固定基点上方的提升点。",
+      "proof_argument": "用球面的单连通性举代表，再用球面乘区间的单连通性举同伦；基点的轨迹固定。",
+      "scope_check": "一次基本群的覆盖映射通常只有单射。",
+      "source": "content/entries/HTP-019.md",
+      "sha256": "cfc6f0e3e69e1ebafb1f752cdfa1ea9f31c956b07565c7681bf81889fb0a64b3",
+      "sections": [
+        "精确假设",
+        "为什么提升尊重带基同伦",
+        "举球面、举同伦和举基点是三个条件",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§1.3 and §4.1, lifting criterion and covering spaces"
+        },
+        {
+          "id": "tom-dieck",
+          "url": "https://ems.press/books/etb/57/contents",
+          "locator": "Chapters 3 and 6, covering spaces and homotopy groups"
+        }
+      ]
+    },
+    {
+      "id": "CHR-017",
+      "title": "从真实矩阵到定向障碍",
+      "conditions": "有矩阵转移关系的三角神经；正秩时可在一条坐标轴上反射。",
+      "proof_argument": "行列式符号将乘法转为模二加法；用反射实现顶点位，得到商类为零的逆向判据。",
+      "scope_check": "只有三条边没有三重交时不加面关系，奇数个反射可给非零类。",
+      "source": "content/entries/CHR-017.md",
+      "sha256": "03f0ab952a290ce3fc6d8d8750b7cb3f48a20ef9152528ffa2b74681a3abaa20",
+      "sections": [
+        "为什么从行列式开始",
+        "换帧与反向构造",
+        "三条边可以检验定义是否真的有内容",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§1.1, transition functions"
+        },
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§3.1, Stiefel–Whitney classes"
+        }
+      ]
+    },
+    {
+      "id": "CHR-018",
+      "title": "从连续转移函数到覆盖神经",
+      "conditions": "有限维实图册、正秩，各交集预连通；正式类型也包括指标相同的交集。",
+      "proof_argument": "从真实坐标变换取基向量坐标矩阵；在同一三重交点验证等式，以各图的常矩阵实现顶点换帧。",
+      "scope_check": "当前机器结果给固定神经上的消失判据。识别底空间奇异 w₁ 仍需细化与比较。",
+      "source": "content/entries/CHR-018.md",
+      "sha256": "ea7962c62954cdae10d321a16625efbe1d4fbe98c7302e35da65430eeb134d88",
+      "sections": [
+        "建立正确的神经",
+        "为什么可以采样",
+        "从已有向量丛图册进入计算",
+        "从实际局部平凡化读到矩阵",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§1.1, local trivializations and gluing"
+        },
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§4, Stiefel–Whitney classes"
+        }
+      ]
+    },
+    {
+      "id": "CHR-019",
+      "title": "实线丛的张量积与第一示性类",
+      "conditions": "实线丛在共同覆盖上给局部帧；符号上链随换帧只差上边界。",
+      "proof_argument": "张量积过渡标量逐点相乘，故行列式符号类相加；在 Möbius 平方上直接构造相容截面。",
+      "scope_check": "张量平方仍是秩一丛，不能与直和丛及其更高示性类混用。",
+      "source": "content/entries/CHR-019.md",
+      "sha256": "072ef580d802cfa2d55d75f29d4a4ee60c69e127ed9d3eb83493800dc3f8122b",
+      "sections": [
+        "用局部帧证明公式",
+        "圆周上的张量、直和与定向线",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§1.1, tensor product and transition functions"
+        },
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§4, orientation character"
+        }
+      ]
+    },
+    {
+      "id": "CHR-020",
+      "title": "球面上线丛的接合度数",
+      "conditions": "定向二球上的复线丛；固定赤道、南北坐标及绕数方向。",
+      "proof_argument": "盘内平凡化的变化在赤道绕数为零；两接合函数的商若度数为零则可延拓换帧，给出分类的逆向。",
+      "scope_check": "交换南北时同时调整过渡函数和连接的符号。",
+      "source": "content/entries/CHR-020.md",
+      "sha256": "0f7ae025327f0404e4a251afc2959f7efdba3bdfee4635bd0d220fb1b75281bb",
+      "sections": [
+        "两个圆盘上的选择",
+        "选好方向后读出示性数",
+        "为何换两个半球的帧不会改绕数",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§1.2, clutching construction"
+        },
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§14, complex line bundles"
+        }
+      ]
+    },
+    {
+      "id": "CHR-021",
+      "title": "复线实化的第一 Pontryagin 类",
+      "conditions": "复线丛先忘掉复结构，再对所得实丛作复化。",
+      "proof_argument": "用复结构延拓的两个特征空间分裂为原线与共轭线，计算总 Chern 类，再按定义取第一 Pontryagin 类。",
+      "scope_check": "共轭线的一次类变号，定义中的负号给最终正平方。",
+      "source": "content/entries/CHR-021.md",
+      "sha256": "efe6e839cfc1c22d1b56969a56ff458770e5bc9167bd1fa0783a544dacb1376d",
+      "sections": [
+        "容易混淆的两次换标量",
+        "展开总类",
+        "一次 Pontryagin 类中的两个负号",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§15, Pontrjagin classes"
+        },
+        {
+          "id": "hatcher-vb",
+          "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+          "locator": "§3.2, Chern classes"
+        }
+      ]
+    },
+    {
+      "id": "CHR-022",
+      "title": "平凡丛上的 Thom 同构与零截面",
+      "conditions": "有限 CW 底空间、正秩整定向平凡实丛。",
+      "proof_argument": "相对纤维只有一个顶胞腔；乘积胞腔边界留下底的微分，外积生成元给次数平移同构。",
+      "scope_check": "零截面拉回消失与 Thom 类在相对群中非零相容；任意非平凡丛仍需拼合。",
+      "source": "content/entries/CHR-022.md",
+      "sha256": "d558ee51e3d82af01acb1bada6c476bf8df2428f33d2699baba6daf85f63b2f5",
+      "sections": [
+        "把纤维方向单独列出",
+        "零截面",
+        "纤维相对乘法在一块胞腔上做了什么",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "milnor-stasheff",
+          "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+          "locator": "§9, the Thom isomorphism"
+        },
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.2, relative cross products"
+        }
+      ]
+    },
+    {
+      "id": "DUA-016",
+      "title": "重心旗标上的对偶边界",
+      "conditions": "有限闭三角曲面，重心单形取实际严格包含旗标，先用模二。",
+      "proof_argument": "将旗标边界按遗漏的面分类，内部边成对出现，外边给余边界所对应的对偶块。",
+      "scope_check": "对偶块子空间与全部重心链分开；整系数另需旗标定向。",
+      "source": "content/entries/DUA-016.md",
+      "sha256": "7bea9c595a7b7902df35d23fba3b4111f500765e403c3e9404069000e729df1b",
+      "sections": [
+        "在同一幅细分上定义映射",
+        "两次边界计算",
+        "为什么要保留两种目标链空间",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.3, dual cell structures on manifolds"
+        }
+      ]
+    },
+    {
+      "id": "DUA-017",
+      "title": "闭三角曲面的模二基本循环",
+      "conditions": "有限、连通、无边界的三角曲面，系数 F₂。",
+      "proof_argument": "每条边恰有两邻面，基本和为循环；双图连通迫使任意顶维循环系数处处相等。",
+      "scope_check": "整系数另需一致定向，有边界曲面的相对基本类另算。",
+      "source": "content/entries/DUA-017.md",
+      "sha256": "5df5ef35848112ecd744ed57700ee104b0a042acb5dec673ee6ad11a176e340b",
+      "sections": [
+        "先求出所有顶维循环",
+        "为什么叫基本类",
+        "整系数与模二情况下“每边两面”的差别",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.3, fundamental classes"
+        }
+      ]
+    },
+    {
+      "id": "DUA-021",
+      "title": "同一个帽积，三种次数的线性同构",
+      "conditions": "固定九顶点、二十七边、十八面的曲面及其经核实的基本链。",
+      "proof_argument": "逐面比较 AW 帽积和对偶旗标的末顶点投影；用链同伦逆通过核、商得到零、一、二次同构。",
+      "scope_check": "Betti 数相等不足以证明指定映射为同构；整数符号及映射锥见 DUA-023。",
+      "source": "content/entries/DUA-021.md",
+      "sha256": "77e4dd1ceee7adefde688afe39c203254c4bbf28fa9e34903ed8bdddaf9d5690",
+      "sections": [
+        "读者可以重算的三个矩阵",
+        "同一系数从重心旗标出现",
+        "验证逆映射的有限证明",
+        "取核、商与三个结论",
+        "能否仅用三个 Betti 数代替这份证书",
+        "切换到整数后要验证什么",
+        "练习与解答"
+      ],
+      "references": [
+        {
+          "id": "hatcher-at",
+          "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+          "locator": "§3.3, simplicial cap product and dual cells"
+        }
+      ]
+    }
+  ],
+  "new_article_method": "按本轮新增的24篇完整证明核对命题、证明所依赖的构造与假设、机器边界及系数。与前列21篇旧纲要分别保存。"
+}

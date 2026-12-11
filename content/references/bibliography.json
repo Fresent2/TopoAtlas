@@ -155,5 +155,369 @@
       "证明策略"
     ],
     "access": "官方教程"
+  },
+  {
+    "id": "milnor-stasheff",
+    "authors": "John W. Milnor · James D. Stasheff",
+    "title": "Characteristic Classes",
+    "year": 1974,
+    "kind": "textbook",
+    "url": "https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes",
+    "description": "§§4、9、11、14–15 分别处理 Stiefel–Whitney 类、Euler 类、切丛和 Chern、Pontryagin 类。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "示性类",
+      "定向"
+    ]
+  },
+  {
+    "id": "munkres",
+    "authors": "James R. Munkres · Steven G. Krantz · Harold R. Parks",
+    "title": "Elements of Algebraic Topology, 2nd ed.",
+    "year": 2025,
+    "kind": "textbook",
+    "url": "https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549",
+    "description": "从定向单形和细分到对偶块，适合比较组合证明所依赖的局部条件。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "单纯同调",
+      "胞腔对偶"
+    ]
+  },
+  {
+    "id": "spanier",
+    "authors": "Edwin H. Spanier",
+    "title": "Algebraic Topology",
+    "year": 1966,
+    "kind": "textbook",
+    "url": "https://link.springer.com/book/10.1007/978-1-4684-9322-1",
+    "description": "奇异链、覆盖空间与对偶的系统参考，可对照不同教材的上积及帽积约定。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "奇异同调",
+      "帽积"
+    ]
+  },
+  {
+    "id": "bredon",
+    "authors": "Glen E. Bredon",
+    "title": "Topology and Geometry",
+    "year": 1993,
+    "kind": "textbook",
+    "url": "https://link.springer.com/book/10.1007/978-1-4757-6848-0",
+    "description": "流形局部同调、基本类与交叉配对的几何背景。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "流形",
+      "对偶"
+    ]
+  },
+  {
+    "id": "tom-dieck",
+    "authors": "Tammo tom Dieck",
+    "title": "Algebraic Topology",
+    "year": 2008,
+    "kind": "textbook",
+    "url": "https://ems.press/books/etb/57/contents",
+    "description": "第 3 章覆盖，第 5–6 章纤维化和同伦群，第 9 章奇异同调。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "同伦群",
+      "奇异同调"
+    ]
+  },
+  {
+    "id": "eilenberg-steenrod",
+    "authors": "Samuel Eilenberg · Norman Steenrod",
+    "title": "Foundations of Algebraic Topology",
+    "year": 1952,
+    "kind": "textbook",
+    "url": "https://press.princeton.edu/books/hardcover/9780691653297/foundations-of-algebraic-topology",
+    "description": "第一章的公理解释了正合、切除、同伦和维数条件在计算中的不同作用。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "公理",
+      "同调"
+    ]
+  },
+  {
+    "id": "weibel",
+    "authors": "Charles A. Weibel",
+    "title": "An Introduction to Homological Algebra",
+    "year": 1994,
+    "kind": "textbook",
+    "url": "https://www.cambridge.org/core/books/an-introduction-to-homological-algebra/AAA3F16482097015CD12D4376D505282",
+    "description": "第 1 章链复形、第 3 章 Tor 与 Ext。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "正合列",
+      "导出函子"
+    ]
+  },
+  {
+    "id": "may",
+    "authors": "J. Peter May",
+    "title": "A Concise Course in Algebraic Topology",
+    "year": 1999,
+    "kind": "textbook",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html",
+    "description": "覆盖、纤维化、CW 复形与经典同调理论的另一种组织方式。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "经典空间",
+      "同伦"
+    ]
+  },
+  {
+    "id": "poincare",
+    "authors": "Henri Poincaré",
+    "title": "Analysis Situs",
+    "year": 1895,
+    "kind": "primary-source",
+    "url": "https://henripoincarepapers.univ-nantes.fr/en/bibliohp/ajax.php?bibkey=hp1895ep",
+    "description": "原始论述连接同调关系、Betti 数与流形互补维数。现代定义及假设见对偶卷。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "数学史",
+      "流形"
+    ]
+  },
+  {
+    "id": "hurewicz",
+    "authors": "Witold Hurewicz",
+    "title": "Beiträge zur Topologie der Deformationen I. Höherdimensionale Homotopiegruppen",
+    "year": 1935,
+    "kind": "primary-source",
+    "url": "https://ncatlab.org/nlab/files/Hurewicz-BeitraegeI.pdf",
+    "description": "高维同伦群的历史原文影印，配合立方模型和首个非零次数的现代定理阅读。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "同伦群",
+      "数学史"
+    ]
+  },
+  {
+    "id": "hurewicz-ii",
+    "authors": "Witold Hurewicz",
+    "title": "Beiträge zur Topologie der Deformationen II. Homotopie- und Homologiegruppen",
+    "year": 1935,
+    "kind": "primary-source",
+    "url": "https://ncatlab.org/nlab/files/Hurewicz-BeitraegeII.pdf",
+    "description": "同伦群与同调群关系的原文，现代精确条件见同伦卷。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "Hurewicz",
+      "数学史"
+    ]
+  },
+  {
+    "id": "whitney",
+    "authors": "Hassler Whitney",
+    "title": "Sphere-Spaces",
+    "year": 1935,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.1073/pnas.21.7.464",
+    "description": "早期球丛与几何问题的原始文献记录。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "示性类",
+      "数学史"
+    ]
+  },
+  {
+    "id": "stiefel",
+    "authors": "Eduard Stiefel",
+    "title": "Richtungsfelder und Fernparallelismus in n-dimensionalen Mannigfaltigkeiten",
+    "year": "1935–36",
+    "kind": "primary-source",
+    "url": "https://www.e-periodica.ch/cntmng?pid=com-001%3A1935%3A8%3A%3A19",
+    "description": "在流形上寻找独立方向场的几何起点。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "标架",
+      "数学史"
+    ]
+  },
+  {
+    "id": "chern",
+    "authors": "Shiing-Shen Chern",
+    "title": "Characteristic Classes of Hermitian Manifolds",
+    "year": 1946,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.2307/1969037",
+    "description": "从 Hermitian 几何出发研究示性类的原始论文。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "Chern 类",
+      "数学史"
+    ]
+  },
+  {
+    "id": "thom",
+    "authors": "René Thom",
+    "title": "Espaces fibrés en sphères et carrés de Steenrod",
+    "year": 1952,
+    "kind": "primary-source",
+    "url": "https://www.numdam.org/articles/10.24033/asens.998/",
+    "description": "以球丛、纤维定向和上同调运算理解 Thom 类。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "Thom 类",
+      "球丛"
+    ]
+  },
+  {
+    "id": "steenrod",
+    "authors": "Norman E. Steenrod",
+    "title": "Products of Cocycles and Extensions of Mappings",
+    "year": 1947,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.2307/1969172",
+    "description": "高阶杯积与延拓问题的经典来源。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "高阶杯积",
+      "数学史"
+    ]
+  },
+  {
+    "id": "cech",
+    "authors": "Eduard Čech",
+    "title": "Théorie générale de l’homologie dans un espace quelconque",
+    "year": 1932,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.4064/fm-19-1-149-183",
+    "description": "覆盖系统的历史背景，与单个有限神经计算对读。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "覆盖",
+      "数学史"
+    ]
+  },
+  {
+    "id": "kunneth",
+    "authors": "Hermann Künneth",
+    "title": "Über die Bettischen Zahlen einer Produktmannigfaltigkeit",
+    "year": 1923,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.1007/BF01456242",
+    "description": "乘积流形 Betti 数问题的历史原文；现代带 Tor 的代数形式见 Weibel。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "Künneth",
+      "乘积"
+    ]
+  },
+  {
+    "id": "whitehead",
+    "authors": "J. H. C. Whitehead",
+    "title": "Combinatorial Homotopy I",
+    "year": 1949,
+    "kind": "primary-source",
+    "url": "https://doi.org/10.1090/S0002-9904-1949-09175-9",
+    "description": "以 CW 结构处理映射逐骨架延拓的经典论文。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "CW 复形",
+      "弱等价"
+    ]
+  },
+  {
+    "id": "derham",
+    "authors": "Georges de Rham",
+    "title": "Sur l’analysis situs des variétés à n dimensions",
+    "year": 1931,
+    "kind": "primary-source",
+    "url": "https://www.numdam.org/item/THESE_1931__129__1_0/",
+    "description": "以微分形式周期联系拓扑不变量的原始文献。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "微分形式",
+      "积分"
+    ]
+  },
+  {
+    "id": "lefschetz",
+    "authors": "Solomon Lefschetz",
+    "title": "Intersections and Transformations of Complexes and Manifolds",
+    "year": 1926,
+    "kind": "primary-source",
+    "url": "https://www.jstor.org/stable/1989171",
+    "description": "流形交叉理论与对偶的历史来源。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "交叉数",
+      "数学史"
+    ]
+  },
+  {
+    "id": "eilenberg-zilber",
+    "authors": "Samuel Eilenberg · J. A. Zilber",
+    "title": "On Products of Complexes",
+    "year": 1953,
+    "kind": "primary-source",
+    "url": "https://www.maths.ed.ac.uk/~v1ranick/papers/eilenzilb2.pdf",
+    "description": "乘积复形与张量积比较的原始论文影印。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "乘积",
+      "链比较"
+    ]
+  },
+  {
+    "id": "steenrod-bundles",
+    "authors": "Norman Steenrod",
+    "title": "The Topology of Fibre Bundles",
+    "year": 1951,
+    "kind": "textbook",
+    "url": "https://doi.org/10.1515/9781400883875",
+    "description": "从坐标丛到截面和障碍的经典参考。",
+    "access": "出版目录或原始文献",
+    "topics": [
+      "纤维丛",
+      "截面"
+    ]
+  },
+  {
+    "id": "bredon-sheaf",
+    "authors": "Glen E. Bredon",
+    "title": "Sheaf Theory",
+    "year": 1997,
+    "kind": "textbook",
+    "url": "https://doi.org/10.1007/978-1-4612-0647-7",
+    "description": "第二版第五章以层论方法处理带支撑的同调。",
+    "access": "出版社或作者公开讲义",
+    "topics": [
+      "层论",
+      "支撑"
+    ]
+  },
+  {
+    "id": "goresky-sheaves",
+    "authors": "Mark Goresky",
+    "title": "Lecture Notes on Sheaves and Perverse Sheaves",
+    "year": 2021,
+    "kind": "textbook",
+    "url": "https://arxiv.org/abs/2105.12045",
+    "description": "局部链层、局部同调和同调流形的计算。",
+    "access": "出版社或作者公开讲义",
+    "topics": [
+      "局部同调",
+      "层论"
+    ]
+  },
+  {
+    "id": "miller-serre",
+    "authors": "Haynes Miller",
+    "title": "Algebraic Topology II (18.906)",
+    "year": 2020,
+    "kind": "textbook",
+    "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+    "description": "第四章从相对 Serre 谱序列解释 Hurewicz 同构。",
+    "access": "出版社或作者公开讲义",
+    "topics": [
+      "谱序列",
+      "Hurewicz"
+    ]
   }
 ]

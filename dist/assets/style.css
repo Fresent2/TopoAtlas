@@ -3016,9 +3016,9 @@ small {
   overflow: hidden;
   color: #edf5ff;
   background:
-    radial-gradient(ellipse at 22% 78%, #1c575537, transparent 56%),
-    radial-gradient(ellipse at 76% 25%, #423e773f, transparent 60%),
-    radial-gradient(ellipse at 48% 48%, #152b42, #0b1829 60%, #070f1c);
+    radial-gradient(ellipse at 22% 78%, #18565938, transparent 55%),
+    radial-gradient(ellipse at 78% 24%, #51448139, transparent 58%),
+    radial-gradient(ellipse at 48% 48%, #122637, #081423 64%, #050d17);
 }
 .graph-workspace[data-mode="concept"] .graph-detail {
   max-height: var(--sky-height);
@@ -3102,6 +3102,14 @@ small {
   background: #0b1c2deb; box-shadow: 0 2px 15px #0003;
 }
 .torus-dock button { display: grid; place-items: center; width: 33px; height: 32px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: inherit; }
+.torus-dock .motion-button {
+  width: auto; padding: 0 10px; margin-right: 3px; display: inline-flex; gap: 6px;
+  align-items: center; justify-content: center; color: #d1f3ee; font: 500 12px var(--sans);
+  border-right: 1px solid #9cbfc73d; border-radius: 5px 0 0 5px;
+}
+.motion-button .motion-icon { display: grid; place-items: center; }
+.torus-dock .motion-button svg { width: 14px; height: 14px; }
+.torus-gpu[hidden] { display: none; }
 .torus-dock button:hover, .torus-dock button:focus-visible { background: #284057; }
 .torus-dock button:focus-visible { outline: 2px solid #a4e6ee; outline-offset: -2px; }
 .torus-dock svg { width: 17px; height: 17px; }
@@ -3136,4 +3144,39 @@ body:has(.graph-workspace.is-expanded) { overflow: hidden; }
   .torus-caption span { font-size: 13px; }
   .torus-gestures { top: 38px; bottom: auto; left: 14px; font-size: 11px; }
   .torus-dock { bottom: 9px; right: 9px; }
+}
+
+.acceptance-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin:22px 0 10px}
+.acceptance-stats>div{display:grid;padding:18px 10px;gap:4px}
+.acceptance-stats strong{font-size:clamp(1.6rem,4vw,2.65rem);line-height:1.1;color:var(--accent)}
+.acceptance-stats span,.register-row small,.acceptance-count,.register-id{color:var(--muted)}
+.acceptance-count{font-size:.9rem;line-height:1.75}
+.acceptance-tabs,.acceptance-volumes{display:flex;flex-wrap:wrap;gap:.4rem;margin:1em 0}
+.acceptance-tabs a,.acceptance-volumes a{padding:.35em .7em;border:1px solid var(--line);border-radius:.4rem}
+.acceptance-tabs a[aria-current],.acceptance-volumes a[aria-current]{background:var(--accent);color:white}
+.register-row{border-top:1px solid var(--line)}
+.register-row summary{padding:15px 2px;display:grid;align-items:center;grid-template-columns:5.5em 1fr auto;gap:1em;cursor:pointer}
+.register-row summary strong,.register-row summary small{display:block}
+.register-row summary strong{margin-top:3px}
+.register-id,.closure-names,.register-decl h4{font-family:var(--mono,monospace);overflow-wrap:anywhere}
+.register-body,.closure-panel{padding:1em 0 1.1em;max-width:86ch}
+.register-body>a{margin-right:1em;color:var(--accent);text-decoration:underline}
+.register-decl p,.closure-panel p{color:var(--muted)}
+.closure-panel details{margin:.6em 0}
+.closure-panel summary{cursor:pointer}
+.closure-names{max-height:17rem;overflow:auto;font-size:.82rem}
+.star-relations article{margin:12px 0}
+.star-relations article small,.star-relations article a{display:block}
+@media(max-width:650px){.register-row summary{grid-template-columns:1fr auto;gap:.3em}.register-id{display:none}.acceptance-stats{grid-template-columns:repeat(2,1fr)}}
+.reading-mode { display:flex; justify-content:flex-end; margin:.6rem 0 -.1rem; }
+.prose .reading-fold { border-bottom:1px solid var(--line); padding:.2rem 0; }
+.prose .reading-fold > summary { cursor:pointer; display:flex; align-items:baseline; gap:.65rem; padding:.85rem 0; }
+.prose .reading-fold > summary::-webkit-details-marker { display:none; }
+.prose .reading-fold > summary::before { content:"＋"; color:var(--accent); font:600 1.05rem/1 monospace; }
+.prose .reading-fold[open] > summary::before { content:"−"; }
+.prose .reading-fold > summary h2 { margin:0; border:0; padding:0; }
+.prose .reading-fold > summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media print {
+  .reading-mode, .prose .reading-fold > summary::before { display:none }
+  .prose .reading-fold { border:0 }
 }

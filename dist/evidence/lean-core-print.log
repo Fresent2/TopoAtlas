@@ -1,0 +1,61 @@
+TopoAtlas.PrismGeometry.singular_homotopy_invariance.{w, u, v} {X Y : TopCat} {f g : X ⟶ Y} {C : Type u}
+  [CategoryTheory.Category.{v, u} C] [CategoryTheory.Limits.HasCoproducts C] [CategoryTheory.Preadditive C] (A : C)
+  [CategoryTheory.CategoryWithHomology C] (n : ℕ) (H : (TopCat.Hom.hom f).Homotopy (TopCat.Hom.hom g)) :
+  ((AlgebraicTopology.singularHomologyFunctor C n).obj A).map f =
+    ((AlgebraicTopology.singularHomologyFunctor C n).obj A).map g
+'TopoAtlas.PrismGeometry.singular_homotopy_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.Cohomology.Total.gradedCupRing.{u_1, u_3} {V : Type u_1} [LinearOrder V] {R : Type u_3} [CommRing R]
+  (K : TopoAtlas.Cohomology.General.OrderedComplex V) : DirectSum.GRing fun n => TopoAtlas.Cohomology.General.H K n
+'TopoAtlas.Cohomology.Total.gradedCupRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.Homotopy.Geometry.homotopy_mul_comm.{u_1, u_2} {N : Type u_1} {X : Type u_2} [DecidableEq N]
+  [TopologicalSpace X] {x : X} [Nontrivial N] (a b : HomotopyGroup N X x) : a * b = b * a
+'TopoAtlas.Homotopy.Geometry.homotopy_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas.{u_1, u_2, u_3} {V : Type u_1} {I : Type u_2}
+  {X : Type u_3} [Fintype I] [DecidableEq I] [TopologicalSpace X] (Z : VectorBundleCore ℝ X (I → ℝ) V) [LinearOrder V]
+  (connected : ∀ (i j : V), IsPreconnected (Z.baseSet i ∩ Z.baseSet j)) (axis : I) :
+  TopoAtlas.MatrixOrientation.BundleAtlas.firstOrientationClass Z connected =
+      ⟦TopoAtlas.OrientationGauge.zeroCycle (TopoAtlas.MatrixOrientation.nerve Z.baseSet)⟧ ↔
+    ∃ h,
+      ∀ (i j : V),
+        i < j →
+          ∀ (x : ↑(Z.baseSet i ∩ Z.baseSet j)),
+            0 <
+              ↑(Matrix.GeneralLinearGroup.det
+                  (h i * TopoAtlas.MatrixOrientation.BundleAtlas.transition Z i j x * (h j)⁻¹))
+'TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TopoAtlas.GridCap.capMiddleDuality :
+  TopoAtlas.PeriodicSurface.gridSurface.cochainComplex.Homology ≃ₗ[ZMod 2] TopoAtlas.GridCap.primal.Homology
+'TopoAtlas.GridCap.capMiddleDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.IntegralCap.signed_last_vertex_is_cap :
+  (∀ (t : Fin 18) (v : Fin 9),
+      (∑ e,
+          if
+              v < (TopoAtlas.PeriodicSurface.edgeAt e).2 ∧
+                (TopoAtlas.PeriodicSurface.edgeAt e).2 < (TopoAtlas.Cohomology.TorusExample.facets t).2.2 then
+            TopoAtlas.IntegralCap.flag v e t
+          else 0) =
+        TopoAtlas.IntegralCap.Witnesses.cap2 t v) ∧
+    (∀ (e a : Fin 27),
+        (∑ t,
+            if
+                TopoAtlas.PeriodicSurface.edgeAt e =
+                  ((TopoAtlas.PeriodicSurface.edgeAt a).2, (TopoAtlas.Cohomology.TorusExample.facets t).2.2) then
+              TopoAtlas.IntegralCap.segment a t
+            else 0) =
+          TopoAtlas.IntegralCap.Witnesses.cap1 e a) ∧
+      ∀ (v : Fin 9) (t : Fin 18),
+        (if v = (TopoAtlas.Cohomology.TorusExample.facets t).2.2 then TopoAtlas.PeriodicSurface.orientation t else 0) =
+          TopoAtlas.IntegralCap.Witnesses.cap0 v t
+'TopoAtlas.IntegralCap.signed_last_vertex_is_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.IntegralCap.capZeroDuality :
+  ↥(LinearMap.ker TopoAtlas.IntegralCap.reversed.d₂) ≃ₗ[ℤ] ↥(LinearMap.ker TopoAtlas.IntegralCap.chains.d₂)
+'TopoAtlas.IntegralCap.capZeroDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.IntegralCap.capMiddleDuality :
+  TopoAtlas.IntegralCap.reversed.Homology ≃ₗ[ℤ] TopoAtlas.IntegralCap.chains.Homology
+'TopoAtlas.IntegralCap.capMiddleDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+TopoAtlas.IntegralCap.capTopDuality :
+  ((Fin 18 → ℤ) ⧸ LinearMap.range TopoAtlas.IntegralCap.reversed.d₁) ≃ₗ[ℤ]
+    (Fin 9 → ℤ) ⧸ LinearMap.range TopoAtlas.IntegralCap.chains.d₁
+'TopoAtlas.IntegralCap.capTopDuality' depends on axioms: [propext, Classical.choice, Quot.sound]

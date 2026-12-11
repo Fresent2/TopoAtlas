@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">两条复射影直线的唯一交点</title><desc id="desc">仿射图中两条复超平面被两个独立线性方程切出；图上两条实迹线表示其横截，复定向给正交号。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">两条复射影直线的唯一交点</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M93.00,230.00 L298.00,109.00" fill="none" stroke="#26766e" stroke-width="4"/>
+<path d="M105.00,104.00 L290.00,237.00" fill="none" stroke="#38658b" stroke-width="4"/>
+<circle cx="194.00" cy="170.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="201.00" y="263.00" font-size="15" text-anchor="middle" fill="#19393e" font-weight="450">仿射坐标中的实切片</text>
+<text x="375.00" y="122.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">z₀ = z₁ = 0</text>
+<text x="375.00" y="148.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">唯一交点 [0 : 0 : 1]</text>
+<text x="375.00" y="174.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">两个复法向确定正实定向。</text></g></svg>

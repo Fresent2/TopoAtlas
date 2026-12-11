@@ -1,0 +1,296 @@
+[
+  {
+    "entry": "FND-017",
+    "file": "figures/iteration-02/fnd-017.svg",
+    "alt": "三角形被三个边中点和面心分成六块，着色的一块对应顶点、边、面的一条旗标。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "一个三角形的六条最大面旗标"
+  },
+  {
+    "entry": "FND-018",
+    "file": "figures/iteration-02/fnd-018.svg",
+    "alt": "两个单位区间的乘积方形沿对角线翻转，横轴与纵轴交换，有向面积变号。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "交换两个方向会反转方形定向"
+  },
+  {
+    "entry": "FND-019",
+    "file": "figures/iteration-02/fnd-019.svg",
+    "alt": "两条不相连的路径分支各给一个零次基元，同一分支内两端点之差是路径的边界。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "端点差只在同一条道路分支中消失"
+  },
+  {
+    "entry": "FND-020",
+    "file": "figures/iteration-02/fnd-020.svg",
+    "alt": "两条五项正合列通过五个竖直箭头交换，正中箭头的单射性与满射性分别由两次追图证明。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "五引理的比较图"
+  },
+  {
+    "entry": "FND-021",
+    "file": "figures/iteration-02/fnd-021.svg",
+    "alt": "区间上方的一条边在下方分成两边，折叠左半段时中点扫出路径 e₀。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "区间细分及其链同伦逆"
+  },
+  {
+    "entry": "HOM-019",
+    "file": "figures/iteration-02/hom-019.svg",
+    "alt": "两块交叠开集覆盖区间，横跨两块的原链细分后每个小段完整落在至少一个开集内。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "把一条横跨覆盖的链细分成小链"
+  },
+  {
+    "entry": "HOM-020",
+    "file": "figures/iteration-02/hom-020.svg",
+    "alt": "定向圆盘按放射线三角剖分，内边成对抵消，弧形外边界给出圆周生成元。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "圆盘对的连接映射"
+  },
+  {
+    "entry": "HOM-021",
+    "file": "figures/iteration-02/hom-021.svg",
+    "alt": "边界先从相对群进入旧骨架，再投影到旧骨架的相对群，箭头的复合是胞腔微分。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "骨架中相邻三个次数"
+  },
+  {
+    "entry": "HOM-022",
+    "file": "figures/iteration-02/hom-022.svg",
+    "alt": "底空间中的点 x 在连续同伦下扫出一条从 f(x) 到 g(x) 的奇异路径，其有向边界是两端之差。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "零次棱柱是一个点扫出的路径"
+  },
+  {
+    "entry": "HOM-005",
+    "file": "figures/iteration-02/hom-005.svg",
+    "alt": "三角形乘区间分为三块，三块依次含四个顶点 0₀1₀2₀2₁、0₀1₀1₁2₁、0₀0₁1₁2₁。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "三角柱中的三个定向三单形"
+  },
+  {
+    "entry": "HOM-023",
+    "file": "figures/iteration-02/hom-023.svg",
+    "alt": "三个同心轮廓和沿半径向内的轨迹给出圆盘收缩同伦，所有点在末时刻都到达圆心。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "圆盘收缩中的点轨迹"
+  },
+  {
+    "entry": "COH-018",
+    "file": "figures/iteration-02/coh-018.svg",
+    "alt": "在有序三角形 012 上，前边 01 和后边 12 共享切分顶点 1。把仿射三角形作为奇异单形时，同一限制仍给这两条边。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "同一条对角线的前面与后面"
+  },
+  {
+    "entry": "COH-019",
+    "file": "figures/iteration-02/coh-019.svg",
+    "alt": "两份齐次分量的乘积沿等总次数的反对角线相加。图中突出总次数为三的三项，未出现的次数系数为零。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "次数相加与有限卷积"
+  },
+  {
+    "entry": "COH-020",
+    "file": "figures/iteration-02/coh-020.svg",
+    "alt": "单形的前两个顶点有相同的像；删去其中任一个得到同一个非退化边，而其边界符号相反。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "折叠后，两项端面边界相消"
+  },
+  {
+    "entry": "COH-021",
+    "file": "figures/iteration-02/coh-021.svg",
+    "alt": "五次链有两个生成元，其边界都是同一基元的二倍。两者之差是循环，六次边界只给它的二倍。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "两份乘二复形的张量积"
+  },
+  {
+    "entry": "COH-022",
+    "file": "figures/iteration-02/coh-022.svg",
+    "alt": "Klein 瓶只有一个二维胞腔，胞腔边界在 b 方向绕两遍；b 对偶余链取整数提升，其余边界等于二倍的顶胞腔余链。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "系数提升留下一个二阶障碍"
+  },
+  {
+    "entry": "COH-023",
+    "file": "figures/iteration-02/coh-023.svg",
+    "alt": "在复射影平面中，方程 z₀=0 与 z₁=0 定义的两条超平面相交于 [0:0:1]；复坐标的局部交数为正一。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "两条射影直线的横截交点"
+  },
+  {
+    "entry": "HTP-017",
+    "file": "figures/iteration-02/htp-017.svg",
+    "alt": "端点到基点选定路径。给边 pq 添上两条基点路径构成闭路；三角形的三条边在基本群的交换化中满足边界关系。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "从一条边送回基点闭路"
+  },
+  {
+    "entry": "HTP-018",
+    "file": "figures/iteration-02/htp-018.svg",
+    "alt": "四张相对边界的立方映射分别放在四个子方块中。先横拼再竖拼，或先竖拼再横拼，对四个象限给出相同重参数化。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "同一方块的两种读法"
+  },
+  {
+    "entry": "HTP-019",
+    "file": "figures/iteration-02/htp-019.svg",
+    "alt": "覆盖邻域里的两张开片分别同胚到底部的同一开集。固定起点后，基底上一条道路的提升在每个开片内唯一延续。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "带基点的升起唯一"
+  },
+  {
+    "entry": "HTP-020",
+    "file": "figures/iteration-02/htp-020.svg",
+    "alt": "长正合列的两侧群消失时连接同态为同构。这里底空间球面的二次同伦映入圆周纤维的一次同伦。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "Hopf 纤维化中的连接映射"
+  },
+  {
+    "entry": "CHR-017",
+    "file": "figures/iteration-02/chr-017.svg",
+    "alt": "一个正定向标架与一个反射标架分别产生正、负行列式；连续转移矩阵沿连通交集不能越过零行列式。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "行列式的两个连通区域"
+  },
+  {
+    "entry": "CHR-018",
+    "file": "figures/iteration-02/chr-018.svg",
+    "alt": "三块开集的共同交点让三个转移矩阵可以在同一点相乘；如果只有两两相交，神经仅有三条边，不能强加面关系。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "三重交为神经的二维面提供见证"
+  },
+  {
+    "entry": "CHR-019",
+    "file": "figures/iteration-02/chr-019.svg",
+    "alt": "在三边圆周上，两份各有一个负接缝的线丛相乘后每条边的符号逐项相加，沿闭路的两个负号相消。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "换帧符号与闭路和"
+  },
+  {
+    "entry": "CHR-020",
+    "file": "figures/iteration-02/chr-020.svg",
+    "alt": "南北两片平凡线丛沿赤道由圆周到单位复数的函数接合。两次绕行给第一 Chern 数的绝对值二，符号由边界与标架约定决定。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "赤道接合函数的绕数"
+  },
+  {
+    "entry": "CHR-021",
+    "file": "figures/iteration-02/chr-021.svg",
+    "alt": "复线丛的底层实丛复化后分裂成原线丛与其共轭。两根为 x 和 −x，二阶对称积为 −x²。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "共轭线丛的两个 Chern 根"
+  },
+  {
+    "entry": "CHR-022",
+    "file": "figures/iteration-02/chr-022.svg",
+    "alt": "在基底上画出数根区间纤维，两个端点属于球丛；纤维相对基本余类给整个圆盘丛对的 Thom 类。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "平凡丛的纤维相对生成元"
+  },
+  {
+    "entry": "DUA-015",
+    "file": "figures/iteration-02/dua-015.svg",
+    "alt": "九点面表中含 0 的六个三角形删去 0 后留下边 14、43、32、28、86、61。它们组成一个连通六边形。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "顶点 0 的实际六边形链接"
+  },
+  {
+    "entry": "DUA-016",
+    "file": "figures/iteration-02/dua-016.svg",
+    "alt": "围绕原顶点的每个三角形贡献两个重心旗标。绿色区域仅拼接真实包含关系，其外边界沿原边中点与两个相邻面心连成的折线。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "把旗标 v < e < t 拼成对偶二维块"
+  },
+  {
+    "entry": "DUA-017",
+    "file": "figures/iteration-02/dua-017.svg",
+    "alt": "相邻三角形按曲面定向取向，沿公共边产生相反的整数关联数；模二下两个系数变成一加一。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "同一条公共边的两种定向"
+  },
+  {
+    "entry": "DUA-018",
+    "file": "figures/iteration-02/dua-018.svg",
+    "alt": "在方形基本域里，水平与竖直曲线横截于一点。模二杯积迹的两个非对角元均为一，同向平移给出零对角元。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "环面上两条生成曲线的交点"
+  },
+  {
+    "entry": "DUA-019",
+    "file": "figures/iteration-02/dua-019.svg",
+    "alt": "把长方形的左右端反向粘合。沿中心圆走一周，横向定向反转；局部系统的系数同时翻号，使相对基本链相容。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "绕行后翻号的局部定向"
+  },
+  {
+    "entry": "DUA-020",
+    "file": "figures/iteration-02/dua-020.svg",
+    "alt": "紧支撑上同调由紧集与其补的相对上同调取直极限。在穿孔平面取同心闭环带，补有靠近孔与通向无穷的两个分支。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "支撑与穿孔空间的两个端"
+  },
+  {
+    "entry": "FND-023",
+    "file": "figures/iteration-02/fnd-023.svg",
+    "alt": "一条有向区间链在普通链中取右端点减左端点的边界；相对于两个端点它成为一次循环。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "区间的相对基本类与两个端点"
+  },
+  {
+    "entry": "HOM-024",
+    "file": "figures/iteration-02/hom-024.svg",
+    "alt": "有向八边形的边词是两个交换子的乘积。每个字母连同其逆出现一次，顶维胞腔的整数边界为零。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "八边形的两对把手生成元"
+  },
+  {
+    "entry": "COH-026",
+    "file": "figures/iteration-02/coh-026.svg",
+    "alt": "从四次向零次的四条整数微分依次是二、零、二、零；采用定向系数时依次是零、负二、零、负二。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "实射影四维空间的胞腔边界"
+  },
+  {
+    "entry": "HTP-022",
+    "file": "figures/iteration-02/htp-022.svg",
+    "alt": "普遍覆盖中竖直跨一个基本带同时反射水平方向；再跨一带恢复原方向。两个带合在一起给环面的取向双覆盖。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "Klein 瓶的取向双覆盖"
+  },
+  {
+    "entry": "CHR-025",
+    "file": "figures/iteration-02/chr-025.svg",
+    "alt": "仿射图中两条复超平面被两个独立线性方程切出；图上两条实迹线表示其横截，复定向给正交号。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "两条复射影直线的唯一交点"
+  },
+  {
+    "entry": "DUA-022",
+    "file": "figures/iteration-02/dua-022.svg",
+    "alt": "矩形的两个竖边反向粘合；边界沿上长边向右后接下长边向右，投影到核心圆走过两次。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "Möbius 带边界在核心圆上绕两周"
+  },
+  {
+    "entry": "FND-024",
+    "file": "figures/iteration-02/fnd-024.svg",
+    "alt": "实际面表导出几何末顶点与链级帽积，两条映射逐基比较后进入同调商；源文件和公理表给出编译证据。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "把同一等式追到四类证据"
+  },
+  {
+    "entry": "DUA-023",
+    "file": "figures/iteration-02/dua-023.svg",
+    "alt": "两个图分别显示有序面 028 和 068 上作前边与后边评价。前者给 ab 的正贡献，后者给 ba 的负贡献。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "整系数杯积的两处跨缝面"
+  },
+  {
+    "entry": "DUA-021",
+    "file": "figures/iteration-02/dua-021.svg",
+    "alt": "在有序面 i＜j＜k 内，只有边 ij 的重心到面心这段对偶边在末顶点映射下成为非退化边 jk，另外两段投影为 kk。",
+    "source": "scripts/iteration-02-figures.py",
+    "title": "一维帽积为什么保留后边"
+  }
+]

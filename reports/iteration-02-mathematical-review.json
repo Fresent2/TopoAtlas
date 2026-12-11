@@ -1,0 +1,638 @@
+{
+  "reviewed_at_utc": "2026-12-11T13:57:50.035521+00:00",
+  "review_method": "同一开发会话独立重建链矩阵、逐条核对正文假设与 Lean 环境，并在独立项目目录复编。无学院签署或外部同行评阅。",
+  "input_archive_sha256": "1edba55f1d94dcc46f2523f23ca533cb927d15bf53b60e15d8cc8476c3c9eabe",
+  "stats": {
+    "entries": 144,
+    "modules": 6,
+    "completeProofs": 87,
+    "workedExamples": 32,
+    "definitions": 28,
+    "theorems": 76,
+    "figures": 90,
+    "edges": 406,
+    "formulas": 7028,
+    "hanCharacters": 131813,
+    "leanDeclarations": 740,
+    "leanVerified": 740,
+    "mappedEntries": 49
+  },
+  "proof_levels": {
+    "definition": 17,
+    "complete": 87,
+    "worked-example": 32,
+    "overview": 8
+  },
+  "earlier_outlines_now_with_proofs": [
+    "CHR-007",
+    "CHR-008",
+    "CHR-009",
+    "CHR-010",
+    "CHR-011",
+    "CHR-015",
+    "CHR-016",
+    "COH-008",
+    "COH-012",
+    "DUA-003",
+    "DUA-005",
+    "DUA-012",
+    "DUA-013",
+    "DUA-014",
+    "HOM-010",
+    "HOM-012",
+    "HTP-006",
+    "HTP-008",
+    "HTP-012",
+    "HTP-014",
+    "HTP-015"
+  ],
+  "additional_existing_proof": [
+    "HOM-017"
+  ],
+  "new_entries": [
+    "CHR-017",
+    "CHR-018",
+    "CHR-019",
+    "CHR-020",
+    "CHR-021",
+    "CHR-022",
+    "CHR-023",
+    "CHR-024",
+    "CHR-025",
+    "COH-018",
+    "COH-019",
+    "COH-020",
+    "COH-021",
+    "COH-022",
+    "COH-023",
+    "COH-024",
+    "COH-025",
+    "COH-026",
+    "DUA-015",
+    "DUA-016",
+    "DUA-017",
+    "DUA-018",
+    "DUA-019",
+    "DUA-020",
+    "DUA-021",
+    "DUA-022",
+    "DUA-023",
+    "FND-017",
+    "FND-018",
+    "FND-019",
+    "FND-020",
+    "FND-021",
+    "FND-022",
+    "FND-023",
+    "FND-024",
+    "HOM-019",
+    "HOM-020",
+    "HOM-021",
+    "HOM-022",
+    "HOM-023",
+    "HOM-024",
+    "HTP-017",
+    "HTP-018",
+    "HTP-019",
+    "HTP-020",
+    "HTP-021",
+    "HTP-022"
+  ],
+  "new_complete": [
+    "CHR-017",
+    "CHR-018",
+    "CHR-019",
+    "CHR-020",
+    "CHR-021",
+    "CHR-022",
+    "COH-018",
+    "COH-019",
+    "COH-020",
+    "COH-025",
+    "DUA-016",
+    "DUA-017",
+    "DUA-021",
+    "FND-017",
+    "FND-018",
+    "FND-019",
+    "FND-020",
+    "HOM-019",
+    "HOM-021",
+    "HOM-022",
+    "HOM-023",
+    "HTP-017",
+    "HTP-018",
+    "HTP-019"
+  ],
+  "classical_cases": [
+    "FND-023",
+    "HOM-024",
+    "HTP-022",
+    "COH-026",
+    "CHR-025",
+    "DUA-022",
+    "DUA-023"
+  ],
+  "semantic_edges": {
+    "prerequisite": 362,
+    "subtype": 1,
+    "definition": 4,
+    "application": 10,
+    "specialization": 10,
+    "counterexample": 3,
+    "model-comparison": 6,
+    "equivalence": 2,
+    "generalization": 1,
+    "duality": 3,
+    "history": 4
+  },
+  "formal_delta": {
+    "catalog_growth": 304,
+    "new_public_declaration_names": 304,
+    "previous_named_instances_now_indexed": [
+      "TopoAtlas.Cohomology.General.cohomologyAddCommGroup",
+      "TopoAtlas.Cohomology.General.cohomologyModule",
+      "TopoAtlas.Cohomology.General.cohomologySMul",
+      "TopoAtlas.Cohomology.General.cycleAddCommGroup",
+      "TopoAtlas.Cohomology.General.cycleModule"
+    ],
+    "net_theorem_growth": 131,
+    "removed_names": [],
+    "distinct_newly_implemented_declarations": 299,
+    "new_project_implementations_excluding_five_old_instances": 291,
+    "new_attributed_upstream_backports": 8
+  },
+  "core": [
+    {
+      "id": "singular-prism",
+      "conclusion": "TopoAtlas.PrismGeometry.singular_homotopy_invariance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "assumptions": "在有相应余幂和同调的预加性范畴内，给定系数对象与拓扑空间间的连续同伦。时间从每个标准单形的仿射坐标得到；链级消项来自有署名的 mathlib 移植。",
+      "articles": [
+        "FND-003",
+        "HOM-004",
+        "HOM-005",
+        "HOM-022",
+        "HOM-023"
+      ],
+      "pending": [
+        "改换成其他模型的链等价需要独立的比较。此路线认证标准奇异同调。"
+      ]
+    },
+    {
+      "id": "total-ring",
+      "conclusion": "TopoAtlas.Cohomology.Total.gradedCupRing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "assumptions": "在闭于取子列表的有序复形上，先处理实际支持余循环的商，再装配有限支撑环。分次交换的符号只作用于齐次元。",
+      "articles": [
+        "COH-004",
+        "COH-005",
+        "COH-007",
+        "COH-008",
+        "COH-019",
+        "COH-020"
+      ],
+      "pending": [
+        "退化闭包是从原有序复形生成的。一般拓扑空间上奇异杯积与这一乘法的比较仍需空间层面的证明。"
+      ]
+    },
+    {
+      "id": "cube-interchange",
+      "conclusion": "TopoAtlas.Homotopy.Geometry.homotopy_mul_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "assumptions": "在 mathlib 的相对边界立方映射与同伦商上，沿两个不同的坐标轴实际定义合成。几何重参数化和同伦商复用 mathlib，双运算与群乘法的比较由项目装配。",
+      "articles": [
+        "HTP-009",
+        "HTP-010",
+        "HTP-011",
+        "HTP-018"
+      ],
+      "pending": [
+        "此处证明交换性。具体空间的高阶同伦群的生成元及阶数需要其他方法。"
+      ]
+    },
+    {
+      "id": "bundle-atlas",
+      "conclusion": "TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "assumptions": "从 VectorBundleCore 的连续线性坐标变换写出可逆矩阵。符号按真实神经的边取值；三角形上的同一点见证余循环等式。",
+      "articles": [
+        "CHR-001",
+        "CHR-002",
+        "CHR-004",
+        "CHR-005",
+        "CHR-017",
+        "CHR-018",
+        "CHR-019"
+      ],
+      "pending": [
+        "余类属于给定图册的神经。到一般奇异 w₁ 的识别还要处理细化以及覆盖比较。"
+      ]
+    },
+    {
+      "id": "surface-cap",
+      "conclusion": "TopoAtlas.GridCap.capMiddleDuality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "assumptions": "在同一份九点、二十七边、十八面的数据上构造有向面基本循环、几何对偶旗标与帽积。模二和整系数各有到原链的帽积、两侧同伦逆与三个次数的实际同构。",
+      "articles": [
+        "COH-017",
+        "DUA-004",
+        "DUA-008",
+        "DUA-015",
+        "DUA-016",
+        "DUA-017",
+        "DUA-018",
+        "DUA-021",
+        "DUA-023"
+      ],
+      "pending": [
+        "本轮两组系数证书限于这个定向的有限面表。任意闭组合曲面的整系数对偶构造、与圆周乘积的几何实现同胚和与奇异帽积的比较仍需独立证明。"
+      ]
+    }
+  ],
+  "independent_calculations": {
+    "status": "passed",
+    "completed_at_utc": "2026-12-11T14:12:44.429719+00:00",
+    "prism": {
+      "degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coefficient_ring": "integers",
+      "identity": "∂P + P∂ = top − bottom"
+    },
+    "normalized_and_cup": {
+      "signed_cup_one_bidegrees": 20,
+      "folding_sequences": 329,
+      "ordinary_H0": true
+    },
+    "surface": {
+      "vertices": 9,
+      "edges": 27,
+      "triangles": 18,
+      "links": [
+        [
+          1,
+          4,
+          3,
+          2,
+          8,
+          6
+        ],
+        [
+          0,
+          4,
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          0,
+          3,
+          5,
+          1,
+          7,
+          8
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7,
+          4
+        ],
+        [
+          0,
+          1,
+          5,
+          8,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          8,
+          4
+        ],
+        [
+          0,
+          1,
+          7,
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          2,
+          8,
+          4,
+          3,
+          6
+        ],
+        [
+          0,
+          2,
+          7,
+          4,
+          5,
+          6
+        ]
+      ],
+      "integer_boundary_nonzero_coefficients": 0,
+      "mod_two_boundary_ranks": [
+        8,
+        17
+      ],
+      "mod_two_betti": [
+        1,
+        2,
+        1
+      ],
+      "integral_winding_products": {
+        "aa": {
+          "face_terms": {
+            "023": 1,
+            "235": -1,
+            "356": 1,
+            "568": -1
+          },
+          "sum": 0
+        },
+        "ab": {
+          "face_terms": {
+            "028": 1
+          },
+          "sum": 1
+        },
+        "ba": {
+          "face_terms": {
+            "068": -1
+          },
+          "sum": -1
+        },
+        "bb": {
+          "face_terms": {},
+          "sum": 0
+        }
+      },
+      "integral_flags": {
+        "oriented_vertex_edge_face_flags": 108,
+        "oriented_edge_face_segments": 54,
+        "integral_last_vertex_equals_geometric_cap_degrees": [
+          0,
+          1,
+          2
+        ],
+        "incidence_and_internal_boundary_signs_checked": true,
+        "mapping_cone_ranks": [
+          9,
+          45,
+          45,
+          9
+        ]
+      },
+      "integral_homology": {
+        "primal_incidence_minor": {
+          "deleted_row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            10
+          ],
+          "rank": 8,
+          "determinant": -1
+        },
+        "oriented_dual_incidence_minor": {
+          "deleted_row": 0,
+          "columns": [
+            0,
+            3,
+            7,
+            4,
+            9,
+            2,
+            15,
+            8,
+            19,
+            5,
+            25,
+            10,
+            24,
+            11,
+            20,
+            14,
+            22
+          ],
+          "rank": 17,
+          "determinant": -1
+        },
+        "free_ranks": [
+          1,
+          2,
+          1
+        ],
+        "torsion_invariant_factors": [
+          [],
+          [],
+          []
+        ],
+        "horizontal_vertical_period_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "last_vertex_matches_cap_degrees": [
+        0,
+        1,
+        2
+      ]
+    },
+    "matrix_orientation": {
+      "pointwise_rational_checks": 136,
+      "nonzero_three_edge_sign_model": true
+    }
+  },
+  "individual_models": "model-comparisons.json",
+  "independent_rebuild": "lean-independent-verification.json",
+  "unverified_objectives": [
+    {
+      "knowledge_id": "COH-018",
+      "title": "任意有序复形与几何实现的奇异上同调环比较",
+      "obstacle": "需在可比较的实系数或整数链模型上构造同伦逆，证明乘法与比较同构相容。",
+      "target_statement": "对有序单纯复形 K 及含幺交换环 R，仿射单形包含在几何实现上诱导保单位、分次与杯积的同构 H*sing(|K|;R) → H*ord(K;R)。",
+      "assumptions": "几何实现取 CW 弱拓扑，拉回由实际仿射奇异单形定义。"
+    },
+    {
+      "knowledge_id": "CHR-004",
+      "title": "图册神经的取向类等于底空间奇异 w₁",
+      "obstacle": "需比较细化，建立与奇异上同调的映射，并证明它保持特征类。",
+      "target_statement": "对仿紧 CW 型底上的正秩实向量丛及好平凡化覆盖，转移行列式符号的神经一次类经自然比较等于奇异 w₁(E)，且与细化相容。",
+      "assumptions": "实正秩、好覆盖、F₂ 系数和相容的比较映射。"
+    },
+    {
+      "knowledge_id": "DUA-015",
+      "title": "九顶点几何实现与标准拓扑环面同胚",
+      "obstacle": "需构造到圆周乘积的连续双向映射，核对周期粘合和连续性。",
+      "target_statement": "三乘三周期面表的几何实现与 S¹ × S¹ 同胚，连续映射在每个闭单形上由相应格内半片给出。",
+      "assumptions": "九个按坐标模三编号的顶点、实际十八个面和周期边识别。"
+    },
+    {
+      "knowledge_id": "DUA-005",
+      "title": "一般闭定向拓扑流形的奇异帽积对偶",
+      "obstacle": "仍需形式化一般流形基本类、局部同调、局部到全局的拼接以及帽积比较。",
+      "target_statement": "若 M 为紧、无边界、定向 n 维拓扑流形，与整基本类做帽积对每个 k 给同构 Hᵏ(M;ℤ) → Hₙ₋ₖ(M;ℤ)。",
+      "assumptions": "Hausdorff、第二可数；选取整数定向并使用奇异理论。"
+    },
+    {
+      "knowledge_id": "DUA-007",
+      "title": "任意有向闭三角曲面的整系数对偶块与帽积比较",
+      "obstacle": "九点定向曲面已给出有符号旗标、整数帽积与真实逆。推广到任意闭三角曲面需从抽象定向和链环数据一致定向块，构造随曲面变化的链等价。",
+      "target_statement": "任一有限有向无边组合曲面的有符号对偶块映射，经细分比较在同调上等于与整数基本类做帽积。",
+      "assumptions": "边的两侧定向相消，每个顶点链接为圆；固定关联数和帽积约定。"
+    },
+    {
+      "knowledge_id": "HTP-014",
+      "title": "首个非零同伦群的一般 Hurewicz 同构",
+      "obstacle": "需要相对同伦与同调的实际比较映射及其连通性归纳。",
+      "target_statement": "若 X 为有基点的 (n−1)-连通 CW 复形且 n≥2，则低于 n 的约化整数同调消失，规范 Hurewicz 映射 πₙ(X) → Hₙ(X;ℤ) 为同构。",
+      "assumptions": "道路连通，连通性指各低阶同伦群，映射由球面基本类定义。"
+    },
+    {
+      "knowledge_id": "CHR-011",
+      "title": "一般定向实丛的 Thom 同构",
+      "obstacle": "需要圆盘和球面丛对上的全局 Thom 类，以及相对杯积与胞腔比较。",
+      "target_statement": "定向实秩 r 向量丛的纤维归一 Thom 类与拉回上链相乘，在各 k 诱导 Hᵏ(X;ℤ) → Hᵏ⁺ʳ(D(E),S(E);ℤ) 的同构。",
+      "assumptions": "CW 底、度量盘与球面丛、相容整数定向。"
+    },
+    {
+      "knowledge_id": "COH-012",
+      "title": "一般空间整系数 Künneth 短正合列",
+      "obstacle": "需形式化自由链的 Tor 描述及标准奇异乘积链比较。",
+      "target_statement": "对有限 CW 空间，乘积的整数奇异同调夹在按总次数求和的张量项与低一次 Tor₁ 项之间，得到自然 Künneth 短正合列。",
+      "assumptions": "采用整系数及标准奇异乘积映射；分裂一般依赖选择。"
+    },
+    {
+      "knowledge_id": "HOM-010",
+      "title": "一般空间的奇异切除定理",
+      "obstacle": "需要标准奇异链的小链比较与成对空间的切除。",
+      "target_statement": "若 Z⊂A⊂X 且 Z 的闭包位于 A 的内部，则 (X−Z,A−Z) → (X,A) 在每个次数诱导相对奇异整同调同构。",
+      "assumptions": "真实拓扑空间对，使用同一系数及商链，保留闭包条件。"
+    },
+    {
+      "knowledge_id": "HTP-012",
+      "title": "一般 Serre 纤维化的同伦长正合列",
+      "obstacle": "需带基点的相对提升、连接映射的良定义性和逐项正合。",
+      "target_statement": "对带基点 Serre 纤维化 F→E→B，几何连接映射给同伦长正合列；在一次末端延续为带基点集合及纤维分支的单值作用。",
+      "assumptions": "选择 e₀ 和 p(e₀)，用相对盘提升，允许纤维不连通。"
+    }
+  ],
+  "reviewed_outline_evidence": "proof-review-cases.json",
+  "integral_surface": [
+    {
+      "declaration": "TopoAtlas.IntegralCap.capMiddleDuality",
+      "source": "TopoAtlas/Duality/IntegralCap.lean",
+      "line": 103,
+      "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "TopoAtlas.IntegralCap.capZeroDuality",
+      "source": "TopoAtlas/Duality/IntegralCap.lean",
+      "line": 121,
+      "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "TopoAtlas.IntegralCap.capTopDuality",
+      "source": "TopoAtlas/Duality/IntegralCap.lean",
+      "line": 139,
+      "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "TopoAtlas.IntegralCap.signed_last_vertex_is_cap",
+      "source": "TopoAtlas/Duality/IntegralFlags.lean",
+      "line": 38,
+      "source_sha256": "d2fc2b5a477056c84f3f7426bada0decb4457819ca4aa7bcb83c644924530e1a",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "TopoAtlas.IntegralCap.winding_pairing",
+      "source": "TopoAtlas/Duality/IntegralCap.lean",
+      "line": 61,
+      "source_sha256": "20918979581ab73e8e3149f186d012edab67f121c35535294ba57c7fb58c7367",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "confirmed_independent_result": {
+    "status": "verified",
+    "finished_at": "2026-12-11T14:30:47.866547+00:00",
+    "declarations": 740,
+    "all_negative_tests_rejected": true,
+    "proof_graph_matches": true
+  }
+}

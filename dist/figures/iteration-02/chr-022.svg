@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">平凡丛的纤维相对生成元</title><desc id="desc">在基底上画出数根区间纤维，两个端点属于球丛；纤维相对基本余类给整个圆盘丛对的 Thom 类。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">平凡丛的纤维相对生成元</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="65.00,133.00 288.00,105.00 288.00,218.00 65.00,246.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M77.00,132.00 L77.00,244.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="77.00" cy="132.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="77.00" cy="244.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M116.00,127.00 L116.00,239.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="116.00" cy="127.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="116.00" cy="239.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M155.00,122.00 L155.00,234.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="155.00" cy="122.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="155.00" cy="234.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M194.00,117.00 L194.00,229.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="194.00" cy="117.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="194.00" cy="229.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M233.00,112.00 L233.00,224.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="233.00" cy="112.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="233.00" cy="224.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<path d="M272.00,107.00 L272.00,219.00" fill="none" stroke="#38658b" stroke-width="2"/>
+<circle cx="272.00" cy="107.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="272.00" cy="219.00" r="4" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="355.00" y="132.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">(D(E), S(E)) = B × (Dʳ, Sʳ⁻¹)</text>
+<text x="355.00" y="158.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">每根纤维限制为选定相对生成元。</text>
+<text x="355.00" y="184.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">零截面与无零截面在圆盘丛内同伦。</text></g></svg>

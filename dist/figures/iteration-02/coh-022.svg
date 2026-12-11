@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">系数提升留下一个二阶障碍</title><desc id="desc">Klein 瓶只有一个二维胞腔，胞腔边界在 b 方向绕两遍；b 对偶余链取整数提升，其余边界等于二倍的顶胞腔余链。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">系数提升留下一个二阶障碍</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="73.00,113.00 251.00,113.00 251.00,239.00 73.00,239.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M85.00,112.00 L234.00,112.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M86.00,240.00 L235.00,240.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M72.00,220.00 L72.00,125.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M252.00,126.00 L252.00,218.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<text x="334.00" y="124.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">胞腔边界  ∂e² = 2b</text>
+<text x="334.00" y="150.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">δ(b*) = 2e²*</text>
+<text x="334.00" y="176.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">除以 2 后的整数类生成 H²(K;ℤ)。</text></g></svg>
