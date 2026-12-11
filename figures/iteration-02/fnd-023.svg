@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">区间的相对基本类与两个端点</title><desc id="desc">一条有向区间链在普通链中取右端点减左端点的边界；相对于两个端点它成为一次循环。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">区间的相对基本类与两个端点</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M95.00,159.00 L353.00,159.00" fill="none" stroke="#26766e" stroke-width="5" marker-end="url(#tip)"/>
+<circle cx="95.00" cy="159.00" r="8" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="95.00" y="203.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">−1</text>
+<circle cx="353.00" cy="159.00" r="8" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="353.00" y="203.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">+1</text>
+<text x="430.00" y="132.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">∂e = [右] − [左]</text>
+<text x="430.00" y="158.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">端点差属于增广的核。</text>
+<text x="430.00" y="184.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">在相对链里两个端点同时消失。</text></g></svg>

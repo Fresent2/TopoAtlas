@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">整系数杯积的两处跨缝面</title><desc id="desc">两个图分别显示有序面 028 和 068 上作前边与后边评价。前者给 ab 的正贡献，后者给 ba 的负贡献。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">整系数杯积的两处跨缝面</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="83.00,220.00 168.00,105.00 275.00,220.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M83.00,220.00 L168.00,105.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M168.00,105.00 L275.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="83.00" cy="220.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="83.00" y="208.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">0</text>
+<circle cx="168.00" cy="105.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="168.00" y="93.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">2</text>
+<circle cx="275.00" cy="220.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="275.00" y="208.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">8</text>
+<text x="175.00" y="259.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">a ⌣ b：+1</text>
+<polygon points="429.00,220.00 514.00,105.00 621.00,220.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M429.00,220.00 L514.00,105.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M514.00,105.00 L621.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="429.00" cy="220.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="429.00" y="208.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">0</text>
+<circle cx="514.00" cy="105.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="514.00" y="93.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">6</text>
+<circle cx="621.00" cy="220.00" r="4" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="621.00" y="208.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">8</text>
+<text x="521.00" y="259.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">b ⌣ a：−1</text></g></svg>

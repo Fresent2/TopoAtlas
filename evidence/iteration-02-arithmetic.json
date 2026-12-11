@@ -1,0 +1,226 @@
+{
+  "status": "passed",
+  "completed_at_utc": "2026-12-11T14:12:44.429719+00:00",
+  "prism": {
+    "degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "coefficient_ring": "integers",
+    "identity": "∂P + P∂ = top − bottom"
+  },
+  "normalized_and_cup": {
+    "signed_cup_one_bidegrees": 20,
+    "folding_sequences": 329,
+    "ordinary_H0": true
+  },
+  "surface": {
+    "vertices": 9,
+    "edges": 27,
+    "triangles": 18,
+    "links": [
+      [
+        1,
+        4,
+        3,
+        2,
+        8,
+        6
+      ],
+      [
+        0,
+        4,
+        5,
+        2,
+        7,
+        6
+      ],
+      [
+        0,
+        3,
+        5,
+        1,
+        7,
+        8
+      ],
+      [
+        0,
+        2,
+        5,
+        6,
+        7,
+        4
+      ],
+      [
+        0,
+        1,
+        5,
+        8,
+        7,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        8,
+        4
+      ],
+      [
+        0,
+        1,
+        7,
+        3,
+        5,
+        8
+      ],
+      [
+        1,
+        2,
+        8,
+        4,
+        3,
+        6
+      ],
+      [
+        0,
+        2,
+        7,
+        4,
+        5,
+        6
+      ]
+    ],
+    "integer_boundary_nonzero_coefficients": 0,
+    "mod_two_boundary_ranks": [
+      8,
+      17
+    ],
+    "mod_two_betti": [
+      1,
+      2,
+      1
+    ],
+    "integral_winding_products": {
+      "aa": {
+        "face_terms": {
+          "023": 1,
+          "235": -1,
+          "356": 1,
+          "568": -1
+        },
+        "sum": 0
+      },
+      "ab": {
+        "face_terms": {
+          "028": 1
+        },
+        "sum": 1
+      },
+      "ba": {
+        "face_terms": {
+          "068": -1
+        },
+        "sum": -1
+      },
+      "bb": {
+        "face_terms": {},
+        "sum": 0
+      }
+    },
+    "integral_flags": {
+      "oriented_vertex_edge_face_flags": 108,
+      "oriented_edge_face_segments": 54,
+      "integral_last_vertex_equals_geometric_cap_degrees": [
+        0,
+        1,
+        2
+      ],
+      "incidence_and_internal_boundary_signs_checked": true,
+      "mapping_cone_ranks": [
+        9,
+        45,
+        45,
+        9
+      ]
+    },
+    "integral_homology": {
+      "primal_incidence_minor": {
+        "deleted_row": 0,
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10
+        ],
+        "rank": 8,
+        "determinant": -1
+      },
+      "oriented_dual_incidence_minor": {
+        "deleted_row": 0,
+        "columns": [
+          0,
+          3,
+          7,
+          4,
+          9,
+          2,
+          15,
+          8,
+          19,
+          5,
+          25,
+          10,
+          24,
+          11,
+          20,
+          14,
+          22
+        ],
+        "rank": 17,
+        "determinant": -1
+      },
+      "free_ranks": [
+        1,
+        2,
+        1
+      ],
+      "torsion_invariant_factors": [
+        [],
+        [],
+        []
+      ],
+      "horizontal_vertical_period_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "last_vertex_matches_cap_degrees": [
+      0,
+      1,
+      2
+    ]
+  },
+  "matrix_orientation": {
+    "pointwise_rational_checks": 136,
+    "nonzero_three_edge_sign_model": true
+  }
+}

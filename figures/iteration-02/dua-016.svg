@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">把旗标 v &lt; e &lt; t 拼成对偶二维块</title><desc id="desc">围绕原顶点的每个三角形贡献两个重心旗标。绿色区域仅拼接真实包含关系，其外边界沿原边中点与两个相邻面心连成的折线。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">把旗标 v &lt; e &lt; t 拼成对偶二维块</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="194.00,176.00 194.00,81.00 276.27,128.50" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 194.00,128.50 221.42,128.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 221.42,128.50 235.14,152.25" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M194.00,128.50 L221.42,128.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M221.42,128.50 L235.14,152.25" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="221.42" cy="128.50" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="194.00" cy="128.50" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<polygon points="194.00,176.00 276.27,128.50 276.27,223.50" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 235.14,152.25 248.85,176.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 248.85,176.00 235.14,199.75" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M235.14,152.25 L248.85,176.00" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M248.85,176.00 L235.14,199.75" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="248.85" cy="176.00" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="235.14" cy="152.25" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<polygon points="194.00,176.00 276.27,223.50 194.00,271.00" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 235.14,199.75 221.42,223.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 221.42,223.50 194.00,223.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M235.14,199.75 L221.42,223.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M221.42,223.50 L194.00,223.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="221.42" cy="223.50" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="235.14" cy="199.75" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<polygon points="194.00,176.00 194.00,271.00 111.73,223.50" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 194.00,223.50 166.58,223.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 166.58,223.50 152.86,199.75" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M194.00,223.50 L166.58,223.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M166.58,223.50 L152.86,199.75" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="166.58" cy="223.50" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="194.00" cy="223.50" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<polygon points="194.00,176.00 111.73,223.50 111.73,128.50" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 152.86,199.75 139.15,176.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 139.15,176.00 152.86,152.25" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M152.86,199.75 L139.15,176.00" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M139.15,176.00 L152.86,152.25" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="139.15" cy="176.00" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="152.86" cy="199.75" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<polygon points="194.00,176.00 111.73,128.50 194.00,81.00" fill="#f4f6ee" fill-opacity="1" stroke="#a3b2aa" stroke-width="1"/>
+<polygon points="194.00,176.00 152.86,152.25 166.58,128.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<polygon points="194.00,176.00 166.58,128.50 194.00,128.50" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="1"/>
+<path d="M152.86,152.25 L166.58,128.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<path d="M166.58,128.50 L194.00,128.50" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="166.58" cy="128.50" r="3" fill="#38658b" stroke="none" stroke-width="2"/>
+<circle cx="152.86" cy="152.25" r="3" fill="#ab562c" stroke="none" stroke-width="2"/>
+<circle cx="194.00" cy="176.00" r="5" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="377.00" y="128.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">橙边：bₑ 与 bₜ 相连</text>
+<text x="377.00" y="154.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">内部的 [v,bₑ] 与 [v,bₜ] 成对消去。</text>
+<text x="377.00" y="180.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">边界给出 ∂D(v*) = D(δv*)。</text></g></svg>

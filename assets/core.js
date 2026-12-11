@@ -100,9 +100,11 @@
       includeExternal = false,
       edgeKind = "all",
       maxNodes = 180,
+      onlyWithEdges = false,
     } = options;
     let nodes = graph.nodes.filter((node) => includeExternal || !node.external);
-    const allIds = new Set(nodes.map((node) => node.id));
+    const nodesById = new Map(nodes.map(node => [node.id, node]));
+    const allIds = new Set(nodesById.keys());
     let edges = graph.edges.filter(
       (edge) =>
         allIds.has(edge.source) &&
@@ -119,7 +121,7 @@
         for (const edge of edges) {
           if (
             seeds.has(edge.target) &&
-            nodes.find((n) => n.id === edge.source)?.external
+            nodesById.get(edge.source)?.external
           )
             seeds.add(edge.source);
         }
@@ -128,6 +130,10 @@
       edges = edges.filter(
         (edge) => ids.has(edge.source) && ids.has(edge.target),
       );
+    }
+    if (onlyWithEdges) {
+      const incident = new Set(edges.flatMap(edge => [edge.source, edge.target]));
+      nodes = nodes.filter(node => incident.has(node.id) || node.id === focus);
     }
     const validFocus = nodes.some((node) => node.id === focus) ? focus : null;
     const distance = validFocus
@@ -153,8 +159,13 @@
       const key = `${edge.source}\u0000${edge.target}`;
       if (!unique.has(key)) unique.set(key, { ...edge, kinds: [] });
       const kind = edge.kind || edge.type || "prerequisite";
-      if (!unique.get(key).kinds.includes(kind))
-        unique.get(key).kinds.push(kind);
+      const merged = unique.get(key);
+      if (!merged.kinds.includes(kind)) merged.kinds.push(kind);
+      if (edge.evidence) {
+        const records = merged.evidenceItems ??= [];
+        if (!records.some(item => item.kind === kind && item.text === edge.evidence))
+          records.push({kind, text:edge.evidence});
+      }
     }
     return {
       nodes,

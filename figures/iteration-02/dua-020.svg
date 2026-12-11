@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">支撑与穿孔空间的两个端</title><desc id="desc">紧支撑上同调由紧集与其补的相对上同调取直极限。在穿孔平面取同心闭环带，补有靠近孔与通向无穷的两个分支。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">支撑与穿孔空间的两个端</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<circle cx="181.00" cy="174.00" r="86" fill="#e3f2ec" stroke="#26766e" stroke-width="2"/>
+<circle cx="181.00" cy="174.00" r="40" fill="#fafcf9" stroke="#ab562c" stroke-width="2"/>
+<circle cx="181.00" cy="174.00" r="4" fill="none" stroke="#19393e" stroke-width="1"/>
+<path d="M201.00,172.00 L238.00,172.00" fill="none" stroke="#38658b" stroke-width="2" marker-end="url(#tip)"/>
+<text x="348.00" y="127.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">K = { a ≤ ‖x‖ ≤ b }</text>
+<text x="348.00" y="153.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">内端与无穷端共同进入相对正合列。</text>
+<text x="348.00" y="179.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">普通 H⁰ 与紧支撑 H⁰ 的值不同。</text></g></svg>

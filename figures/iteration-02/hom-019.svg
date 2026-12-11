@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">把一条横跨覆盖的链细分成小链</title><desc id="desc">两块交叠开集覆盖区间，横跨两块的原链细分后每个小段完整落在至少一个开集内。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">把一条横跨覆盖的链细分成小链</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M74.00,118.00 L440.00,118.00" fill="none" stroke="#26766e" stroke-width="9"/>
+<text x="51.00" y="124.00" font-size="18" text-anchor="middle" fill="#26766e" font-weight="450">U</text>
+<path d="M325.00,152.00 L688.00,152.00" fill="none" stroke="#ab562c" stroke-width="9"/>
+<text x="302.00" y="158.00" font-size="18" text-anchor="middle" fill="#ab562c" font-weight="450">V</text>
+<path d="M76.00,220.00 L148.00,220.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="76.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M152.00,220.00 L224.00,220.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="152.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M228.00,220.00 L300.00,220.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="228.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M304.00,220.00 L376.00,220.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="304.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M380.00,220.00 L452.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="380.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M456.00,220.00 L528.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="456.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M532.00,220.00 L604.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="532.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<path d="M608.00,220.00 L680.00,220.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="608.00" cy="220.00" r="3" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="376.00" y="266.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">同伦 T 也保留每个小段原有的支撑。</text></g></svg>

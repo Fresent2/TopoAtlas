@@ -1,2 +1,2 @@
-TrustFixture.lean:78:8: warning: declaration uses 'sorry'
-TrustFixture.lean:79:0: error: Axiom/definition audit failed: [TopoAtlasAuditFixture.unfinished]
+TrustFixture.lean:101:8: warning: declaration uses 'sorry'
+TrustFixture.lean:102:0: error: Axiom/definition audit failed: [TopoAtlasAuditFixture.unfinished]

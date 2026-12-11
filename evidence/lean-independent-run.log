@@ -1,5 +1,5 @@
 Independent stage created; no project build cache copied.
-Independently rebuilt and audited 436 declarations; all signatures and dependencies match.
+Independently rebuilt and audited 740 declarations; all signatures and dependencies match.
 Negative audit rejected sorry as expected.
 Negative audit rejected new-axiom as expected.
 Negative audit rejected opaque as expected.

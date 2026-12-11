@@ -62,10 +62,26 @@
   const [left, right] = bounds(homeView.map(p => p.x));
   const [top, bottom] = bounds(homeView.map(p => p.y));
 
+  let rendererScript;
+  function loadRenderer() {
+    if (window.TopoAtlasThree) return Promise.resolve(true);
+    if (!rendererScript) {
+      rendererScript = new Promise(resolve => {
+        const script = document.createElement("script");
+        script.src = "vendor/three/three.min.js";
+        script.addEventListener("load", () => resolve(Boolean(window.TopoAtlasThree)), {once:true});
+        script.addEventListener("error", () => resolve(false), {once:true});
+        document.head.append(script);
+      });
+    }
+    return rendererScript;
+  }
+
   class TorusGraph {
-    constructor(scene, { graph, modules, view, moduleId, onSelect, onZoom }) {
+    constructor(scene, { graph, modules, view, moduleId, onSelect, onZoom, motionPreference, onMotion }) {
       this.scene = scene;
-      this.canvas = scene.querySelector("canvas");
+      this.canvas = scene.querySelector(".torus-overlay");
+      this.gpuCanvas = scene.querySelector(".torus-gpu");
       this.ctx = this.canvas.getContext("2d");
       this.fontFamily = getComputedStyle(scene).fontFamily;
       this.modules = modules;
@@ -77,6 +93,15 @@
       this.pan = { x: 0, y: 0 };
       this.pointers = new Map();
       this.events = new AbortController();
+      this.media = window.matchMedia("(prefers-reduced-motion: reduce)");
+      this.motionPreference = motionPreference;
+      this.playing = motionPreference ?? !this.media.matches;
+      this.onMotion = onMotion;
+      this.inView = true;
+      this.time = 0;
+      this.lastTick = 0;
+      this.holdUntil = 0;
+      this.textWidths = new Map();
       const positions = distribute(graph.nodes, modules);
       const layer = scene.querySelector(".torus-stars");
       this.nodes = new Map(view.nodes.map(n => {
@@ -101,25 +126,82 @@
         to.neighbors.add(from.id);
         from.degree++;
         to.degree++;
-        return { from, to, path: edgePath(from, to) };
+        return { from, to, phase: (this.nodes.size * 0.139 + from.u + to.v) % 1, path: edgePath(from, to) };
       });
       this.rank = [...this.nodes.values()].sort((a, b) => b.degree - a.degree || a.id.localeCompare(b.id));
       this.anchorIds = new Set(modules.map(m => this.rank.find(n => n.module === m.id)?.id));
       for (const n of this.nodes.values()) n.button.classList.toggle("star-beacon", this.anchorIds.has(n.id));
+      this.setRendererMode();
+      loadRenderer().then(available => {
+        if (!available || this.events.signal.aborted) return;
+        try {
+          this.field = window.TopoAtlasTorusField?.(this.gpuCanvas, { point, edges:this.edges, modules, moduleId, palette });
+        } catch (error) {
+          console.warn("Three.js 环面已切换到画布绘制。", error);
+        }
+        this.setRendererMode();
+        this.lastPose = "";
+        this.invalidate();
+      });
       this.resize();
       this.fit();
       this.bind();
       this.observer = new ResizeObserver(() => this.resize());
       this.observer.observe(scene);
+      this.visibility = new IntersectionObserver(([entry]) => {
+        this.inView = entry.isIntersecting;
+        this.restartClock();
+      });
+      this.visibility.observe(scene);
+      this.onMotion(this.playing, this.motionPreference);
+    }
+    setRendererMode() {
+      this.scene.dataset.renderer = this.field ? "three-webgl2" : "canvas2d";
+      this.gpuCanvas.hidden = !this.field;
+    }
+    restartClock() {
+      this.lastTick = 0;
+      if (this.inView && !document.hidden) this.invalidate();
+      else { cancelAnimationFrame(this.frame); this.frame = 0; }
+    }
+    setMotion(wanted, preference = wanted) {
+      this.playing = wanted; this.motionPreference = preference;
+      this.onMotion(wanted, preference);
+      this.restartClock();
+    }
+    holdCamera(ms = 1900) {
+      this.holdUntil = performance.now() + ms;
     }
     destroy() {
       this.events.abort();
       this.observer.disconnect();
+      this.visibility.disconnect();
       cancelAnimationFrame(this.frame);
+      this.field?.dispose();
+      this.field = null;
       this.scene.replaceChildren();
     }
     invalidate() {
-      if (!this.frame) this.frame = requestAnimationFrame(() => { this.frame = 0; this.draw(); });
+      this.dirty = true;
+      if (!this.frame && this.inView && !document.hidden) this.frame = requestAnimationFrame(now => this.tick(now));
+    }
+    tick(now) {
+      this.frame = 0;
+      if (document.hidden || !this.inView) { this.lastTick = 0; return; }
+      const step = this.field ? 1000 / 30 : 1000 / 22;
+      if (this.dirty || !this.lastTick || now - this.lastTick >= step - 1) {
+        const dt = this.lastTick ? Math.min((now - this.lastTick) / 1000, .09) : 0;
+        this.lastTick = now;
+        if (this.playing) {
+          this.time += dt;
+          if (!this.selected && !this.focus && !this.hovered && !this.pointers.size && now >= this.holdUntil && this.zoom <= 1.25) {
+            this.yaw += dt * .048;
+          }
+        }
+        this.dirty = false;
+        this.draw();
+      }
+      if (this.playing && !this.frame) this.frame = requestAnimationFrame(t => this.tick(t));
     }
     resize() {
       const w = this.scene.clientWidth, h = this.scene.clientHeight;
@@ -163,6 +245,7 @@
       this.pan.x = (this.pan.x + this.cx - x) * change + x - this.cx;
       this.pan.y = (this.pan.y + this.cy - y) * change + y - this.cy;
       this.zoom = next;
+      this.holdCamera();
       this.onZoom(next);
       this.invalidate();
     }
@@ -181,13 +264,18 @@
     draw() {
       if (!this.w || !this.h) return;
       const project = this.project(), ctx = this.ctx;
-      if (ctx) {
+      const active = this.nodes.get(this.selected || this.hovered);
+      const pose = [this.w, this.h, this.yaw, this.pitch, this.zoom, this.pan.x, this.pan.y,
+        this.selected || "", this.hovered || ""].join("/");
+      const change = pose !== this.lastPose;
+      this.lastPose = pose;
+      if (this.field) this.field.render(this, active);
+      if (ctx && (!this.field || change)) {
         ctx.setTransform(this.ratio, 0, 0, this.ratio, 0, 0);
         ctx.clearRect(0, 0, this.w, this.h);
-        this.drawSurface(ctx, project);
+        if (!this.field) this.drawSurface(ctx, project);
       }
-      const active = this.nodes.get(this.selected || this.hovered);
-      if (ctx) {
+      if (ctx && !this.field) {
         for (const edge of this.edges) {
           if (active && (edge.from === active || edge.to === active)) continue;
           this.drawEdge(ctx, project, edge, active ? 0.055 : 0.26);
@@ -197,8 +285,16 @@
             if (edge.from === active || edge.to === active) this.drawEdge(ctx, project, edge, 0.96, edge.to === active ? incoming : outgoing);
           }
         }
+        this.drawPhotons(ctx, project, active);
+        ctx.globalAlpha = 1;
+      } else if (ctx && active && change) {
+        for (const edge of this.edges) {
+          if (edge.from === active || edge.to === active)
+            this.drawEdge(ctx, project, edge, .88, edge.to === active ? incoming : outgoing, true);
+        }
         ctx.globalAlpha = 1;
       }
+      if (!change) return;
       const tabId = this.selected || this.focus || this.rank[0]?.id;
       for (const n of this.nodes.values()) {
         const p = project(n.position);
@@ -219,10 +315,27 @@
       }
       this.labels(active);
     }
+    drawPhotons(ctx, project, active) {
+      for (const edge of this.edges) {
+        const selected = active && (edge.from === active || edge.to === active);
+        if (active ? !selected : edge.phase > .16) continue;
+        const t = (edge.phase + this.time * (.073 + edge.phase * .065)) % 1;
+        const index = t * (edge.path.length - 1), lo = Math.floor(index);
+        const a = edge.path[lo], b = edge.path[Math.min(lo + 1, edge.path.length - 1)], f = index - lo;
+        const p = project({x:a.x+(b.x-a.x)*f, y:a.y+(b.y-a.y)*f, z:a.z+(b.z-a.z)*f});
+        const color = selected ? (edge.to === active ? incoming : outgoing) : edge.from.color;
+        const strength = Math.min(1, t*18, (1-t)*18);
+        ctx.fillStyle = color;
+        ctx.globalAlpha = .2 * strength;
+        ctx.beginPath(); ctx.arc(p.x,p.y,4.5,0,TAU); ctx.fill();
+        ctx.fillStyle = "#e1f6ff"; ctx.globalAlpha = .92 * strength;
+        ctx.beginPath(); ctx.arc(p.x,p.y,1.6,0,TAU); ctx.fill();
+      }
+    }
     drawSurface(ctx, project) {
       ctx.fillStyle = "#dbefff";
       for (const s of sky) {
-        ctx.globalAlpha = 0.12 + s.light * 0.52;
+        ctx.globalAlpha = (0.12 + s.light * 0.52) * (.88 + .12 * Math.sin(this.time * .55 + s.x * 56));
         const x = s.x * this.w, y = s.y * this.h, size = s.light > 0.92 ? 1.6 : 0.9;
         ctx.fillRect(x, y, size, size);
         if (s.light > 0.98) {
@@ -267,15 +380,17 @@
         ctx.fillRect(p.x, p.y, size, size);
       }
     }
-    drawEdge(ctx, project, edge, opacity, highlight) {
+    drawEdge(ctx, project, edge, opacity, highlight, arrowOnly = false) {
       const points = edge.path.map(project);
       ctx.globalAlpha = opacity;
       ctx.lineWidth = highlight ? 1.8 : 0.85;
       ctx.strokeStyle = highlight || edge.from.color;
-      ctx.beginPath();
-      ctx.moveTo(points[0].x, points[0].y);
-      for (let i = 1; i < points.length; i++) ctx.lineTo(points[i].x, points[i].y);
-      ctx.stroke();
+      if (!arrowOnly) {
+        ctx.beginPath();
+        ctx.moveTo(points[0].x, points[0].y);
+        for (let i = 1; i < points.length; i++) ctx.lineTo(points[i].x, points[i].y);
+        ctx.stroke();
+      }
       if (!highlight) return;
       const i = Math.floor((points.length - 1) * 0.73), a = points[i - 1], b = points[i];
       const len = Math.hypot(b.x - a.x, b.y - a.y);
@@ -288,8 +403,10 @@
     }
     labels(active) {
       // Keep all text in screen pixels. More labels fit as the reader zooms in.
-      const prioritized = new Set([active, this.nodes.get(this.hovered), ...this.rank.filter(n => active?.neighbors.has(n.id)),
-        ...this.rank.filter(n => this.anchorIds.has(n.id)), ...this.rank]);
+      const prioritized = active
+        ? new Set([active, this.nodes.get(this.hovered), ...this.rank.filter(n => active.neighbors.has(n.id))])
+        : new Set([...this.rank.filter(n => this.anchorIds.has(n.id)), ...this.rank]);
+      for (const n of this.nodes.values()) n.label.hidden = true;
       const occupied = [], ctx = this.ctx;
       const font = 14 + 2.7 * Math.log2(Math.max(1, this.zoom));
       const lineHeight = Math.ceil(font * 1.38);
@@ -306,8 +423,14 @@
         n.label.hidden = true;
         if (n.button.hidden || (!important && occupied.length >= limit)) continue;
         const short = n.title.split(/[：:，]/u)[0];
-        const text = important ? n.title : short.length > 18 ? short.slice(0, 17) + "…" : short;
-        const textWidth = ctx?.measureText(text).width ?? text.length * font;
+        const full = important || this.zoom >= 2.4 || (active && this.zoom >= 1.5);
+        const text = full ? n.title : short.length > 18 ? short.slice(0, 17) + "…" : short;
+        const key = font + "/" + text;
+        if (!this.textWidths.has(key)) {
+          if (this.textWidths.size > 1800) this.textWidths.clear();
+          this.textWidths.set(key, ctx?.measureText(text).width ?? text.length * font);
+        }
+        const textWidth = this.textWidths.get(key);
         const w = Math.min(this.w - 20, textWidth + 16);
         const h = 6 + lineHeight * Math.max(1, Math.ceil((textWidth + 14) / (this.w - 20)));
         if (y < 5 || y > this.h - 5 || x < 1 || x > this.w - 1) continue;
@@ -330,6 +453,20 @@
     bind() {
       const scene = this.scene, signal = this.events.signal;
       const on = (name, fn, options = {}) => scene.addEventListener(name, fn, { ...options, signal });
+      document.addEventListener("visibilitychange", () => this.restartClock(), {signal});
+      this.media.addEventListener("change", () => {
+        if (this.motionPreference == null) this.setMotion(!this.media.matches, null);
+      }, {signal});
+      this.gpuCanvas.addEventListener("webglcontextlost", event => {
+        event.preventDefault();
+        if (!this.field) return;
+        const lost = this.field;
+        this.field = null;
+        lost.dispose();
+        this.setRendererMode();
+        this.lastPose = "";
+        this.invalidate();
+      }, {signal});
       const local = e => { const r = scene.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
       const star = e => e.target.closest(".torus-star")?.dataset.node;
       const hit = e => {
@@ -361,6 +498,7 @@
       on("pointerdown", e => {
         if (e.button > 2) return;
         const p = local(e);
+        this.holdCamera();
         if (!this.pointers.size) { this.moved = false; this.start = p; }
         this.pointers.set(e.pointerId, p);
         if (this.pointers.size > 1) this.moved = true;
@@ -392,6 +530,7 @@
       });
       const finish = e => {
         this.pointers.delete(e.pointerId);
+        this.holdCamera();
         if (!this.pointers.size) scene.classList.remove("is-dragging");
       };
       on("pointerup", finish); on("pointercancel", finish); on("lostpointercapture", finish);
@@ -401,8 +540,10 @@
         else if (e.key === "+" || e.key === "=") this.zoomBy(1.28);
         else if (e.key === "-") this.zoomBy(1 / 1.28);
         else if (e.key === "Home") this.fit();
+        else if (e.code === "Space" && e.target === scene) this.setMotion(!this.playing);
         else return;
         e.preventDefault();
+        this.holdCamera();
         this.invalidate();
       });
     }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">绕行后翻号的局部定向</title><desc id="desc">把长方形的左右端反向粘合。沿中心圆走一周，横向定向反转；局部系统的系数同时翻号，使相对基本链相容。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">绕行后翻号的局部定向</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="67.00,121.00 320.00,121.00 320.00,226.00 67.00,226.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M67.00,215.00 L67.00,133.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M320.00,133.00 L320.00,215.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M78.00,174.00 L308.00,174.00" fill="none" stroke="#38658b" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="5 6"/>
+<text x="374.00" y="136.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">绕中心一次：u ↦ −u</text>
+<text x="374.00" y="162.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">定向局部系统同样执行乘以 −1。</text>
+<text x="374.00" y="188.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">真实边界只在相对复形中消失。</text></g></svg>

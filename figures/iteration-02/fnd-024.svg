@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">把同一等式追到四类证据</title><desc id="desc">实际面表导出几何末顶点与链级帽积，两条映射逐基比较后进入同调商；源文件和公理表给出编译证据。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">把同一等式追到四类证据</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<path d="M102.00,166.00 L245.00,116.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M102.00,166.00 L245.00,212.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M278.00,116.00 L452.00,166.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M278.00,212.00 L452.00,166.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M485.00,166.00 L644.00,166.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<circle cx="87.00" cy="166.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="87.00" y="194.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">十八面</text>
+<circle cx="263.00" cy="116.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="263.00" y="144.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">末顶点</text>
+<circle cx="263.00" cy="212.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="263.00" y="240.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">帽积</text>
+<circle cx="470.00" cy="166.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="470.00" y="194.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">逐基相等</text>
+<circle cx="662.00" cy="166.00" r="7" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="662.00" y="194.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">同调商</text></g></svg>

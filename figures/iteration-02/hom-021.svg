@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">骨架中相邻三个次数</title><desc id="desc">边界先从相对群进入旧骨架，再投影到旧骨架的相对群，箭头的复合是胞腔微分。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">骨架中相邻三个次数</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<text x="102.00" y="143.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">Cₚ</text>
+<text x="378.00" y="143.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">Hₚ₋₁(Xᵖ⁻¹)</text>
+<text x="656.00" y="143.00" font-size="23" text-anchor="middle" fill="#19393e" font-weight="450">Cₚ₋₁</text>
+<path d="M141.00,137.00 L294.00,137.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M463.00,137.00 L601.00,137.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<text x="219.00" y="118.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">连接 ∂</text>
+<text x="531.00" y="118.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">投影 j</text>
+<path d="M104 164 Q380 294 654 164" stroke="#ab562c" stroke-width="2" fill="none"/>
+<text x="382.00" y="251.00" font-size="21" text-anchor="middle" fill="#19393e" font-weight="450">dₚ = j ∘ ∂</text></g></svg>

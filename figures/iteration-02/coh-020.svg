@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">折叠后，两项端面边界相消</title><desc id="desc">单形的前两个顶点有相同的像；删去其中任一个得到同一个非退化边，而其边界符号相反。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">折叠后，两项端面边界相消</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="74.00,234.00 204.00,108.00 332.00,234.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<text x="203.00" y="211.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">0  1  2</text>
+<path d="M356.00,171.00 L434.00,171.00" fill="none" stroke="#ab562c" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M484.00,201.00 L655.00,129.00" fill="none" stroke="#38658b" stroke-width="4"/>
+<circle cx="484.00" cy="201.00" r="8" fill="#19393e" stroke="none" stroke-width="2"/>
+<circle cx="655.00" cy="129.00" r="8" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="487.00" y="237.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">f(0) = f(1)</text>
+<text x="658.00" y="101.00" font-size="18" text-anchor="middle" fill="#19393e" font-weight="450">f(2)</text>
+<text x="384.00" y="277.00" font-size="15" text-anchor="middle" fill="#19393e" font-weight="450">删 0 与删 1 的贡献互为相反数；余下的面仍有重复。</text></g></svg>

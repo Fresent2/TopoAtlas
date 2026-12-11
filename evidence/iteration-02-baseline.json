@@ -1,0 +1,98 @@
+{
+  "created_at_utc": "2026-12-11T11:52:41.653120+00:00",
+  "input": {
+    "filename": "TopoAtlas-Iteration-01.zip",
+    "sha256": "1edba55f1d94dcc46f2523f23ca533cb927d15bf53b60e15d8cc8476c3c9eabe",
+    "bytes": 8650717,
+    "manifest_members_verified": 823,
+    "zip_crc": "passed"
+  },
+  "deployed_source_parent": "af208095d0a723770db45ca7ddb8c13b27d6ecea",
+  "knowledge": {
+    "entries": 97,
+    "by_volume": {
+      "characteristic": 16,
+      "duality": 14,
+      "homotopy": 16,
+      "cohomology": 17,
+      "foundations": 16,
+      "homology": 18
+    },
+    "by_proof_level": {
+      "definition": 17,
+      "complete": 41,
+      "worked-example": 14,
+      "outline": 21,
+      "overview": 4
+    },
+    "svg_figures": 48,
+    "han_in_article_markdown": 81476,
+    "prerequisite_edges": 226,
+    "pathways": 5
+  },
+  "reproduced_on": "Windows-11-10.0.26300-SP0",
+  "node": "v24.16.0",
+  "workflow": {
+    "validate": {
+      "exit_code": 0,
+      "log_sha256": "b4f89fadd10afec5f15454e5f9e6b29a5ff3bb1bbd1de67c669d20c8b44eda60",
+      "summary": [
+        "> topoatlas@0.1.0 validate",
+        "> node scripts/validate.mjs",
+        "",
+        "Knowledge: 97 entries, 4752 formulas, 0 schema/link/graph errors, 0 math errors, 0 warnings."
+      ]
+    },
+    "test": {
+      "exit_code": 0,
+      "log_sha256": "91a4c4fd03a90788f517786bf9128bfc070e0be5ab889b20817fab55ee487940",
+      "summary": [
+        "✔ Proof guides and dependency graphs may not reference missing audited declarations (6.9006ms)",
+        "✔ A later failed audit or changed audit script cannot reuse a prior successful report (55.1357ms)",
+        "✔ Local server delivers HTML, handles HEAD, and confines requests to its document root (94.3815ms)",
+        "ℹ tests 24",
+        "ℹ suites 0",
+        "ℹ pass 24",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 595.6728"
+      ]
+    },
+    "build": {
+      "exit_code": 0,
+      "log_sha256": "c5406865d705f88404d7605aafa31539a2d7169fa5e28d4590d13960c7ee67a9",
+      "summary": [
+        "> topoatlas@0.1.0 build",
+        "> node scripts/build.mjs",
+        "",
+        "TopoAtlas 0.1.0 built in 3759 ms.",
+        "97 entries · 41 complete natural-language proofs · 48 figures · 4752 formulas · 436 verified Lean declarations"
+      ]
+    },
+    "static": {
+      "exit_code": 0,
+      "log_sha256": "ef4b1e20edaa1a9a13e6317e222c99da32882f06519c1da2f7de18330e4b4acf",
+      "summary": [
+        "Static release gate: PASSED — 8233/8233 checks passed; 0 errors.",
+        "9 HTML documents, 2 CSS files, 694 references, 478 native article links.",
+        "97 Markdown sources, 48 original SVGs, 29 audited Lean downloads.",
+        "Browser execution: not performed (including file://). Report: reports/static-release-validation.json"
+      ]
+    }
+  },
+  "lean": {
+    "started_at": "2026-12-11T11:44:52.678837+00:00",
+    "finished_at": "2026-12-11T11:50:20.791972+00:00",
+    "lean_toolchain_output": "Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+    "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+    "status": "verified",
+    "explicit_declarations": 436,
+    "core_declarations": 34,
+    "theorems": 261,
+    "dependency_edges": 22473,
+    "all_axioms_within_whitelist": true
+  },
+  "cache": "Pinned mathlib binary dependency cache. The project itself rebuilt locally with Lake; the declaration inventory and axiom traversal were rerun."
+}

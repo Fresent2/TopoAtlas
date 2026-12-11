@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">三重交为神经的二维面提供见证</title><desc id="desc">三块开集的共同交点让三个转移矩阵可以在同一点相乘；如果只有两两相交，神经仅有三条边，不能强加面关系。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">三重交为神经的二维面提供见证</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<circle cx="150.00" cy="153.00" r="57" fill="none" stroke="#38658b" stroke-width="3"/>
+<circle cx="228.00" cy="153.00" r="57" fill="none" stroke="#26766e" stroke-width="3"/>
+<circle cx="188.00" cy="211.00" r="57" fill="none" stroke="#ab562c" stroke-width="3"/>
+<circle cx="189.00" cy="172.00" r="6" fill="#19393e" stroke="none" stroke-width="2"/>
+<text x="188.00" y="279.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">同一点 x ∈ Uᵢ ∩ Uⱼ ∩ Uₖ</text>
+<text x="382.00" y="135.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">gᵢⱼ(x) gⱼₖ(x) = gᵢₖ(x)</text>
+<text x="382.00" y="161.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">取行列式符号得 εᵢⱼ + εⱼₖ = εᵢₖ。</text></g></svg>

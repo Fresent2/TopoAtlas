@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">Klein 瓶的取向双覆盖</title><desc id="desc">普遍覆盖中竖直跨一个基本带同时反射水平方向；再跨一带恢复原方向。两个带合在一起给环面的取向双覆盖。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">Klein 瓶的取向双覆盖</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<polygon points="77.00,104.00 307.00,104.00 307.00,176.00 77.00,176.00" fill="#e3f2ec" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M99.00,139.00 L285.00,139.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<polygon points="77.00,179.00 307.00,179.00 307.00,251.00 77.00,251.00" fill="#fae9d9" fill-opacity="1" stroke="#26766e" stroke-width="2"/>
+<path d="M285.00,214.00 L99.00,214.00" fill="none" stroke="#38658b" stroke-width="3" marker-end="url(#tip)"/>
+<text x="383.00" y="126.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">v(x,y) = (−x,y+1)</text>
+<text x="383.00" y="152.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">v²(x,y) = (x,y+2)</text>
+<text x="383.00" y="178.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">两次反射合成平移。</text></g></svg>

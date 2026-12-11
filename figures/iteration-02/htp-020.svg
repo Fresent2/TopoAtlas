@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">Hopf 纤维化中的连接映射</title><desc id="desc">长正合列的两侧群消失时连接同态为同构。这里底空间球面的二次同伦映入圆周纤维的一次同伦。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">Hopf 纤维化中的连接映射</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<text x="99.00" y="162.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">π₂(S³)</text>
+<text x="275.00" y="162.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">π₂(S²)</text>
+<text x="488.00" y="162.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">π₁(S¹)</text>
+<text x="664.00" y="162.00" font-size="22" text-anchor="middle" fill="#19393e" font-weight="450">π₁(S³)</text>
+<path d="M156.00,155.00 L218.00,155.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M332.00,155.00 L431.00,155.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M545.00,155.00 L607.00,155.00" fill="none" stroke="#26766e" stroke-width="3" marker-end="url(#tip)"/>
+<text x="380.00" y="126.00" font-size="23" text-anchor="middle" fill="#ab562c" font-weight="450">∂</text>
+<text x="99.00" y="216.00" font-size="24" text-anchor="middle" fill="#ab562c" font-weight="450">0</text>
+<text x="275.00" y="216.00" font-size="24" text-anchor="middle" fill="#ab562c" font-weight="450">ℤ</text>
+<text x="488.00" y="216.00" font-size="24" text-anchor="middle" fill="#ab562c" font-weight="450">ℤ</text>
+<text x="664.00" y="216.00" font-size="24" text-anchor="middle" fill="#ab562c" font-weight="450">0</text>
+<text x="380.00" y="266.00" font-size="16" text-anchor="middle" fill="#19393e" font-weight="450">改变纤维定向会改变两个生成元之间的符号。</text></g></svg>

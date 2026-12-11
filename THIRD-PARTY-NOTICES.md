@@ -35,3 +35,11 @@ Lean 工具链版本在 `lean/lean-toolchain` 中固定，mathlib 与其传递�
 项目没有打包整本教材、受版权保护的扫描件或学院原始申报 PDF；引用教材的数学思想与定理并不意味着其原文属于本项目。配图为项目自行绘制的 SVG，几何与代数含义在图注中说明。
 
 主要来源包括 Allen Hatcher 的 *Algebraic Topology* 与 *Vector Bundles and K-Theory*、Haynes Miller 的代数拓扑讲义、Bott–Tu 的 *Differential Forms in Algebraic Topology*，以及 Lean 和 mathlib 官方文档。准确章节定位以每篇条目所列的参考为准。
+
+## mathlib 的棱柱消项引理
+
+Fabian Odermatt，Apache License 2.0。兼容文件中保留版权标记。上游两个模块的来源为 [simplicial homotopies](https://github.com/leanprover-community/mathlib4/blob/48f5779f0c61dc046c4ee2132be9ceec2302cabb/Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean) 和 [alternating-sum cancellation](https://github.com/leanprover-community/mathlib4/blob/48f5779f0c61dc046c4ee2132be9ceec2302cabb/Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean)。本版移植了单纯同伦结构、函子作用和交错和证明，改写集合指标不交与计数步骤以适配固定工具链。许可证全文位于 vendor/mathlib-backport/LICENSE。几何棱柱两条仿射坐标映射及其与锁定版奇异同调的连接见 TopoAtlas/Homology/PrismGeometry.lean。
+
+## Three.js
+
+The torus uses three 0.180.0 by the Three.js Authors, distributed under the MIT License. The local browser bundle contains the renderer, camera, geometry and materials used by the star atlas. The complete license is in `vendor/three/LICENSE`. The package and published bundle checksums are recorded in `vendor/manifest.json`. Rebuild with `scripts/vendor-three.mjs` using three 0.180.0 and esbuild 0.25.10.

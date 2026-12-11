@@ -1,91 +1,91 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-11T11:26:42.146Z",
-  "finishedAt": "2026-12-11T11:26:47.297Z",
+  "startedAt": "2026-12-11T14:35:41.991Z",
+  "finishedAt": "2026-12-11T14:35:50.618Z",
   "status": "passed",
   "valid": true,
   "scope": "static-release-consistency",
-  "nodeVersion": "v24.16.0",
+  "nodeVersion": "v20.11.1",
   "build": {
-    "version": "0.1.0",
-    "iteration": "01",
-    "generatedAt": "2026-12-11T11:26:14.170Z",
-    "contentHash": "75f0203255790c71b101ef402308049a6d42a5940a3e09a29c115c1faf23134c",
+    "version": "0.2.0",
+    "iteration": "02",
+    "generatedAt": "2026-12-11T14:35:40.111Z",
+    "contentHash": "6cc136998470e966e7b8026665c119cb36bad4a75287485567162588f2bcba46",
     "partial": false
   },
   "stats": {
-    "entries": 97,
+    "entries": 144,
     "modules": 6,
-    "completeProofs": 41,
-    "workedExamples": 14,
+    "completeProofs": 87,
+    "workedExamples": 32,
     "definitions": 28,
-    "theorems": 51,
-    "figures": 48,
-    "edges": 226,
-    "formulas": 4752,
-    "hanCharacters": 81476,
-    "leanDeclarations": 436,
-    "leanVerified": 436,
-    "mappedEntries": 24
+    "theorems": 76,
+    "figures": 90,
+    "edges": 406,
+    "formulas": 7028,
+    "hanCharacters": 131813,
+    "leanDeclarations": 740,
+    "leanVerified": 740,
+    "mappedEntries": 49
   },
   "checks": {
-    "total": 8233,
-    "passed": 8233,
+    "total": 13088,
+    "passed": 13088,
     "failed": 0,
     "categories": {
       "assets": {
-        "total": 69,
-        "passed": 69,
+        "total": 72,
+        "passed": 72,
         "failed": 0
       },
       "catalog": {
-        "total": 1279,
-        "passed": 1279,
+        "total": 1890,
+        "passed": 1890,
         "failed": 0
       },
       "licenses": {
-        "total": 7,
-        "passed": 7,
+        "total": 8,
+        "passed": 8,
         "failed": 0
       },
       "figures": {
-        "total": 49,
-        "passed": 49,
+        "total": 92,
+        "passed": 92,
         "failed": 0
       },
       "markdown": {
-        "total": 293,
-        "passed": 293,
+        "total": 434,
+        "passed": 434,
         "failed": 0
       },
       "rendering": {
-        "total": 679,
-        "passed": 679,
+        "total": 1008,
+        "passed": 1008,
         "failed": 0
       },
       "lean": {
-        "total": 1396,
-        "passed": 1396,
+        "total": 2939,
+        "passed": 2939,
         "failed": 0
       },
       "anchors": {
-        "total": 2175,
-        "passed": 2175,
+        "total": 3069,
+        "passed": 3069,
         "failed": 0
       },
       "resources": {
-        "total": 2064,
-        "passed": 2064,
+        "total": 3252,
+        "passed": 3252,
         "failed": 0
       },
       "books": {
-        "total": 208,
-        "passed": 208,
+        "total": 302,
+        "passed": 302,
         "failed": 0
       },
       "guide": {
-        "total": 5,
-        "passed": 5,
+        "total": 13,
+        "passed": 13,
         "failed": 0
       },
       "build": {
@@ -96,29 +96,29 @@
     }
   },
   "counters": {
-    "byteComparisons": 268,
+    "byteComparisons": 405,
     "htmlDocuments": 9,
     "cssFiles": 2,
-    "resourceReferences": 694,
-    "nativeFragments": 485,
-    "articleAnchors": 478,
+    "resourceReferences": 1090,
+    "nativeFragments": 795,
+    "articleAnchors": 788,
     "externalNavigationLinks": 5,
     "inlineDataResources": 1,
     "dynamicFragmentsNotExecuted": 4,
-    "markdownSources": 97,
-    "originalFigures": 48,
-    "leanSourceDownloads": 29,
-    "renderedArticles": 97,
-    "renderedFormulas": 4752
+    "markdownSources": 144,
+    "originalFigures": 90,
+    "leanSourceDownloads": 54,
+    "renderedArticles": 144,
+    "renderedFormulas": 7028
   },
   "leanEvidence": {
     "valid": true,
     "errors": [],
     "warnings": [],
     "changedSources": [],
-    "checkedDeclarations": 436,
-    "checkedSources": 32,
-    "checkedTrails": 5
+    "checkedDeclarations": 740,
+    "checkedSources": 57,
+    "checkedTrails": 10
   },
   "errors": [],
   "warnings": [],

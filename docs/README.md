@@ -1,127 +1,53 @@
 # TopoAtlas · 代数拓扑知识图志
 
-TopoAtlas 将**结构化的中文数学知识库**与**实际编译、审计的 Lean 形式化代码库**组织在一起。阅读从定义、条件与证明出发，沿着先修关系、例子、配图和形式化声明继续展开。
+六卷中文专著把定义、完整证明与算例连接到具体的 Lean 源文件。可以从一篇文章开始，也可以从一个严格命题倒查它的构造、依赖和适用范围。
 
-本项目包含数学基础、同调、上同调、同伦群、示性类、Poincaré 对偶六卷。网站、自编正文、原创 SVG 图、源代码、固定版本信息和验证记录随包交付。最终数量以 `reports/RELEASE.json` 为准；若正在开发，查看 `reports/build-report.json` 与 `reports/lean-verification.json`。
+[在线阅读](https://fresent2.github.io/TopoAtlas/) · [进入动态环面星图](https://fresent2.github.io/TopoAtlas/#/graph) · [查看形式化验收](https://fresent2.github.io/TopoAtlas/#/acceptance) · [下载本轮完整 ZIP](https://github.com/Fresent2/TopoAtlas/releases/download/iteration-02/TopoAtlas-Iteration-02.zip)
 
-## 立即运行
+## 第二轮交付
 
-### 推荐方式：用本地服务运行
+| 数学知识库 | 数学形式化 |
+|---|---|
+| 144 篇，涵盖基础、同调、上同调、同伦、示性类与对偶六卷 | 固定 Lean 4.26.0，740 条经内核检查的显式声明，其中 392 条为定理 |
+| 87 篇完整证明，32 篇完整算例，144 篇附练习与答案 | 五条第二轮核心证明导学与五条第一轮导学 |
+| 90 幅原创图，11 条研读路线，406 条有方向和类型的知识联系 | 104 个数学验收候选，94 项已在标注范围内核验，10 项保留待证明命题与障碍 |
 
-**先将整个 ZIP 解压到一个目录，在解压后的 TopoAtlas 目录打开终端。** 不要在压缩软件内部预览单个 HTML。网站已经构建好；正常阅读不需要安装 Lean 或重新构建网站。
+从 [奇异同调的同伦不变性](https://fresent2.github.io/TopoAtlas/#/formal/singular-prism) 可沿连续同伦走到各次同调映射相等。从 [九点曲面的帽积](https://fresent2.github.io/TopoAtlas/#/formal/surface-cap) 可沿面旗标和对偶块走到模二及整系数的帽积同构。每条导学都标明系数、模型与边界。[本轮数学成果](docs/ITERATION-02-MATHEMATICAL-RESULTS.md) · [模型比较](docs/MATHEMATICAL-COMPARISONS.md)
 
-需要 Node.js 20.11 或更新版本。**无需先运行 `npm install`**，构建使用的第三方依赖已经按版本随包提供。
+## 本地运行
 
-本轮已在 Linux x64 上使用 Node.js 20.11.1 完成内容校验、24 项自动测试、网站构建和静态发布门禁，记录见 `reports/node-minimum-version.json`。其他平台的实际测试范围见 `docs/QA.md`。
+完整解压 ZIP。在 Windows 双击 **start.cmd**，或在项目根目录执行下列命令。需 Node.js 20.11 或更新版本，运行和构建依赖已随包提供。
 
-```bash
+```sh
 npm start
 ```
 
-浏览器打开 <http://127.0.0.1:4173/>。如需自动打开浏览器，运行 `npm start -- --open`。Windows 可双击 `start.cmd`；macOS / Linux 可运行 `sh start.sh`。
+打开 [本地网站](http://127.0.0.1:4173/)。需要其他端口可用 `npm start -- --port 4180`。macOS/Linux 也可运行 `sh start.sh`。直接打开 `START.html` 或 `dist/index.html` 可进入离线版，`dist/reading.html` 和 `dist/volumes/` 下的六卷讲义适合连续阅读与打印。引用的外部教材链接需要联网。
 
-端口占用时可选择其他端口：
+知识图谱以三维环面表示六卷的条目。拖拽旋转，点击星点定位，滚轮、双指或按钮缩放至 800%，还可全屏。选点后相机固定，动点沿真实关系移动。支持暂停、系统“减少动态效果”及 Canvas 回退。证明依赖图从被引用的声明指向引用者，下载的 Lean 原始图保留从声明到依赖的导出方向。
 
-```bash
-npm start -- --port 4180
-```
+![动态环面星图的桌面实测画面，六卷星点分布在同一环面上](reports/browser-screenshots/iteration-02/desktop-overview.webp)
 
-这个服务仅提供静态文件。收藏、笔记和阅读进度保存在浏览器内，没有远程账户或上传步骤。
+收藏、笔记及进度保存在当前浏览器。换设备、端口或从本地切换到在线版前，可在“我的阅读”导出 JSON，再在新地址导入。[学生使用指南](docs/USER-GUIDE.md)
 
-使用时保持启动窗口打开，结束后按 Ctrl+C。请尽量继续使用同一浏览器、同一地址和端口；浏览器把不同地址的本地阅读记录分别保存。需要迁移时，在“我的阅读”导出 JSON，再到新地址导入。
+## 构建与复验
 
-### 可选方式：直接打开 HTML
-
-双击根目录的 `START.html`，或打开 `dist/index.html`。保留 `dist/` 内的 `assets/`、`data/`、`vendor/`、`figures/` 和 `sources/` 目录。若只需连续阅读，可打开 `dist/reading.html`，或 `dist/volumes/` 中的分卷文件。
-
-正文、公式、图谱和源码均随包提供，外部参考文献链接需要网络。直接 HTML 入口按本地静态文件设计；本轮测试浏览器禁止 `file://` 导航，因此这个入口没有被记为浏览器实测通过。已实际验证的是上面的本地 HTTP 方式。不同浏览器对本地文件的存储和下载也可能有不同限制，稳定保存笔记时优先采用本地服务。
-
-## 推荐从哪里开始
-
-第一次使用时，可在网站左下角打开“使用指南”，按20分钟浏览或90分钟研读路线开始；文字源文件为 `docs/USER-GUIDE.md`。
-
-| 目标 | 推荐入口 | 能读到什么 |
-|---|---|---|
-| 初次建立同调语言 | 首页 → 第一条研读路线 | 自由链、边界、循环、商、诱导映射、链同伦 |
-| 学习上同调的乘法 | 上同调卷 → 杯积三篇 | Alexander–Whitney 公式、Leibniz 符号、代表元独立性 |
-| 看文字证明如何进入 Lean | Lean 定理库 → 核心形式化路径 | 中文步骤、对应声明、源码节选、完整类型与公理依赖 |
-| 理解示性类的几何意义 | 示性类卷 → 转移函数、定向、Möbius 线丛 | 局部标架、上循环、非平凡性与障碍 |
-| 研读对偶 | 对偶卷 → 基本类、帽积、对偶胞腔 | 一般陈述的条件、证明路线和严格限定的完整算例 |
-| 连续阅读或打印 | 左下角“完整阅读版” | 无需 JavaScript 的全卷 HTML；每卷也有独立阅读版 |
-
-知识图谱中的箭头表示先修知识指向后续条目。Lean 图谱的画布将箭头统一显示为“被引用声明 → 引用者”；下载的原始依赖 JSON 则保留 Lean 导出时的 `dependent-to-dependency` 方向，并明确记录方向字段。
-
-## 数学与形式化的完成度
-
-每篇文章标注为定义、完整证明、证明纲要、完整算例或综述。这里的“完整证明”指该页明确陈述的命题，在列出的前置结果和假设下给出了证明；不表示整部上游理论也已独立重证。
-
-Lean 对应还有独立的范围标记：精确对应、已证等价模型、特殊情形、附加假设、部分引理。请同时阅读声明中的对象与参数。
-
-例如，任意三项模链复形的同调商及链同伦不变性是实际构造并证明的；有限有序复形的杯积运算和具体模二算例使用明确的面、上链、等价关系与商类型。它们不能直接替代一般流形的 Poincaré 对偶或所有奇异上同调定理。相关缺口在导学页、知识条目和 `docs/LEAN-SCOPE.md` 中列出。
-
-同样，项目新增代码与 mathlib 复用桥梁分开计数；“声明数”包括定义、结构和定理。它不等同于学院任务书中的累计证明规模，也不代表发现了同样数量的新数学定理。
-
-## 从源码重新构建网站
-
-```bash
+```sh
 npm run validate
 npm test
 npm run build
+node scripts/check-release.mjs
 ```
 
-也可运行 `npm run check`。构建会检查 JSON Schema、条目编号、引用、先修图、公式排版、Lean 证明记录与当前源码哈希的一致性。失败的构建保留上一份可运行的 `dist/`。
+数学文章在 `content/entries/`，属性、文献和图分别在 `content/catalog/`、`content/references/` 和 `content/figures/`。网站源代码在 `src/`，发布结果在 `dist/`。本地编译 Lean 可运行 `verify-lean.cmd` 或在 `lean/` 执行 `lake build`。从完整 ZIP 新装工具链和依赖的步骤见 [Lean 复验指南](docs/LEAN-QUICKSTART.md)。
 
-构建完成后，运行 `node scripts/check-release.mjs`，核对生成网页、下载源码、静态讲义锚点、本地资源、许可证及当前审计的对应关系。完整实测范围和复验方法见 `docs/QA.md`。
-
-`node scripts/build.mjs --partial` 仅供开发过程预览，不能作为正式发布。正式构建要求所有数学资源齐全且 Lean 审计与源码相符。
-
-### 重新验证 Lean
-
-Lean 工具链及 mathlib 均锁定版本。完整步骤见 `docs/LEAN-QUICKSTART.md`。通常流程是先安装 Lean 官方的 elan，再进入 `lean/`：
-
-```bash
-lake exe cache get
-lake build
+```sh
+python scripts/lean-audit.py
+python scripts/acceptance.py
+python scripts/lean-clean-verify.py
+python scripts/check-lean-release.py
 ```
 
-完整审计需要 Python 3.11 或更新版本，在项目根目录运行：
+证明目录、编译日志、依赖、公理白名单和独立复验结果保存在 `reports/`。正式 ZIP 附 SHA-256、打包清单和独立解压复验记录。独立重编译复用固定版本的第三方依赖，项目模块从空编译目录开始。[测试范围](docs/QA.md) · [核心 Lean 类型](docs/LEAN-CORE-STATEMENTS.md) · [验收口径](docs/FORMALIZATION-ACCEPTANCE.md)
 
-```bash
-python3 scripts/lean-audit.py
-```
-
-Windows 可使用 `py -3 scripts/lean-audit.py`；请确认所选 Python 版本至少为 3.11。
-
-审计使用编译后的 Lean 环境生成声明类型、证明依赖与传递公理依赖；源码扫描只用于枚举显式声明，并不冒充依赖提取。首次复现 Lean 需要联网下载固定工具链、mathlib 与缓存，并需要比网站大得多的磁盘空间。ZIP 不包含数 GB 的第三方编译缓存；已构建的网站和审计日志可直接阅读。
-
-## 目录结构
-
-| 路径 | 内容 |
-|---|---|
-| `src/` | 网站界面、阅读交互、纯逻辑模块 |
-| `content/entries/` | 可独立阅读与编辑的中文 Markdown 条目 |
-| `content/catalog/` | 条目类型、先修知识、标签、引用和状态 |
-| `content/figures/` | 原创、可编辑的数学 SVG 图 |
-| `content/references/` | 作者、教材、讲义与官方文档索引 |
-| `content/*.schema.json` | 知识与证明数据格式 |
-| `lean/` | 实际 Lean 项目、固定工具链和依赖清单 |
-| `scripts/` | 构建、验证、本地服务、审计与打包工具 |
-| `tests/` | 检索、图谱、渲染、笔记与证据一致性测试 |
-| `vendor/` | 网站运行与构建的固定第三方依赖及许可证 |
-| `dist/` | 已构建、可直接打开或部署的完整网站 |
-| `reports/` | 内容验证、Lean 构建、公理审计、依赖图与交付记录 |
-| `docs/` | 数学约定、架构、维护方法、完成度和后续工作 |
-
-## 编辑与维护
-
-新增知识条目时，先阅读 `CONTENT-CONTRACT.md` 与 `docs/CONTRIBUTING.md`。请优先补全准确的条件、关键证明和来源，不用空标题或短占位段落扩大条目数量。
-
-修改 Lean 后，先实际编译和审计，再构建网站。编译成功只说明形式化命题有证明；自然语言与形式化之间的对应还需要数学审核。
-
-本轮交付说明见 `docs/RELEASE-NOTES.md`。继续开发时，可以从 `NEXT-ITERATION-PROMPT.md` 接续；其中保留了实际完成范围与下一步的优先事项。
-
-## 许可与引用
-
-项目原创代码与正文采用仓库 `LICENSE` 中的许可。第三方代码保留各自许可证，版本与下载来源见 `vendor/manifest.json` 和 `THIRD-PARTY-NOTICES.md`。参考教材和讲义的版权归各原作者所有，项目不包含商业教材扫描件。
-
-教学使用时，请保留条目中的来源、证明范围和版本记录。对原文有所修订时，建议同时注明所用 TopoAtlas 版本或内容校验摘要。
+项目代码和中文内容沿用仓库许可。第三方软件另见 [许可证与致谢](THIRD-PARTY-NOTICES.md)。新增正文遵循 [内容约定](CONTENT-CONTRACT.md)。下一轮可从 [接续任务](NEXT-ITERATION-PROMPT.md) 开始。

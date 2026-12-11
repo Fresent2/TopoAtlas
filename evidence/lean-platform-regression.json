@@ -1,48 +1,77 @@
 {
-  "started_at": "2026-12-10T13:18:38.957318+00:00",
-  "finished_at": "2026-12-10T13:19:12.675554+00:00",
-  "platform": "linux",
-  "test": "Audit under forced ASCII Python locale and console defaults",
-  "environment_overrides": {
-    "LC_ALL": "C",
-    "LANG": "C",
-    "PYTHONUTF8": "0",
-    "PYTHONCOERCECLOCALE": "0",
-    "PYTHONIOENCODING": "ascii"
-  },
-  "exit_code": 0,
   "status": "verified",
-  "scripts": [
-    {
-      "script": "scripts/lean-audit.py",
-      "sha256": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
-      "explicit_utf8_io": true
-    },
-    {
-      "script": "scripts/lean-inventory.py",
-      "sha256": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
-      "explicit_utf8_io": true
-    },
-    {
-      "script": "scripts/lean-generate-torus.py",
-      "sha256": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
-      "explicit_utf8_io": true
-    },
-    {
-      "script": "scripts/lean-clean-verify.py",
-      "sha256": "435090c4595198802bd48a0ef30fb41bb812759984b25fde55e045be6f92045d",
-      "explicit_utf8_io": true
-    }
+  "started_at_utc": "2026-12-11T14:23:00.157346+00:00",
+  "finished_at_utc": "2026-12-11T14:23:54.542623+00:00",
+  "runtime_platform": "nt",
+  "lean_version": "4.26.0",
+  "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "scope": "Chinese-and-spaced Windows source paths, kernel axiom output for nine core results and elaboration of the extracted signed-flag source.",
+  "project_snapshot": "2026-12-11T13:57:04.249938+00:00",
+  "native_windows": true,
+  "path_contains_spaces_and_cjk": true,
+  "extracted_integral_flags_sha256": "d2fc2b5a477056c84f3f7426bada0decb4457819ca4aa7bcb83c644924530e1a",
+  "integral_flags_exit": 0,
+  "integral_flags_diagnostics": "",
+  "core_print_commands": [
+    "#check",
+    "#print axioms"
   ],
-  "pure_windows_path_key_test": true,
-  "report_keys_use_posix": true,
-  "lean_sources_unchanged": true,
-  "proof_snapshot": "2026-12-10T13:19:12.662061+00:00",
-  "windows_native_runtime_tested": false,
+  "core_transcript": "lean-core-print.log",
+  "core_transcript_sha256": "83bf55f65d61e99feda3ed739cd071f124336c74f5a49f1528b319cdbf6ef8cd",
+  "actual_axiom_sets": {
+    "TopoAtlas.PrismGeometry.singular_homotopy_invariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.Cohomology.Total.gradedCupRing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.Homotopy.Geometry.homotopy_mul_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.MatrixOrientation.BundleAtlas.vanishes_iff_positive_atlas": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.GridCap.capMiddleDuality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.IntegralCap.signed_last_vertex_is_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.IntegralCap.capZeroDuality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.IntegralCap.capMiddleDuality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TopoAtlas.IntegralCap.capTopDuality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "core_print_exit": 0,
+  "full_project_empty_cache_rebuild": "lean-independent-verification.json",
   "macos_runtime_tested": false,
-  "checked_at": "2026-12-10T13:20:11.300986+00:00",
-  "unicode_and_spaced_path_independent_rebuild": true,
-  "independent_finished_at": "2026-12-10T13:22:13.373162+00:00",
-  "all_negative_tests_rejected": true,
-  "independent_stage_path_note": "Second independent run used a temporary parent directory containing Chinese characters and a space on Linux."
+  "local_portable_toolchain_check": {
+    "checked_at_utc": "2026-12-11T14:32:29.083314+00:00",
+    "status": "passed",
+    "axis": "portable Windows Lean 4.26 in D:/TopoAtlas with relocated mathlib packages",
+    "type_and_axiom_transcript_sha256": "83bf55f65d61e99feda3ed739cd071f124336c74f5a49f1528b319cdbf6ef8cd"
+  }
 }

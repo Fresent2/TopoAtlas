@@ -1,52 +1,59 @@
-Inventory: 436 explicit declarations. Verification is not inferred from source text.
-Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Inventory: 740 explicit declarations. Verification is not inferred from source text.
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
 
-Build completed successfully (1957 jobs).
+✔ [2615/2616] Built TopoAtlas (68s)
+Build completed successfully (2616 jobs).
 
-_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.general_cup_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupOne_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupClass_graded_commutative' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.supportedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.General.cupBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH0LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH1LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.generalH2LinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.higher_class_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopoAtlas.Cohomology.TorusBridge.finiteCupDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+.sound]
+'TopoAtlas.GridCap.capZeroDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.GridCap.capTopDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.GridCap.block_then_last_is_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.Cohomology.Normalized.comparison_cup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.cap_from_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.cap_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capMiddleDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capZeroDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.capTopDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.winding_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.flag_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopoAtlas.IntegralCap.signed_last_vertex_is_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 {
-  "started_at": "2026-12-10T13:18:39.024636+00:00",
-  "finished_at": "2026-12-10T13:19:12.662061+00:00",
+  "started_at": "2026-12-11T13:52:33.794722+00:00",
+  "finished_at": "2026-12-11T13:57:04.249938+00:00",
   "lean_version": "4.26.0",
   "status": "verified",
-  "lean_toolchain_output": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "lean_toolchain_output": "Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
   "mathlib_commit": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
   "mathlib_tracked_checkout_clean": true,
   "build_exit_code": 0,
   "audit_exit_code": 0,
-  "explicit_declarations": 436,
-  "theorems": 261,
-  "definitions": 166,
-  "structures": 9,
-  "mathlib_reuse_bridges": 11,
-  "project_authored_declarations": 425,
-  "core_declarations": 34,
+  "explicit_declarations": 740,
+  "theorems": 392,
+  "definitions": 330,
+  "inductives": 1,
+  "structures": 17,
+  "mathlib_reuse_bridges": 19,
+  "project_authored_declarations": 721,
+  "core_declarations": 80,
   "axiom_whitelist": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
   "all_axioms_within_whitelist": true,
-  "dependency_nodes": 1392,
-  "dependency_edges": 22473,
+  "project_supporting_constants": 575,
+  "dependency_nodes": 2921,
+  "dependency_edges": 68300,
   "audit_inputs_sha256": {
-    "scripts/lean-inventory.py": "92d86830aeb73e2b2e7c137a1fc0eb8311f8ff85c15f6f2a76923e3460d784d8",
-    "scripts/lean-audit.py": "3a3eca52f19b131830d40b8d0fb749603a1d8453b39d548bf2495fafc473e7be",
-    "scripts/lean-generate-torus.py": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81"
+    "scripts/lean-inventory.py": "3410f9150bdaf54fe8bedf1e15593b5a5d413d4ad690fc0ed588d661a39db29a",
+    "scripts/lean-audit.py": "2cb3029e8ab7f41191e1f2ecd63e86c82ffb373109e3d89317324e9c257dc335",
+    "scripts/lean-generate-torus.py": "2bdd6c3aa61d978f1f51a854d2720744adaa194ebb03d8937ce25e6c66084a81",
+    "scripts/cap-certificates.py": "e3017f4439d8fadf6f4163d76c8eb53e1c44bd74d6be9f9f7c9b12679b8f007c",
+    "scripts/integer-cap-certificates.py": "c22eee6cbddd74bd2627f5fe68250673bb42561c2ccd0720237c3e24f489a2cb"
   },
   "inputs_unchanged_during_audit": true,
-  "runtime_platform": "linux",
+  "runtime_platform": "win32",
   "report_encoding": "utf-8",
   "path_key_convention": "posix-relative",
   "counting_note": "Counts of explicitly authored named declarations, not automatically generated projections, not a claim of school acceptance or new mathematical theorems."

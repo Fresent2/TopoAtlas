@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc"><title id="title">圆盘收缩中的点轨迹</title><desc id="desc">三个同心轮廓和沿半径向内的轨迹给出圆盘收缩同伦，所有点在末时刻都到达圆心。</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs><rect width="760" height="300" rx="14" fill="#fafcf9"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round"><text x="33.00" y="43.00" font-size="24" text-anchor="start" fill="#19393e" font-weight="650">圆盘收缩中的点轨迹</text>
+<path d="M34.00,62.00 L726.00,62.00" fill="none" stroke="#ceded9" stroke-width="1"/>
+<circle cx="202.00" cy="177.00" r="90" fill="none" stroke="#91b6ac" stroke-width="2"/>
+<circle cx="202.00" cy="177.00" r="59" fill="none" stroke="#91b6ac" stroke-width="2"/>
+<circle cx="202.00" cy="177.00" r="27" fill="none" stroke="#91b6ac" stroke-width="2"/>
+<path d="M286.00,177.00 L223.00,177.00" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M254.37,242.67 L215.09,193.42" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M183.31,258.89 L197.33,197.47" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M126.32,213.45 L183.08,186.11" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M126.32,140.55 L183.08,167.89" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M183.31,95.11 L197.33,156.53" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M254.37,111.33 L215.09,160.58" fill="none" stroke="#26766e" stroke-width="2" marker-end="url(#tip)"/>
+<circle cx="202.00" cy="177.00" r="5" fill="#ab562c" stroke="none" stroke-width="2"/>
+<text x="390.00" y="133.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">Hₜ(x) = (1−t)x</text>
+<text x="390.00" y="159.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">p ∘ i = id</text>
+<text x="390.00" y="185.00" font-size="17" text-anchor="start" fill="#19393e" font-weight="450">i ∘ p 由 H 连到恒等映射。</text></g></svg>
